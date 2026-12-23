@@ -1,0 +1,1298 @@
+[
+ {
+  "name": "Algeria",
+  "iso_alpha2": "DZ",
+  "iso_alpha3": "DZA",
+  "iso_numeric": "012",
+  "fips10": "AG",
+  "country_with_this_iso_alpha2": "Antigua & Barbuda",
+  "url": "https://reftables.vercel.app/code-lookup/ag/"
+ },
+ {
+  "name": "American Samoa",
+  "iso_alpha2": "AS",
+  "iso_alpha3": "ASM",
+  "iso_numeric": "016",
+  "fips10": "AQ",
+  "country_with_this_iso_alpha2": "Antarctica",
+  "url": "https://reftables.vercel.app/code-lookup/aq/"
+ },
+ {
+  "name": "Andorra",
+  "iso_alpha2": "AD",
+  "iso_alpha3": "AND",
+  "iso_numeric": "020",
+  "fips10": "AN",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/an/"
+ },
+ {
+  "name": "Anguilla",
+  "iso_alpha2": "AI",
+  "iso_alpha3": "AIA",
+  "iso_numeric": "660",
+  "fips10": "AV",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/av/"
+ },
+ {
+  "name": "Antarctica",
+  "iso_alpha2": "AQ",
+  "iso_alpha3": "ATA",
+  "iso_numeric": "010",
+  "fips10": "AY",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ay/"
+ },
+ {
+  "name": "Antigua & Barbuda",
+  "iso_alpha2": "AG",
+  "iso_alpha3": "ATG",
+  "iso_numeric": "028",
+  "fips10": "AC",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ac/"
+ },
+ {
+  "name": "Aruba",
+  "iso_alpha2": "AW",
+  "iso_alpha3": "ABW",
+  "iso_numeric": "533",
+  "fips10": "AA",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/aa/"
+ },
+ {
+  "name": "Australia",
+  "iso_alpha2": "AU",
+  "iso_alpha3": "AUS",
+  "iso_numeric": "036",
+  "fips10": "AS",
+  "country_with_this_iso_alpha2": "American Samoa",
+  "url": "https://reftables.vercel.app/code-lookup/as/"
+ },
+ {
+  "name": "Austria",
+  "iso_alpha2": "AT",
+  "iso_alpha3": "AUT",
+  "iso_numeric": "040",
+  "fips10": "AU",
+  "country_with_this_iso_alpha2": "Australia",
+  "url": "https://reftables.vercel.app/code-lookup/au/"
+ },
+ {
+  "name": "Azerbaijan",
+  "iso_alpha2": "AZ",
+  "iso_alpha3": "AZE",
+  "iso_numeric": "031",
+  "fips10": "AJ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/aj/"
+ },
+ {
+  "name": "Bahamas",
+  "iso_alpha2": "BS",
+  "iso_alpha3": "BHS",
+  "iso_numeric": "044",
+  "fips10": "BF",
+  "country_with_this_iso_alpha2": "Burkina Faso",
+  "url": "https://reftables.vercel.app/code-lookup/bf/"
+ },
+ {
+  "name": "Bahrain",
+  "iso_alpha2": "BH",
+  "iso_alpha3": "BHR",
+  "iso_numeric": "048",
+  "fips10": "BA",
+  "country_with_this_iso_alpha2": "Bosnia & Herzegovina",
+  "url": "https://reftables.vercel.app/code-lookup/ba/"
+ },
+ {
+  "name": "Bangladesh",
+  "iso_alpha2": "BD",
+  "iso_alpha3": "BGD",
+  "iso_numeric": "050",
+  "fips10": "BG",
+  "country_with_this_iso_alpha2": "Bulgaria",
+  "url": "https://reftables.vercel.app/code-lookup/bg/"
+ },
+ {
+  "name": "Belarus",
+  "iso_alpha2": "BY",
+  "iso_alpha3": "BLR",
+  "iso_numeric": "112",
+  "fips10": "BO",
+  "country_with_this_iso_alpha2": "Bolivia",
+  "url": "https://reftables.vercel.app/code-lookup/bo/"
+ },
+ {
+  "name": "Belize",
+  "iso_alpha2": "BZ",
+  "iso_alpha3": "BLZ",
+  "iso_numeric": "084",
+  "fips10": "BH",
+  "country_with_this_iso_alpha2": "Bahrain",
+  "url": "https://reftables.vercel.app/code-lookup/bh/"
+ },
+ {
+  "name": "Benin",
+  "iso_alpha2": "BJ",
+  "iso_alpha3": "BEN",
+  "iso_numeric": "204",
+  "fips10": "BN",
+  "country_with_this_iso_alpha2": "Brunei",
+  "url": "https://reftables.vercel.app/code-lookup/bn/"
+ },
+ {
+  "name": "Bermuda",
+  "iso_alpha2": "BM",
+  "iso_alpha3": "BMU",
+  "iso_numeric": "060",
+  "fips10": "BD",
+  "country_with_this_iso_alpha2": "Bangladesh",
+  "url": "https://reftables.vercel.app/code-lookup/bd/"
+ },
+ {
+  "name": "Bolivia",
+  "iso_alpha2": "BO",
+  "iso_alpha3": "BOL",
+  "iso_numeric": "068",
+  "fips10": "BL",
+  "country_with_this_iso_alpha2": "St. Barthélemy",
+  "url": "https://reftables.vercel.app/code-lookup/bl/"
+ },
+ {
+  "name": "Bosnia & Herzegovina",
+  "iso_alpha2": "BA",
+  "iso_alpha3": "BIH",
+  "iso_numeric": "070",
+  "fips10": "BK",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/bk/"
+ },
+ {
+  "name": "Botswana",
+  "iso_alpha2": "BW",
+  "iso_alpha3": "BWA",
+  "iso_numeric": "072",
+  "fips10": "BC",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/bc/"
+ },
+ {
+  "name": "British Virgin Islands",
+  "iso_alpha2": "VG",
+  "iso_alpha3": "VGB",
+  "iso_numeric": "092",
+  "fips10": "VI",
+  "country_with_this_iso_alpha2": "U.S. Virgin Islands",
+  "url": "https://reftables.vercel.app/code-lookup/vi/"
+ },
+ {
+  "name": "Brunei",
+  "iso_alpha2": "BN",
+  "iso_alpha3": "BRN",
+  "iso_numeric": "096",
+  "fips10": "BX",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/bx/"
+ },
+ {
+  "name": "Bulgaria",
+  "iso_alpha2": "BG",
+  "iso_alpha3": "BGR",
+  "iso_numeric": "100",
+  "fips10": "BU",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/bu/"
+ },
+ {
+  "name": "Burkina Faso",
+  "iso_alpha2": "BF",
+  "iso_alpha3": "BFA",
+  "iso_numeric": "854",
+  "fips10": "UV",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/uv/"
+ },
+ {
+  "name": "Burundi",
+  "iso_alpha2": "BI",
+  "iso_alpha3": "BDI",
+  "iso_numeric": "108",
+  "fips10": "BY",
+  "country_with_this_iso_alpha2": "Belarus",
+  "url": "https://reftables.vercel.app/code-lookup/by/"
+ },
+ {
+  "name": "Cambodia",
+  "iso_alpha2": "KH",
+  "iso_alpha3": "KHM",
+  "iso_numeric": "116",
+  "fips10": "CB",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/cb/"
+ },
+ {
+  "name": "Cayman Islands",
+  "iso_alpha2": "KY",
+  "iso_alpha3": "CYM",
+  "iso_numeric": "136",
+  "fips10": "CJ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/cj/"
+ },
+ {
+  "name": "Central African Republic",
+  "iso_alpha2": "CF",
+  "iso_alpha3": "CAF",
+  "iso_numeric": "140",
+  "fips10": "CT",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ct/"
+ },
+ {
+  "name": "Chad",
+  "iso_alpha2": "TD",
+  "iso_alpha3": "TCD",
+  "iso_numeric": "148",
+  "fips10": "CD",
+  "country_with_this_iso_alpha2": "Congo - Kinshasa",
+  "url": "https://reftables.vercel.app/code-lookup/cd/"
+ },
+ {
+  "name": "Chile",
+  "iso_alpha2": "CL",
+  "iso_alpha3": "CHL",
+  "iso_numeric": "152",
+  "fips10": "CI",
+  "country_with_this_iso_alpha2": "Côte d'Ivoire",
+  "url": "https://reftables.vercel.app/code-lookup/ci/"
+ },
+ {
+  "name": "China",
+  "iso_alpha2": "CN",
+  "iso_alpha3": "CHN",
+  "iso_numeric": "156",
+  "fips10": "CH",
+  "country_with_this_iso_alpha2": "Switzerland",
+  "url": "https://reftables.vercel.app/code-lookup/ch/"
+ },
+ {
+  "name": "Christmas Island",
+  "iso_alpha2": "CX",
+  "iso_alpha3": "CXR",
+  "iso_numeric": "162",
+  "fips10": "KT",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/kt/"
+ },
+ {
+  "name": "Cocos (Keeling) Islands",
+  "iso_alpha2": "CC",
+  "iso_alpha3": "CCK",
+  "iso_numeric": "166",
+  "fips10": "CK",
+  "country_with_this_iso_alpha2": "Cook Islands",
+  "url": "https://reftables.vercel.app/code-lookup/ck/"
+ },
+ {
+  "name": "Comoros",
+  "iso_alpha2": "KM",
+  "iso_alpha3": "COM",
+  "iso_numeric": "174",
+  "fips10": "CN",
+  "country_with_this_iso_alpha2": "China",
+  "url": "https://reftables.vercel.app/code-lookup/cn/"
+ },
+ {
+  "name": "Congo - Brazzaville",
+  "iso_alpha2": "CG",
+  "iso_alpha3": "COG",
+  "iso_numeric": "178",
+  "fips10": "CF",
+  "country_with_this_iso_alpha2": "Central African Republic",
+  "url": "https://reftables.vercel.app/code-lookup/cf/"
+ },
+ {
+  "name": "Congo - Kinshasa",
+  "iso_alpha2": "CD",
+  "iso_alpha3": "COD",
+  "iso_numeric": "180",
+  "fips10": "CG",
+  "country_with_this_iso_alpha2": "Congo - Brazzaville",
+  "url": "https://reftables.vercel.app/code-lookup/cg/"
+ },
+ {
+  "name": "Cook Islands",
+  "iso_alpha2": "CK",
+  "iso_alpha3": "COK",
+  "iso_numeric": "184",
+  "fips10": "CW",
+  "country_with_this_iso_alpha2": "Curaçao",
+  "url": "https://reftables.vercel.app/code-lookup/cw/"
+ },
+ {
+  "name": "Costa Rica",
+  "iso_alpha2": "CR",
+  "iso_alpha3": "CRI",
+  "iso_numeric": "188",
+  "fips10": "CS",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/cs/"
+ },
+ {
+  "name": "Côte d'Ivoire",
+  "iso_alpha2": "CI",
+  "iso_alpha3": "CIV",
+  "iso_numeric": "384",
+  "fips10": "IV",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/iv/"
+ },
+ {
+  "name": "Czechia",
+  "iso_alpha2": "CZ",
+  "iso_alpha3": "CZE",
+  "iso_numeric": "203",
+  "fips10": "EZ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ez/"
+ },
+ {
+  "name": "Denmark",
+  "iso_alpha2": "DK",
+  "iso_alpha3": "DNK",
+  "iso_numeric": "208",
+  "fips10": "DA",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/da/"
+ },
+ {
+  "name": "Dominica",
+  "iso_alpha2": "DM",
+  "iso_alpha3": "DMA",
+  "iso_numeric": "212",
+  "fips10": "DO",
+  "country_with_this_iso_alpha2": "Dominican Republic",
+  "url": "https://reftables.vercel.app/code-lookup/do/"
+ },
+ {
+  "name": "Dominican Republic",
+  "iso_alpha2": "DO",
+  "iso_alpha3": "DOM",
+  "iso_numeric": "214",
+  "fips10": "DR",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/dr/"
+ },
+ {
+  "name": "El Salvador",
+  "iso_alpha2": "SV",
+  "iso_alpha3": "SLV",
+  "iso_numeric": "222",
+  "fips10": "ES",
+  "country_with_this_iso_alpha2": "Spain",
+  "url": "https://reftables.vercel.app/code-lookup/es/"
+ },
+ {
+  "name": "Equatorial Guinea",
+  "iso_alpha2": "GQ",
+  "iso_alpha3": "GNQ",
+  "iso_numeric": "226",
+  "fips10": "EK",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ek/"
+ },
+ {
+  "name": "Estonia",
+  "iso_alpha2": "EE",
+  "iso_alpha3": "EST",
+  "iso_numeric": "233",
+  "fips10": "EN",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/en/"
+ },
+ {
+  "name": "Eswatini",
+  "iso_alpha2": "SZ",
+  "iso_alpha3": "SWZ",
+  "iso_numeric": "748",
+  "fips10": "WZ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/wz/"
+ },
+ {
+  "name": "French Guiana",
+  "iso_alpha2": "GF",
+  "iso_alpha3": "GUF",
+  "iso_numeric": "254",
+  "fips10": "FG",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/fg/"
+ },
+ {
+  "name": "French Polynesia",
+  "iso_alpha2": "PF",
+  "iso_alpha3": "PYF",
+  "iso_numeric": "258",
+  "fips10": "FP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/fp/"
+ },
+ {
+  "name": "French Southern and Antarctic Lands",
+  "iso_alpha2": "TF",
+  "iso_alpha3": "ATF",
+  "iso_numeric": "260",
+  "fips10": "FS",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/fs/"
+ },
+ {
+  "name": "Gabon",
+  "iso_alpha2": "GA",
+  "iso_alpha3": "GAB",
+  "iso_numeric": "266",
+  "fips10": "GB",
+  "country_with_this_iso_alpha2": "United Kingdom",
+  "url": "https://reftables.vercel.app/code-lookup/gb/"
+ },
+ {
+  "name": "Gambia",
+  "iso_alpha2": "GM",
+  "iso_alpha3": "GMB",
+  "iso_numeric": "270",
+  "fips10": "GA",
+  "country_with_this_iso_alpha2": "Gabon",
+  "url": "https://reftables.vercel.app/code-lookup/ga/"
+ },
+ {
+  "name": "Georgia",
+  "iso_alpha2": "GE",
+  "iso_alpha3": "GEO",
+  "iso_numeric": "268",
+  "fips10": "GG",
+  "country_with_this_iso_alpha2": "Guernsey",
+  "url": "https://reftables.vercel.app/code-lookup/gg/"
+ },
+ {
+  "name": "Germany",
+  "iso_alpha2": "DE",
+  "iso_alpha3": "DEU",
+  "iso_numeric": "276",
+  "fips10": "GM",
+  "country_with_this_iso_alpha2": "Gambia",
+  "url": "https://reftables.vercel.app/code-lookup/gm/"
+ },
+ {
+  "name": "Grenada",
+  "iso_alpha2": "GD",
+  "iso_alpha3": "GRD",
+  "iso_numeric": "308",
+  "fips10": "GJ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/gj/"
+ },
+ {
+  "name": "Guam",
+  "iso_alpha2": "GU",
+  "iso_alpha3": "GUM",
+  "iso_numeric": "316",
+  "fips10": "GQ",
+  "country_with_this_iso_alpha2": "Equatorial Guinea",
+  "url": "https://reftables.vercel.app/code-lookup/gq/"
+ },
+ {
+  "name": "Guernsey",
+  "iso_alpha2": "GG",
+  "iso_alpha3": "GGY",
+  "iso_numeric": "831",
+  "fips10": "GK",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/gk/"
+ },
+ {
+  "name": "Guinea",
+  "iso_alpha2": "GN",
+  "iso_alpha3": "GIN",
+  "iso_numeric": "324",
+  "fips10": "GV",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/gv/"
+ },
+ {
+  "name": "Guinea-Bissau",
+  "iso_alpha2": "GW",
+  "iso_alpha3": "GNB",
+  "iso_numeric": "624",
+  "fips10": "PU",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/pu/"
+ },
+ {
+  "name": "Haiti",
+  "iso_alpha2": "HT",
+  "iso_alpha3": "HTI",
+  "iso_numeric": "332",
+  "fips10": "HA",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ha/"
+ },
+ {
+  "name": "Honduras",
+  "iso_alpha2": "HN",
+  "iso_alpha3": "HND",
+  "iso_numeric": "340",
+  "fips10": "HO",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ho/"
+ },
+ {
+  "name": "Iceland",
+  "iso_alpha2": "IS",
+  "iso_alpha3": "ISL",
+  "iso_numeric": "352",
+  "fips10": "IC",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ic/"
+ },
+ {
+  "name": "Iraq",
+  "iso_alpha2": "IQ",
+  "iso_alpha3": "IRQ",
+  "iso_numeric": "368",
+  "fips10": "IZ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/iz/"
+ },
+ {
+  "name": "Ireland",
+  "iso_alpha2": "IE",
+  "iso_alpha3": "IRL",
+  "iso_numeric": "372",
+  "fips10": "EI",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ei/"
+ },
+ {
+  "name": "Israel",
+  "iso_alpha2": "IL",
+  "iso_alpha3": "ISR",
+  "iso_numeric": "376",
+  "fips10": "IS",
+  "country_with_this_iso_alpha2": "Iceland",
+  "url": "https://reftables.vercel.app/code-lookup/is/"
+ },
+ {
+  "name": "Japan",
+  "iso_alpha2": "JP",
+  "iso_alpha3": "JPN",
+  "iso_numeric": "392",
+  "fips10": "JA",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ja/"
+ },
+ {
+  "name": "Kiribati",
+  "iso_alpha2": "KI",
+  "iso_alpha3": "KIR",
+  "iso_numeric": "296",
+  "fips10": "KR",
+  "country_with_this_iso_alpha2": "South Korea",
+  "url": "https://reftables.vercel.app/code-lookup/kr/"
+ },
+ {
+  "name": "Kuwait",
+  "iso_alpha2": "KW",
+  "iso_alpha3": "KWT",
+  "iso_numeric": "414",
+  "fips10": "KU",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ku/"
+ },
+ {
+  "name": "Latvia",
+  "iso_alpha2": "LV",
+  "iso_alpha3": "LVA",
+  "iso_numeric": "428",
+  "fips10": "LG",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/lg/"
+ },
+ {
+  "name": "Lebanon",
+  "iso_alpha2": "LB",
+  "iso_alpha3": "LBN",
+  "iso_numeric": "422",
+  "fips10": "LE",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/le/"
+ },
+ {
+  "name": "Lesotho",
+  "iso_alpha2": "LS",
+  "iso_alpha3": "LSO",
+  "iso_numeric": "426",
+  "fips10": "LT",
+  "country_with_this_iso_alpha2": "Lithuania",
+  "url": "https://reftables.vercel.app/code-lookup/lt/"
+ },
+ {
+  "name": "Liberia",
+  "iso_alpha2": "LR",
+  "iso_alpha3": "LBR",
+  "iso_numeric": "430",
+  "fips10": "LI",
+  "country_with_this_iso_alpha2": "Liechtenstein",
+  "url": "https://reftables.vercel.app/code-lookup/li/"
+ },
+ {
+  "name": "Liechtenstein",
+  "iso_alpha2": "LI",
+  "iso_alpha3": "LIE",
+  "iso_numeric": "438",
+  "fips10": "LS",
+  "country_with_this_iso_alpha2": "Lesotho",
+  "url": "https://reftables.vercel.app/code-lookup/ls/"
+ },
+ {
+  "name": "Lithuania",
+  "iso_alpha2": "LT",
+  "iso_alpha3": "LTU",
+  "iso_numeric": "440",
+  "fips10": "LH",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/lh/"
+ },
+ {
+  "name": "Macao",
+  "iso_alpha2": "MO",
+  "iso_alpha3": "MAC",
+  "iso_numeric": "446",
+  "fips10": "MC",
+  "country_with_this_iso_alpha2": "Monaco",
+  "url": "https://reftables.vercel.app/code-lookup/mc/"
+ },
+ {
+  "name": "Madagascar",
+  "iso_alpha2": "MG",
+  "iso_alpha3": "MDG",
+  "iso_numeric": "450",
+  "fips10": "MA",
+  "country_with_this_iso_alpha2": "Morocco",
+  "url": "https://reftables.vercel.app/code-lookup/ma/"
+ },
+ {
+  "name": "Malawi",
+  "iso_alpha2": "MW",
+  "iso_alpha3": "MWI",
+  "iso_numeric": "454",
+  "fips10": "MI",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/mi/"
+ },
+ {
+  "name": "Marshall Islands",
+  "iso_alpha2": "MH",
+  "iso_alpha3": "MHL",
+  "iso_numeric": "584",
+  "fips10": "RM",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/rm/"
+ },
+ {
+  "name": "Martinique",
+  "iso_alpha2": "MQ",
+  "iso_alpha3": "MTQ",
+  "iso_numeric": "474",
+  "fips10": "MB",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/mb/"
+ },
+ {
+  "name": "Mauritius",
+  "iso_alpha2": "MU",
+  "iso_alpha3": "MUS",
+  "iso_numeric": "480",
+  "fips10": "MP",
+  "country_with_this_iso_alpha2": "Northern Mariana Islands",
+  "url": "https://reftables.vercel.app/code-lookup/mp/"
+ },
+ {
+  "name": "Mayotte",
+  "iso_alpha2": "YT",
+  "iso_alpha3": "MYT",
+  "iso_numeric": "175",
+  "fips10": "MF",
+  "country_with_this_iso_alpha2": "St. Martin",
+  "url": "https://reftables.vercel.app/code-lookup/mf/"
+ },
+ {
+  "name": "Monaco",
+  "iso_alpha2": "MC",
+  "iso_alpha3": "MCO",
+  "iso_numeric": "492",
+  "fips10": "MN",
+  "country_with_this_iso_alpha2": "Mongolia",
+  "url": "https://reftables.vercel.app/code-lookup/mn/"
+ },
+ {
+  "name": "Mongolia",
+  "iso_alpha2": "MN",
+  "iso_alpha3": "MNG",
+  "iso_numeric": "496",
+  "fips10": "MG",
+  "country_with_this_iso_alpha2": "Madagascar",
+  "url": "https://reftables.vercel.app/code-lookup/mg/"
+ },
+ {
+  "name": "Montenegro",
+  "iso_alpha2": "ME",
+  "iso_alpha3": "MNE",
+  "iso_numeric": "499",
+  "fips10": "MJ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/mj/"
+ },
+ {
+  "name": "Montserrat",
+  "iso_alpha2": "MS",
+  "iso_alpha3": "MSR",
+  "iso_numeric": "500",
+  "fips10": "MH",
+  "country_with_this_iso_alpha2": "Marshall Islands",
+  "url": "https://reftables.vercel.app/code-lookup/mh/"
+ },
+ {
+  "name": "Morocco",
+  "iso_alpha2": "MA",
+  "iso_alpha3": "MAR",
+  "iso_numeric": "504",
+  "fips10": "MO",
+  "country_with_this_iso_alpha2": "Macao",
+  "url": "https://reftables.vercel.app/code-lookup/mo/"
+ },
+ {
+  "name": "Myanmar (Burma)",
+  "iso_alpha2": "MM",
+  "iso_alpha3": "MMR",
+  "iso_numeric": "104",
+  "fips10": "BM",
+  "country_with_this_iso_alpha2": "Bermuda",
+  "url": "https://reftables.vercel.app/code-lookup/bm/"
+ },
+ {
+  "name": "Namibia",
+  "iso_alpha2": "NA",
+  "iso_alpha3": "NAM",
+  "iso_numeric": "516",
+  "fips10": "WA",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/wa/"
+ },
+ {
+  "name": "Nicaragua",
+  "iso_alpha2": "NI",
+  "iso_alpha3": "NIC",
+  "iso_numeric": "558",
+  "fips10": "NU",
+  "country_with_this_iso_alpha2": "Niue",
+  "url": "https://reftables.vercel.app/code-lookup/nu/"
+ },
+ {
+  "name": "Niger",
+  "iso_alpha2": "NE",
+  "iso_alpha3": "NER",
+  "iso_numeric": "562",
+  "fips10": "NG",
+  "country_with_this_iso_alpha2": "Nigeria",
+  "url": "https://reftables.vercel.app/code-lookup/ng/"
+ },
+ {
+  "name": "Nigeria",
+  "iso_alpha2": "NG",
+  "iso_alpha3": "NGA",
+  "iso_numeric": "566",
+  "fips10": "NI",
+  "country_with_this_iso_alpha2": "Nicaragua",
+  "url": "https://reftables.vercel.app/code-lookup/ni/"
+ },
+ {
+  "name": "Niue",
+  "iso_alpha2": "NU",
+  "iso_alpha3": "NIU",
+  "iso_numeric": "570",
+  "fips10": "NE",
+  "country_with_this_iso_alpha2": "Niger",
+  "url": "https://reftables.vercel.app/code-lookup/ne/"
+ },
+ {
+  "name": "North Korea",
+  "iso_alpha2": "KP",
+  "iso_alpha3": "PRK",
+  "iso_numeric": "408",
+  "fips10": "KN",
+  "country_with_this_iso_alpha2": "St. Kitts & Nevis",
+  "url": "https://reftables.vercel.app/code-lookup/kn/"
+ },
+ {
+  "name": "Northern Mariana Islands",
+  "iso_alpha2": "MP",
+  "iso_alpha3": "MNP",
+  "iso_numeric": "580",
+  "fips10": "CQ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/cq/"
+ },
+ {
+  "name": "Oman",
+  "iso_alpha2": "OM",
+  "iso_alpha3": "OMN",
+  "iso_numeric": "512",
+  "fips10": "MU",
+  "country_with_this_iso_alpha2": "Mauritius",
+  "url": "https://reftables.vercel.app/code-lookup/mu/"
+ },
+ {
+  "name": "Palau",
+  "iso_alpha2": "PW",
+  "iso_alpha3": "PLW",
+  "iso_numeric": "585",
+  "fips10": "PS",
+  "country_with_this_iso_alpha2": "Palestinian Territories",
+  "url": "https://reftables.vercel.app/code-lookup/ps/"
+ },
+ {
+  "name": "Panama",
+  "iso_alpha2": "PA",
+  "iso_alpha3": "PAN",
+  "iso_numeric": "591",
+  "fips10": "PM",
+  "country_with_this_iso_alpha2": "St. Pierre & Miquelon",
+  "url": "https://reftables.vercel.app/code-lookup/pm/"
+ },
+ {
+  "name": "Papua New Guinea",
+  "iso_alpha2": "PG",
+  "iso_alpha3": "PNG",
+  "iso_numeric": "598",
+  "fips10": "PP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/pp/"
+ },
+ {
+  "name": "Paraguay",
+  "iso_alpha2": "PY",
+  "iso_alpha3": "PRY",
+  "iso_numeric": "600",
+  "fips10": "PA",
+  "country_with_this_iso_alpha2": "Panama",
+  "url": "https://reftables.vercel.app/code-lookup/pa/"
+ },
+ {
+  "name": "Philippines",
+  "iso_alpha2": "PH",
+  "iso_alpha3": "PHL",
+  "iso_numeric": "608",
+  "fips10": "RP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/rp/"
+ },
+ {
+  "name": "Pitcairn Islands",
+  "iso_alpha2": "PN",
+  "iso_alpha3": "PCN",
+  "iso_numeric": "612",
+  "fips10": "PC",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/pc/"
+ },
+ {
+  "name": "Portugal",
+  "iso_alpha2": "PT",
+  "iso_alpha3": "PRT",
+  "iso_numeric": "620",
+  "fips10": "PO",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/po/"
+ },
+ {
+  "name": "Puerto Rico",
+  "iso_alpha2": "PR",
+  "iso_alpha3": "PRI",
+  "iso_numeric": "630",
+  "fips10": "RQ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/rq/"
+ },
+ {
+  "name": "Russia",
+  "iso_alpha2": "RU",
+  "iso_alpha3": "RUS",
+  "iso_numeric": "643",
+  "fips10": "RS",
+  "country_with_this_iso_alpha2": "Serbia",
+  "url": "https://reftables.vercel.app/code-lookup/rs/"
+ },
+ {
+  "name": "São Tomé & Príncipe",
+  "iso_alpha2": "ST",
+  "iso_alpha3": "STP",
+  "iso_numeric": "678",
+  "fips10": "TP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/tp/"
+ },
+ {
+  "name": "Senegal",
+  "iso_alpha2": "SN",
+  "iso_alpha3": "SEN",
+  "iso_numeric": "686",
+  "fips10": "SG",
+  "country_with_this_iso_alpha2": "Singapore",
+  "url": "https://reftables.vercel.app/code-lookup/sg/"
+ },
+ {
+  "name": "Seychelles",
+  "iso_alpha2": "SC",
+  "iso_alpha3": "SYC",
+  "iso_numeric": "690",
+  "fips10": "SE",
+  "country_with_this_iso_alpha2": "Sweden",
+  "url": "https://reftables.vercel.app/code-lookup/se/"
+ },
+ {
+  "name": "Singapore",
+  "iso_alpha2": "SG",
+  "iso_alpha3": "SGP",
+  "iso_numeric": "702",
+  "fips10": "SN",
+  "country_with_this_iso_alpha2": "Senegal",
+  "url": "https://reftables.vercel.app/code-lookup/sn/"
+ },
+ {
+  "name": "Slovakia",
+  "iso_alpha2": "SK",
+  "iso_alpha3": "SVK",
+  "iso_numeric": "703",
+  "fips10": "LO",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/lo/"
+ },
+ {
+  "name": "Solomon Islands",
+  "iso_alpha2": "SB",
+  "iso_alpha3": "SLB",
+  "iso_numeric": "090",
+  "fips10": "BP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/bp/"
+ },
+ {
+  "name": "South Africa",
+  "iso_alpha2": "ZA",
+  "iso_alpha3": "ZAF",
+  "iso_numeric": "710",
+  "fips10": "SF",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/sf/"
+ },
+ {
+  "name": "South Georgia & South Sandwich Islands",
+  "iso_alpha2": "GS",
+  "iso_alpha3": "SGS",
+  "iso_numeric": "239",
+  "fips10": "SX",
+  "country_with_this_iso_alpha2": "Sint Maarten",
+  "url": "https://reftables.vercel.app/code-lookup/sx/"
+ },
+ {
+  "name": "South Korea",
+  "iso_alpha2": "KR",
+  "iso_alpha3": "KOR",
+  "iso_numeric": "410",
+  "fips10": "KS",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ks/"
+ },
+ {
+  "name": "Spain",
+  "iso_alpha2": "ES",
+  "iso_alpha3": "ESP",
+  "iso_numeric": "724",
+  "fips10": "SP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/sp/"
+ },
+ {
+  "name": "Sri Lanka",
+  "iso_alpha2": "LK",
+  "iso_alpha3": "LKA",
+  "iso_numeric": "144",
+  "fips10": "CE",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ce/"
+ },
+ {
+  "name": "St. Barthélemy",
+  "iso_alpha2": "BL",
+  "iso_alpha3": "BLM",
+  "iso_numeric": "652",
+  "fips10": "TB",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/tb/"
+ },
+ {
+  "name": "St. Kitts & Nevis",
+  "iso_alpha2": "KN",
+  "iso_alpha3": "KNA",
+  "iso_numeric": "659",
+  "fips10": "SC",
+  "country_with_this_iso_alpha2": "Seychelles",
+  "url": "https://reftables.vercel.app/code-lookup/sc/"
+ },
+ {
+  "name": "St. Lucia",
+  "iso_alpha2": "LC",
+  "iso_alpha3": "LCA",
+  "iso_numeric": "662",
+  "fips10": "ST",
+  "country_with_this_iso_alpha2": "São Tomé & Príncipe",
+  "url": "https://reftables.vercel.app/code-lookup/st/"
+ },
+ {
+  "name": "St. Martin",
+  "iso_alpha2": "MF",
+  "iso_alpha3": "MAF",
+  "iso_numeric": "663",
+  "fips10": "RN",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/rn/"
+ },
+ {
+  "name": "St. Pierre & Miquelon",
+  "iso_alpha2": "PM",
+  "iso_alpha3": "SPM",
+  "iso_numeric": "666",
+  "fips10": "SB",
+  "country_with_this_iso_alpha2": "Solomon Islands",
+  "url": "https://reftables.vercel.app/code-lookup/sb/"
+ },
+ {
+  "name": "Sudan",
+  "iso_alpha2": "SD",
+  "iso_alpha3": "SDN",
+  "iso_numeric": "729",
+  "fips10": "SU",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/su/"
+ },
+ {
+  "name": "Suriname",
+  "iso_alpha2": "SR",
+  "iso_alpha3": "SUR",
+  "iso_numeric": "740",
+  "fips10": "NS",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ns/"
+ },
+ {
+  "name": "Sweden",
+  "iso_alpha2": "SE",
+  "iso_alpha3": "SWE",
+  "iso_numeric": "752",
+  "fips10": "SW",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/sw/"
+ },
+ {
+  "name": "Switzerland",
+  "iso_alpha2": "CH",
+  "iso_alpha3": "CHE",
+  "iso_numeric": "756",
+  "fips10": "SZ",
+  "country_with_this_iso_alpha2": "Eswatini",
+  "url": "https://reftables.vercel.app/code-lookup/sz/"
+ },
+ {
+  "name": "Tajikistan",
+  "iso_alpha2": "TJ",
+  "iso_alpha3": "TJK",
+  "iso_numeric": "762",
+  "fips10": "TI",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ti/"
+ },
+ {
+  "name": "Timor-Leste",
+  "iso_alpha2": "TL",
+  "iso_alpha3": "TLS",
+  "iso_numeric": "626",
+  "fips10": "TT",
+  "country_with_this_iso_alpha2": "Trinidad & Tobago",
+  "url": "https://reftables.vercel.app/code-lookup/tt/"
+ },
+ {
+  "name": "Togo",
+  "iso_alpha2": "TG",
+  "iso_alpha3": "TGO",
+  "iso_numeric": "768",
+  "fips10": "TO",
+  "country_with_this_iso_alpha2": "Tonga",
+  "url": "https://reftables.vercel.app/code-lookup/to/"
+ },
+ {
+  "name": "Tokelau",
+  "iso_alpha2": "TK",
+  "iso_alpha3": "TKL",
+  "iso_numeric": "772",
+  "fips10": "TL",
+  "country_with_this_iso_alpha2": "Timor-Leste",
+  "url": "https://reftables.vercel.app/code-lookup/tl/"
+ },
+ {
+  "name": "Tonga",
+  "iso_alpha2": "TO",
+  "iso_alpha3": "TON",
+  "iso_numeric": "776",
+  "fips10": "TN",
+  "country_with_this_iso_alpha2": "Tunisia",
+  "url": "https://reftables.vercel.app/code-lookup/tn/"
+ },
+ {
+  "name": "Trinidad & Tobago",
+  "iso_alpha2": "TT",
+  "iso_alpha3": "TTO",
+  "iso_numeric": "780",
+  "fips10": "TD",
+  "country_with_this_iso_alpha2": "Chad",
+  "url": "https://reftables.vercel.app/code-lookup/td/"
+ },
+ {
+  "name": "Tunisia",
+  "iso_alpha2": "TN",
+  "iso_alpha3": "TUN",
+  "iso_numeric": "788",
+  "fips10": "TS",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ts/"
+ },
+ {
+  "name": "Türkiye",
+  "iso_alpha2": "TR",
+  "iso_alpha3": "TUR",
+  "iso_numeric": "792",
+  "fips10": "TU",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/tu/"
+ },
+ {
+  "name": "Turkmenistan",
+  "iso_alpha2": "TM",
+  "iso_alpha3": "TKM",
+  "iso_numeric": "795",
+  "fips10": "TX",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/tx/"
+ },
+ {
+  "name": "Turks & Caicos Islands",
+  "iso_alpha2": "TC",
+  "iso_alpha3": "TCA",
+  "iso_numeric": "796",
+  "fips10": "TK",
+  "country_with_this_iso_alpha2": "Tokelau",
+  "url": "https://reftables.vercel.app/code-lookup/tk/"
+ },
+ {
+  "name": "U.S. Virgin Islands",
+  "iso_alpha2": "VI",
+  "iso_alpha3": "VIR",
+  "iso_numeric": "850",
+  "fips10": "VQ",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/vq/"
+ },
+ {
+  "name": "Ukraine",
+  "iso_alpha2": "UA",
+  "iso_alpha3": "UKR",
+  "iso_numeric": "804",
+  "fips10": "UP",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/up/"
+ },
+ {
+  "name": "United Kingdom",
+  "iso_alpha2": "GB",
+  "iso_alpha3": "GBR",
+  "iso_numeric": "826",
+  "fips10": "UK",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/uk/"
+ },
+ {
+  "name": "Vanuatu",
+  "iso_alpha2": "VU",
+  "iso_alpha3": "VUT",
+  "iso_numeric": "548",
+  "fips10": "NH",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/nh/"
+ },
+ {
+  "name": "Vatican City",
+  "iso_alpha2": "VA",
+  "iso_alpha3": "VAT",
+  "iso_numeric": "336",
+  "fips10": "VT",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/vt/"
+ },
+ {
+  "name": "Vietnam",
+  "iso_alpha2": "VN",
+  "iso_alpha3": "VNM",
+  "iso_numeric": "704",
+  "fips10": "VM",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/vm/"
+ },
+ {
+  "name": "Western Sahara",
+  "iso_alpha2": "EH",
+  "iso_alpha3": "ESH",
+  "iso_numeric": "732",
+  "fips10": "WI",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/wi/"
+ },
+ {
+  "name": "Yemen",
+  "iso_alpha2": "YE",
+  "iso_alpha3": "YEM",
+  "iso_numeric": "887",
+  "fips10": "YM",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/ym/"
+ },
+ {
+  "name": "Zambia",
+  "iso_alpha2": "ZM",
+  "iso_alpha3": "ZMB",
+  "iso_numeric": "894",
+  "fips10": "ZA",
+  "country_with_this_iso_alpha2": "South Africa",
+  "url": "https://reftables.vercel.app/code-lookup/za/"
+ },
+ {
+  "name": "Zimbabwe",
+  "iso_alpha2": "ZW",
+  "iso_alpha3": "ZWE",
+  "iso_numeric": "716",
+  "fips10": "ZI",
+  "country_with_this_iso_alpha2": "",
+  "url": "https://reftables.vercel.app/code-lookup/zi/"
+ }
+]

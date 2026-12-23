@@ -1,185 +1,185 @@
-iso639_1,name,iso639_3,iso639_2_bibliographic,default_script,locales,official_in
-aa,Afar,aar,,,,
-ab,Abkhazian,abk,,Cyrl,,GE
-ae,Avestan,ave,,,,
-af,Afrikaans,afr,,Latn,af-NA af-ZA,ZA
-ak,Akan,aka twi,,,ak-GH,GH
-am,Amharic,amh,,Ethi,am-ET,ET
-an,Aragonese,arg,,,,
-ar,Arabic,ara,,Arab,ar-AE ar-BH ar-DJ ar-DZ ar-EG ar-EH ar-ER ar-IL ar-IQ ar-JO ar-KM ar-KW ar-LB ar-LY ar-MA ar-MR ar-OM ar-PS ar-QA ar-SA ar-SD ar-SO ar-SS ar-SY ar-TD ar-TN ar-YE,AE BH DJ DZ EG EH ER IL IQ JO KM KW LB LY MA MR OM PS QA SA SD SO SY TD TN YE
-as,Assamese,asm,,Beng,as-IN,IN
-av,Avaric,ava,,,,RU
-ay,Aymara,aym,,Latn,,BO
-az,Azerbaijani,aze,,,,AZ IQ RU
-ba,Bashkir,bak,,,ba-RU,RU
-be,Belarusian,bel,,Cyrl,be-BY,BY
-bg,Bulgarian,bul,,Cyrl,bg-BG,BG
-bi,Bislama,bis,,,,VU
-bm,Bambara,bam,,,bm-ML,
-bn,Bangla,ben,,Beng,bn-BD bn-IN,BD IN
-bo,Tibetan,bod,tib,,bo-CN bo-IN,CN
-br,Breton,bre,,,br-FR,
-bs,Bosnian,bos,,Latn,,BA
-ca,Catalan,cat,,Latn,ca-AD ca-ES ca-FR ca-IT,AD ES
-ce,Chechen,che,,,ce-RU,RU
-ch,Chamorro,cha,,Latn,,GU
-co,Corsican,cos,,,,
-cr,Cree,cre,,,,
-cs,Czech,ces,cze,Latn,cs-CZ,CZ
-cu,Church Slavic,chu,,,,
-cv,Chuvash,chv,,,cv-RU,
-cy,Welsh,cym,wel,Latn,cy-GB,GB
-da,Danish,dan,,Latn,da-DK da-GL,DK
-de,German,deu,ger,Latn,de-AT de-BE de-CH de-DE de-IT de-LI de-LU,AT BE CH DE DK LI LU PL
-dv,Divehi,div,,Thaa,,MV
-dz,Dzongkha,dzo,,Tibt,dz-BT,BT
-ee,Ewe,ewe,,,ee-GH ee-TG,GH
-el,Greek,ell,gre,Grek,el-CY el-GR,CY GR
-en,English,eng,,Latn,en-AE en-AG en-AI en-AS en-AT en-AU en-BB en-BE en-BI en-BM en-BS en-BW en-BZ en-CA en-CC en-CH en-CK en-CM en-CX en-CY en-CZ en-DE en-DG en-DK en-DM en-EE en-ER en-ES en-FI en-FJ en-FK en-FM en-FR en-GB en-GD en-GE en-GG en-GH en-GI en-GM en-GS en-GU en-GY en-HK en-HU en-ID en-IE en-IL en-IM en-IN en-IO en-IT en-JE en-JM en-JP en-KE en-KI en-KN en-KY en-LC en-LR en-LS en-LT en-LV en-MG en-MH en-MO en-MP en-MS en-MT en-MU en-MV en-MW en-MY en-NA en-NF en-NG en-NL en-NO en-NR en-NU en-NZ en-PG en-PH en-PK en-PL en-PN en-PR en-PT en-PW en-RO en-RW en-SB en-SC en-SD en-SE en-SG en-SH en-SI en-SK en-SL en-SS en-SX en-SZ en-TC en-TK en-TO en-TT en-TV en-TZ en-UA en-UG en-UM en-US en-VC en-VG en-VI en-VU en-WS en-ZA en-ZM en-ZW,AG AI AS AU BB BI BM BS BW BZ CA CC CK CM CX DM ER FJ FK FM GB GD GG GH GI GM GS GU GY HK IE IM IN IO JE JM KE KI KN KY LC LR LS MG MH MP MS MT MU MW NA NF NG NR NU NZ PG PH PK PN PR PW RW SB SC SD SG SH SL SS SX SZ TC TK TO TT TV TZ UG UM US VC VG VI VU WS ZA ZM ZW
-eo,Esperanto,epo,,Latn,,
-es,Spanish,spa,,Latn,es-AR es-BO es-BR es-BZ es-CL es-CO es-CR es-CU es-DO es-EA es-EC es-ES es-GQ es-GT es-HN es-IC es-MX es-NI es-PA es-PE es-PH es-PR es-PY es-SV es-US es-UY es-VE,AR BO CL CO CR CU DO EC ES GQ GT HN MX NI PA PE PR PY SV US UY VE
-et,Estonian,est,,Latn,et-EE,EE
-eu,Basque,eus,baq,Latn,eu-ES,ES
-fa,Persian,fas,per,Arab,fa-AF fa-IR,AF IR
-ff,Fula,ful,,,,SN
-fi,Finnish,fin,,Latn,fi-FI,FI SE
-fj,Fijian,fij,,Latn,,FJ
-fo,Faroese,fao,,Latn,fo-DK fo-FO,FO
-fr,French,fra,fre,Latn,fr-BE fr-BF fr-BI fr-BJ fr-BL fr-CA fr-CD fr-CF fr-CG fr-CH fr-CI fr-CM fr-DJ fr-DZ fr-FR fr-GA fr-GF fr-GN fr-GP fr-GQ fr-HT fr-KM fr-LU fr-MA fr-MC fr-MF fr-MG fr-ML fr-MQ fr-MR fr-MU fr-NC fr-NE fr-PF fr-PM fr-RE fr-RW fr-SC fr-SN fr-SY fr-TD fr-TG fr-TN fr-VU fr-WF fr-YT,BE BF BI BJ BL CA CD CF CG CH CI CM DJ DZ FR GA GF GN GP GQ HT IT KM LU MA MC MF MG ML MQ MU NC NE PF PM RE RW SC SN TD TG TN VU WF YT
-fy,Western Frisian,fry,,Latn,fy-NL,NL
-ga,Irish,gle,,Latn,ga-GB ga-IE,GB IE
-gd,Scottish Gaelic,gla,,,gd-GB,GB
-gl,Galician,glg,,Latn,gl-ES,ES
-gn,Guarani,grn,,Latn,,PY
-gu,Gujarati,guj,,Gujr,gu-IN,IN
-gv,Manx,glv,,Latn,gv-IM,IM
-ha,Hausa,hau,,,ha-GH ha-NE ha-NG,
-he,Hebrew,heb,,Hebr,he-IL,IL
-hi,Hindi,hin,,Deva,hi-IN,IN
-ho,Hiri Motu,hmo,,,,PG
-hr,Croatian,hrv,,Latn,hr-BA hr-HR,AT BA HR RS
-ht,Haitian Creole,hat,,Latn,,HT
-hu,Hungarian,hun,,Latn,hu-HU,AT HU RS
-hy,Armenian,hye,arm,Armn,hy-AM,AM
-hz,Herero,her,,,,
-ia,Interlingua,ina,,,,
-id,Indonesian,ind,,Latn,id-ID,ID
-ie,Interlingue,ile,,,ie-EE,
-ig,Igbo,ibo,,,ig-NG,
-ii,Sichuan Yi,iii,,,ii-CN,
-ik,Inupiaq,ipk,,,,
-io,Ido,ido,,,,
-is,Icelandic,isl,ice,Latn,is-IS,IS
-it,Italian,ita,,Latn,it-CH it-IT it-SM it-VA,CH HR IT SM VA
-iu,Inuktitut,iku,,,,CA
-ja,Japanese,jpn,,Jpan,ja-JP,JP
-jv,Javanese,jav,,,jv-ID,
-ka,Georgian,kat,geo,Geor,ka-GE,GE
-kg,Kongo,kon,,,,CD
-ki,Kikuyu,kik,,,ki-KE,
-kj,Kuanyama,kua,,,,
-kk,Kazakh,kaz,,Cyrl,kk-KZ,KZ
-kl,Kalaallisut,kal,,Latn,kl-GL,DK GL
-km,Khmer,khm,,Khmr,km-KH,KH
-kn,Kannada,kan,,Knda,kn-IN,IN
-ko,Korean,kor,,Kore,ko-CN ko-KP ko-KR,CN KP KR
-kr,Kanuri,kau,,,,
-ks,Kashmiri,kas,,,,IN
-ku,Kurdish,kur,,,ku-TR,
-kv,Komi,kom,,,,RU
-kw,Cornish,cor,,,kw-GB,
-ky,Kyrgyz,kir,,,ky-KG,KG
-la,Latin,lat,,Latn,,
-lb,Luxembourgish,ltz,,Latn,lb-LU,LU
-lg,Ganda,lug,,,lg-UG,
-li,Limburgish,lim,,,,
-ln,Lingala,lin,,Latn,ln-AO ln-CD ln-CF ln-CG,CD
-lo,Lao,lao,,Laoo,lo-LA,LA
-lt,Lithuanian,lit,,Latn,lt-LT,LT PL
-lu,Luba-Katanga,lub,,,lu-CD,
-lv,Latvian,lav,,Latn,lv-LV,LV
-mg,Malagasy,mlg,,Latn,mg-MG,MG
-mh,Marshallese,mah,,Latn,,MH
-mi,Māori,mri,mao,,mi-NZ,NZ
-mk,Macedonian,mkd,mac,Cyrl,mk-MK,MK
-ml,Malayalam,mal,,Mlym,ml-IN,IN
-mn,Mongolian,mon,,,mn-MN,CN MN
-mr,Marathi,mar,,Deva,mr-IN,IN
-ms,Malay,msa,may,Latn,ms-BN ms-ID ms-MY ms-SG,BN MY SG
-mt,Maltese,mlt,,Latn,mt-MT,MT
-my,Burmese,mya,bur,Mymr,my-MM,MM
-na,Nauru,nau,,Latn,,NR
-nb,Norwegian Bokmål,nob,,Latn,nb-NO nb-SJ,NO SJ
-nd,North Ndebele,nde,,Latn,nd-ZW,ZW
-ne,Nepali,nep,,Deva,ne-IN ne-NP,IN NP
-ng,Ndonga,ndo,,,,
-nl,Dutch,nld,dut,Latn,nl-AW nl-BE nl-BQ nl-CW nl-NL nl-SR nl-SX,AW BE BQ CW NL SR SX
-nn,Norwegian Nynorsk,nno,,Latn,nn-NO,NO
-no,Norwegian,nor,,Latn,,NO
-nr,South Ndebele,nbl,,Latn,,ZA
-nv,Navajo,nav,,,,
-ny,Nyanja,nya,,Latn,,MW
-oc,Occitan,oci,,,oc-ES oc-FR,ES
-oj,Ojibwa,oji,,,,
-om,Oromo,orm,,Latn,om-ET om-KE,
-or,Odia,ori,,Orya,or-IN,IN
-os,Ossetic,oss,,,os-GE os-RU,GE
-pa,Punjabi,pan,,Guru,,IN
-pi,Pali,pli,,,,
-pl,Polish,pol,,Latn,pl-PL,PL
-ps,Pashto,pus,,Arab,ps-AF ps-PK,AF
-pt,Portuguese,por,,Latn,pt-AO pt-BR pt-CH pt-CV pt-GQ pt-GW pt-LU pt-MO pt-MZ pt-PT pt-ST pt-TL,AO BR CV GQ GW MO MZ PT ST TL
-qu,Quechua,que,,Latn,qu-BO qu-EC qu-PE,BO EC PE
-rm,Romansh,roh,,Latn,rm-CH,CH
-rn,Rundi,run,,Latn,rn-BI,BI
-ro,Romanian,mol ron,rum,Latn,ro-MD ro-RO,MD RO RS
-ru,Russian,rus,,Cyrl,ru-BY ru-KG ru-KZ ru-MD ru-RU ru-UA,BY KG KZ RU UA
-rw,Kinyarwanda,kin,,Latn,rw-RW,RW
-sa,Sanskrit,san,,,sa-IN,IN
-sc,Sardinian,srd,,,sc-IT,
-sd,Sindhi,snd,,,,IN
-se,Northern Sami,sme,,,se-FI se-NO se-SE,NO
-sg,Sango,sag,,Latn,sg-CF,CF
-sh,Serbo-Croatian,,,,,
-si,Sinhala,sin,,Sinh,si-LK,LK
-sk,Slovak,slk,slo,Latn,sk-SK,RS SK
-sl,Slovenian,slv,,Latn,sl-SI,AT SI
-sm,Samoan,smo,,Latn,,AS WS
-sn,Shona,sna,,,sn-ZW,ZW
-so,Somali,som,,Latn,so-DJ so-ET so-KE so-SO,SO
-sq,Albanian,sqi,alb,Latn,sq-AL sq-MK sq-XK,AL MK
-sr,Serbian,srp,,,,BA ME RS
-ss,Swati,ssw,,Latn,,SZ ZA
-st,Southern Sotho,sot,,Latn,st-LS st-ZA,LS ZA
-su,Sundanese,sun,,,,
-sv,Swedish,swe,,Latn,sv-AX sv-FI sv-SE,AX FI SE
-sw,Swahili,swa,,Latn,sw-CD sw-KE sw-TZ sw-UG,CD KE TZ UG
-ta,Tamil,tam,,Taml,ta-IN ta-LK ta-MY ta-SG,IN LK SG
-te,Telugu,tel,,Telu,te-IN,IN
-tg,Tajik,tgk,,,tg-TJ,TJ
-th,Thai,tha,,Thai,th-TH,TH
-ti,Tigrinya,tir,,Ethi,ti-ER ti-ET,ER
-tk,Turkmen,tuk,,,tk-TM,AF TM
-tl,Tagalog,,,Latn,,
-tn,Tswana,tsn,,Latn,tn-BW tn-ZA,BW ZA
-to,Tongan,ton,,Latn,to-TO,TO
-tr,Turkish,tur,,Latn,tr-CY tr-TR,CY TR
-ts,Tsonga,tso,,Latn,,ZA
-tt,Tatar,tat,,,tt-RU,RU
-tw,Twi,,,,,
-ty,Tahitian,tah,,,,PF
-ug,Uyghur,uig,,,ug-CN,CN
-uk,Ukrainian,ukr,,Cyrl,uk-UA,RS UA
-ur,Urdu,urd,,Arab,ur-IN ur-PK,IN PK
-uz,Uzbek,uzb,,,,AF UZ
-ve,Venda,ven,,Latn,,ZA
-vi,Vietnamese,vie,,Latn,vi-VN,VN
-vo,Volapük,vol,,,,
-wa,Walloon,wln,,,,
-wo,Wolof,wol,,,wo-SN,SN
-xh,Xhosa,xho,,Latn,xh-ZA,ZA
-yi,Yiddish,yid,,Hebr,yi-UA,
-yo,Yoruba,yor,,,yo-BJ yo-NG,NG
-za,Zhuang,zha,,,za-CN,CN
-zh,Chinese,zho,chi,,,CN HK MO SG TW
-zu,Zulu,zul,,Latn,zu-ZA,ZA
+iso639_1,name,iso639_3,iso639_2_bibliographic,default_script,locales,official_in,iso639_1_status
+aa,Afar,aar,,,,,current
+ab,Abkhazian,abk,,Cyrl,,GE,current
+ae,Avestan,ave,,,,,current
+af,Afrikaans,afr,,Latn,af-NA af-ZA,ZA,current
+ak,Akan,aka twi,,,ak-GH,GH,current
+am,Amharic,amh,,Ethi,am-ET,ET,current
+an,Aragonese,arg,,,,,current
+ar,Arabic,ara,,Arab,ar-AE ar-BH ar-DJ ar-DZ ar-EG ar-EH ar-ER ar-IL ar-IQ ar-JO ar-KM ar-KW ar-LB ar-LY ar-MA ar-MR ar-OM ar-PS ar-QA ar-SA ar-SD ar-SO ar-SS ar-SY ar-TD ar-TN ar-YE,AE BH DJ DZ EG EH ER IL IQ JO KM KW LB LY MA MR OM PS QA SA SD SO SY TD TN YE,current
+as,Assamese,asm,,Beng,as-IN,IN,current
+av,Avaric,ava,,,,RU,current
+ay,Aymara,aym,,Latn,,BO,current
+az,Azerbaijani,aze,,,,AZ IQ RU,current
+ba,Bashkir,bak,,,ba-RU,RU,current
+be,Belarusian,bel,,Cyrl,be-BY,BY,current
+bg,Bulgarian,bul,,Cyrl,bg-BG,BG,current
+bi,Bislama,bis,,,,VU,current
+bm,Bambara,bam,,,bm-ML,,current
+bn,Bangla,ben,,Beng,bn-BD bn-IN,BD IN,current
+bo,Tibetan,bod,tib,,bo-CN bo-IN,CN,current
+br,Breton,bre,,,br-FR,,current
+bs,Bosnian,bos,,Latn,,BA,current
+ca,Catalan,cat,,Latn,ca-AD ca-ES ca-FR ca-IT,AD ES,current
+ce,Chechen,che,,,ce-RU,RU,current
+ch,Chamorro,cha,,Latn,,GU,current
+co,Corsican,cos,,,,,current
+cr,Cree,cre,,,,,current
+cs,Czech,ces,cze,Latn,cs-CZ,CZ,current
+cu,Church Slavic,chu,,,,,current
+cv,Chuvash,chv,,,cv-RU,,current
+cy,Welsh,cym,wel,Latn,cy-GB,GB,current
+da,Danish,dan,,Latn,da-DK da-GL,DK,current
+de,German,deu,ger,Latn,de-AT de-BE de-CH de-DE de-IT de-LI de-LU,AT BE CH DE DK LI LU PL,current
+dv,Divehi,div,,Thaa,,MV,current
+dz,Dzongkha,dzo,,Tibt,dz-BT,BT,current
+ee,Ewe,ewe,,,ee-GH ee-TG,GH,current
+el,Greek,ell,gre,Grek,el-CY el-GR,CY GR,current
+en,English,eng,,Latn,en-AE en-AG en-AI en-AS en-AT en-AU en-BB en-BE en-BI en-BM en-BS en-BW en-BZ en-CA en-CC en-CH en-CK en-CM en-CX en-CY en-CZ en-DE en-DG en-DK en-DM en-EE en-ER en-ES en-FI en-FJ en-FK en-FM en-FR en-GB en-GD en-GE en-GG en-GH en-GI en-GM en-GS en-GU en-GY en-HK en-HU en-ID en-IE en-IL en-IM en-IN en-IO en-IT en-JE en-JM en-JP en-KE en-KI en-KN en-KY en-LC en-LR en-LS en-LT en-LV en-MG en-MH en-MO en-MP en-MS en-MT en-MU en-MV en-MW en-MY en-NA en-NF en-NG en-NL en-NO en-NR en-NU en-NZ en-PG en-PH en-PK en-PL en-PN en-PR en-PT en-PW en-RO en-RW en-SB en-SC en-SD en-SE en-SG en-SH en-SI en-SK en-SL en-SS en-SX en-SZ en-TC en-TK en-TO en-TT en-TV en-TZ en-UA en-UG en-UM en-US en-VC en-VG en-VI en-VU en-WS en-ZA en-ZM en-ZW,AG AI AS AU BB BI BM BS BW BZ CA CC CK CM CX DM ER FJ FK FM GB GD GG GH GI GM GS GU GY HK IE IM IN IO JE JM KE KI KN KY LC LR LS MG MH MP MS MT MU MW NA NF NG NR NU NZ PG PH PK PN PR PW RW SB SC SD SG SH SL SS SX SZ TC TK TO TT TV TZ UG UM US VC VG VI VU WS ZA ZM ZW,current
+eo,Esperanto,epo,,Latn,,,current
+es,Spanish,spa,,Latn,es-AR es-BO es-BR es-BZ es-CL es-CO es-CR es-CU es-DO es-EA es-EC es-ES es-GQ es-GT es-HN es-IC es-MX es-NI es-PA es-PE es-PH es-PR es-PY es-SV es-US es-UY es-VE,AR BO CL CO CR CU DO EC ES GQ GT HN MX NI PA PE PR PY SV US UY VE,current
+et,Estonian,est,,Latn,et-EE,EE,current
+eu,Basque,eus,baq,Latn,eu-ES,ES,current
+fa,Persian,fas,per,Arab,fa-AF fa-IR,AF IR,current
+ff,Fula,ful,,,,SN,current
+fi,Finnish,fin,,Latn,fi-FI,FI SE,current
+fj,Fijian,fij,,Latn,,FJ,current
+fo,Faroese,fao,,Latn,fo-DK fo-FO,FO,current
+fr,French,fra,fre,Latn,fr-BE fr-BF fr-BI fr-BJ fr-BL fr-CA fr-CD fr-CF fr-CG fr-CH fr-CI fr-CM fr-DJ fr-DZ fr-FR fr-GA fr-GF fr-GN fr-GP fr-GQ fr-HT fr-KM fr-LU fr-MA fr-MC fr-MF fr-MG fr-ML fr-MQ fr-MR fr-MU fr-NC fr-NE fr-PF fr-PM fr-RE fr-RW fr-SC fr-SN fr-SY fr-TD fr-TG fr-TN fr-VU fr-WF fr-YT,BE BF BI BJ BL CA CD CF CG CH CI CM DJ DZ FR GA GF GN GP GQ HT IT KM LU MA MC MF MG ML MQ MU NC NE PF PM RE RW SC SN TD TG TN VU WF YT,current
+fy,Western Frisian,fry,,Latn,fy-NL,NL,current
+ga,Irish,gle,,Latn,ga-GB ga-IE,GB IE,current
+gd,Scottish Gaelic,gla,,,gd-GB,GB,current
+gl,Galician,glg,,Latn,gl-ES,ES,current
+gn,Guarani,grn,,Latn,,PY,current
+gu,Gujarati,guj,,Gujr,gu-IN,IN,current
+gv,Manx,glv,,Latn,gv-IM,IM,current
+ha,Hausa,hau,,,ha-GH ha-NE ha-NG,,current
+he,Hebrew,heb,,Hebr,he-IL,IL,current
+hi,Hindi,hin,,Deva,hi-IN,IN,current
+ho,Hiri Motu,hmo,,,,PG,current
+hr,Croatian,hrv,,Latn,hr-BA hr-HR,AT BA HR RS,current
+ht,Haitian Creole,hat,,Latn,,HT,current
+hu,Hungarian,hun,,Latn,hu-HU,AT HU RS,current
+hy,Armenian,hye,arm,Armn,hy-AM,AM,current
+hz,Herero,her,,,,,current
+ia,Interlingua,ina,,,,,current
+id,Indonesian,ind,,Latn,id-ID,ID,current
+ie,Interlingue,ile,,,ie-EE,,current
+ig,Igbo,ibo,,,ig-NG,,current
+ii,Sichuan Yi,iii,,,ii-CN,,current
+ik,Inupiaq,ipk,,,,,current
+io,Ido,ido,,,,,current
+is,Icelandic,isl,ice,Latn,is-IS,IS,current
+it,Italian,ita,,Latn,it-CH it-IT it-SM it-VA,CH HR IT SM VA,current
+iu,Inuktitut,iku,,,,CA,current
+ja,Japanese,jpn,,Jpan,ja-JP,JP,current
+jv,Javanese,jav,,,jv-ID,,current
+ka,Georgian,kat,geo,Geor,ka-GE,GE,current
+kg,Kongo,kon,,,,CD,current
+ki,Kikuyu,kik,,,ki-KE,,current
+kj,Kuanyama,kua,,,,,current
+kk,Kazakh,kaz,,Cyrl,kk-KZ,KZ,current
+kl,Kalaallisut,kal,,Latn,kl-GL,DK GL,current
+km,Khmer,khm,,Khmr,km-KH,KH,current
+kn,Kannada,kan,,Knda,kn-IN,IN,current
+ko,Korean,kor,,Kore,ko-CN ko-KP ko-KR,CN KP KR,current
+kr,Kanuri,kau,,,,,current
+ks,Kashmiri,kas,,,,IN,current
+ku,Kurdish,kur,,,ku-TR,,current
+kv,Komi,kom,,,,RU,current
+kw,Cornish,cor,,,kw-GB,,current
+ky,Kyrgyz,kir,,,ky-KG,KG,current
+la,Latin,lat,,Latn,,,current
+lb,Luxembourgish,ltz,,Latn,lb-LU,LU,current
+lg,Ganda,lug,,,lg-UG,,current
+li,Limburgish,lim,,,,,current
+ln,Lingala,lin,,Latn,ln-AO ln-CD ln-CF ln-CG,CD,current
+lo,Lao,lao,,Laoo,lo-LA,LA,current
+lt,Lithuanian,lit,,Latn,lt-LT,LT PL,current
+lu,Luba-Katanga,lub,,,lu-CD,,current
+lv,Latvian,lav,,Latn,lv-LV,LV,current
+mg,Malagasy,mlg,,Latn,mg-MG,MG,current
+mh,Marshallese,mah,,Latn,,MH,current
+mi,Māori,mri,mao,,mi-NZ,NZ,current
+mk,Macedonian,mkd,mac,Cyrl,mk-MK,MK,current
+ml,Malayalam,mal,,Mlym,ml-IN,IN,current
+mn,Mongolian,mon,,,mn-MN,CN MN,current
+mr,Marathi,mar,,Deva,mr-IN,IN,current
+ms,Malay,msa,may,Latn,ms-BN ms-ID ms-MY ms-SG,BN MY SG,current
+mt,Maltese,mlt,,Latn,mt-MT,MT,current
+my,Burmese,mya,bur,Mymr,my-MM,MM,current
+na,Nauru,nau,,Latn,,NR,current
+nb,Norwegian Bokmål,nob,,Latn,nb-NO nb-SJ,NO SJ,current
+nd,North Ndebele,nde,,Latn,nd-ZW,ZW,current
+ne,Nepali,nep,,Deva,ne-IN ne-NP,IN NP,current
+ng,Ndonga,ndo,,,,,current
+nl,Dutch,nld,dut,Latn,nl-AW nl-BE nl-BQ nl-CW nl-NL nl-SR nl-SX,AW BE BQ CW NL SR SX,current
+nn,Norwegian Nynorsk,nno,,Latn,nn-NO,NO,current
+no,Norwegian,nor,,Latn,,NO,current
+nr,South Ndebele,nbl,,Latn,,ZA,current
+nv,Navajo,nav,,,,,current
+ny,Nyanja,nya,,Latn,,MW,current
+oc,Occitan,oci,,,oc-ES oc-FR,ES,current
+oj,Ojibwa,oji,,,,,current
+om,Oromo,orm,,Latn,om-ET om-KE,,current
+or,Odia,ori,,Orya,or-IN,IN,current
+os,Ossetic,oss,,,os-GE os-RU,GE,current
+pa,Punjabi,pan,,Guru,,IN,current
+pi,Pali,pli,,,,,current
+pl,Polish,pol,,Latn,pl-PL,PL,current
+ps,Pashto,pus,,Arab,ps-AF ps-PK,AF,current
+pt,Portuguese,por,,Latn,pt-AO pt-BR pt-CH pt-CV pt-GQ pt-GW pt-LU pt-MO pt-MZ pt-PT pt-ST pt-TL,AO BR CV GQ GW MO MZ PT ST TL,current
+qu,Quechua,que,,Latn,qu-BO qu-EC qu-PE,BO EC PE,current
+rm,Romansh,roh,,Latn,rm-CH,CH,current
+rn,Rundi,run,,Latn,rn-BI,BI,current
+ro,Romanian,mol ron,rum,Latn,ro-MD ro-RO,MD RO RS,current
+ru,Russian,rus,,Cyrl,ru-BY ru-KG ru-KZ ru-MD ru-RU ru-UA,BY KG KZ RU UA,current
+rw,Kinyarwanda,kin,,Latn,rw-RW,RW,current
+sa,Sanskrit,san,,,sa-IN,IN,current
+sc,Sardinian,srd,,,sc-IT,,current
+sd,Sindhi,snd,,,,IN,current
+se,Northern Sami,sme,,,se-FI se-NO se-SE,NO,current
+sg,Sango,sag,,Latn,sg-CF,CF,current
+sh,Serbo-Croatian,,,,,,deprecated 2000
+si,Sinhala,sin,,Sinh,si-LK,LK,current
+sk,Slovak,slk,slo,Latn,sk-SK,RS SK,current
+sl,Slovenian,slv,,Latn,sl-SI,AT SI,current
+sm,Samoan,smo,,Latn,,AS WS,current
+sn,Shona,sna,,,sn-ZW,ZW,current
+so,Somali,som,,Latn,so-DJ so-ET so-KE so-SO,SO,current
+sq,Albanian,sqi,alb,Latn,sq-AL sq-MK sq-XK,AL MK,current
+sr,Serbian,srp,,,,BA ME RS,current
+ss,Swati,ssw,,Latn,,SZ ZA,current
+st,Southern Sotho,sot,,Latn,st-LS st-ZA,LS ZA,current
+su,Sundanese,sun,,,,,current
+sv,Swedish,swe,,Latn,sv-AX sv-FI sv-SE,AX FI SE,current
+sw,Swahili,swa,,Latn,sw-CD sw-KE sw-TZ sw-UG,CD KE TZ UG,current
+ta,Tamil,tam,,Taml,ta-IN ta-LK ta-MY ta-SG,IN LK SG,current
+te,Telugu,tel,,Telu,te-IN,IN,current
+tg,Tajik,tgk,,,tg-TJ,TJ,current
+th,Thai,tha,,Thai,th-TH,TH,current
+ti,Tigrinya,tir,,Ethi,ti-ER ti-ET,ER,current
+tk,Turkmen,tuk,,,tk-TM,AF TM,current
+tl,Tagalog,,,Latn,,,current
+tn,Tswana,tsn,,Latn,tn-BW tn-ZA,BW ZA,current
+to,Tongan,ton,,Latn,to-TO,TO,current
+tr,Turkish,tur,,Latn,tr-CY tr-TR,CY TR,current
+ts,Tsonga,tso,,Latn,,ZA,current
+tt,Tatar,tat,,,tt-RU,RU,current
+tw,Twi,,,,,,current
+ty,Tahitian,tah,,,,PF,current
+ug,Uyghur,uig,,,ug-CN,CN,current
+uk,Ukrainian,ukr,,Cyrl,uk-UA,RS UA,current
+ur,Urdu,urd,,Arab,ur-IN ur-PK,IN PK,current
+uz,Uzbek,uzb,,,,AF UZ,current
+ve,Venda,ven,,Latn,,ZA,current
+vi,Vietnamese,vie,,Latn,vi-VN,VN,current
+vo,Volapük,vol,,,,,current
+wa,Walloon,wln,,,,,current
+wo,Wolof,wol,,,wo-SN,SN,current
+xh,Xhosa,xho,,Latn,xh-ZA,ZA,current
+yi,Yiddish,yid,,Hebr,yi-UA,,current
+yo,Yoruba,yor,,,yo-BJ yo-NG,NG,current
+za,Zhuang,zha,,,za-CN,CN,current
+zh,Chinese,zho,chi,,,CN HK MO SG TW,current
+zu,Zulu,zul,,Latn,zu-ZA,ZA,current

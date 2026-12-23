@@ -1,12 +1,12 @@
 # Notices for the source data
 
-The data files in this repository are derived from the following sources. Field names and file layout were changed. The values were not edited by hand.
+The data files in this repository are derived from the following sources. Field names and file layout were changed. The values were not edited by hand. Three territories were left out of `fips-10-4` by hand, as the README explains. One column was added by hand: `iso639_1_status` in `languages`, which marks the code `sh` as deprecated in ISO 639-1 (source: the Library of Congress list of ISO 639 code changes).
 
 ## Unicode CLDR 49.0.0
 
 Copyright © 1991-2026 Unicode, Inc. Unicode and the Unicode Logo are registered trademarks of Unicode, Inc. in the United States and other countries. Distributed under the Unicode License V3. The full text is in [LICENSES/Unicode-3.0.txt](LICENSES/Unicode-3.0.txt).
 
-Used in: `countries`, `currencies`, `languages`, `calling-codes` (country names), `timezones` (Windows zone names where present).
+Used in: `countries`, `currencies`, `languages`, `code-lookup`, `fips-10-4`, `calling-codes` (country names), `timezones` (Windows zone names where present).
 
 ## libphonenumber v9.0.45
 
@@ -24,7 +24,7 @@ Used in: `timezones`, `countries` (time zones).
 
 Language Subtag Registry dated 2026-11-30 and Root Zone Database (Wed Dec 16 07:07:02 2026 UTC), published by the Internet Assigned Numbers Authority. IANA and the IETF place their rights in the protocol registries under the Creative Commons CC0 1.0 dedication, as stated at https://www.iana.org/help/licensing-terms
 
-Used in: `languages`, `countries` (internet domains).
+Used in: `languages`, `code-lookup`, `countries` (internet domains).
 
 ## W3C CSS Color Module Level 4
 

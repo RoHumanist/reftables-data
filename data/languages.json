@@ -14,7 +14,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "afar"
+  "slug": "afar",
+  "iso639_1_status": "current"
  },
  {
   "code": "ab",
@@ -36,7 +37,8 @@
    }
   ],
   "locales": [],
-  "slug": "abkhazian"
+  "slug": "abkhazian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ae",
@@ -53,7 +55,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "avestan"
+  "slug": "avestan",
+  "iso639_1_status": "current"
  },
  {
   "code": "af",
@@ -78,7 +81,8 @@
    "af-NA",
    "af-ZA"
   ],
-  "slug": "afrikaans"
+  "slug": "afrikaans",
+  "iso639_1_status": "current"
  },
  {
   "code": "ak",
@@ -103,7 +107,8 @@
   "locales": [
    "ak-GH"
   ],
-  "slug": "akan"
+  "slug": "akan",
+  "iso639_1_status": "current"
  },
  {
   "code": "am",
@@ -127,7 +132,8 @@
   "locales": [
    "am-ET"
   ],
-  "slug": "amharic"
+  "slug": "amharic",
+  "iso639_1_status": "current"
  },
  {
   "code": "an",
@@ -144,7 +150,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "aragonese"
+  "slug": "aragonese",
+  "iso639_1_status": "current"
  },
  {
   "code": "ar",
@@ -294,7 +301,8 @@
    "ar-TN",
    "ar-YE"
   ],
-  "slug": "arabic"
+  "slug": "arabic",
+  "iso639_1_status": "current"
  },
  {
   "code": "as",
@@ -318,7 +326,8 @@
   "locales": [
    "as-IN"
   ],
-  "slug": "assamese"
+  "slug": "assamese",
+  "iso639_1_status": "current"
  },
  {
   "code": "av",
@@ -340,7 +349,8 @@
    }
   ],
   "locales": [],
-  "slug": "avaric"
+  "slug": "avaric",
+  "iso639_1_status": "current"
  },
  {
   "code": "ay",
@@ -362,7 +372,8 @@
    }
   ],
   "locales": [],
-  "slug": "aymara"
+  "slug": "aymara",
+  "iso639_1_status": "current"
  },
  {
   "code": "az",
@@ -392,7 +403,8 @@
    }
   ],
   "locales": [],
-  "slug": "azerbaijani"
+  "slug": "azerbaijani",
+  "iso639_1_status": "current"
  },
  {
   "code": "ba",
@@ -416,7 +428,8 @@
   "locales": [
    "ba-RU"
   ],
-  "slug": "bashkir"
+  "slug": "bashkir",
+  "iso639_1_status": "current"
  },
  {
   "code": "be",
@@ -440,7 +453,8 @@
   "locales": [
    "be-BY"
   ],
-  "slug": "belarusian"
+  "slug": "belarusian",
+  "iso639_1_status": "current"
  },
  {
   "code": "bg",
@@ -464,7 +478,8 @@
   "locales": [
    "bg-BG"
   ],
-  "slug": "bulgarian"
+  "slug": "bulgarian",
+  "iso639_1_status": "current"
  },
  {
   "code": "bi",
@@ -486,7 +501,8 @@
    }
   ],
   "locales": [],
-  "slug": "bislama"
+  "slug": "bislama",
+  "iso639_1_status": "current"
  },
  {
   "code": "bm",
@@ -505,7 +521,8 @@
   "locales": [
    "bm-ML"
   ],
-  "slug": "bambara"
+  "slug": "bambara",
+  "iso639_1_status": "current"
  },
  {
   "code": "bn",
@@ -535,7 +552,8 @@
    "bn-BD",
    "bn-IN"
   ],
-  "slug": "bangla"
+  "slug": "bangla",
+  "iso639_1_status": "current"
  },
  {
   "code": "bo",
@@ -562,7 +580,8 @@
    "bo-CN",
    "bo-IN"
   ],
-  "slug": "tibetan"
+  "slug": "tibetan",
+  "iso639_1_status": "current"
  },
  {
   "code": "br",
@@ -581,7 +600,8 @@
   "locales": [
    "br-FR"
   ],
-  "slug": "breton"
+  "slug": "breton",
+  "iso639_1_status": "current"
  },
  {
   "code": "bs",
@@ -603,7 +623,8 @@
    }
   ],
   "locales": [],
-  "slug": "bosnian"
+  "slug": "bosnian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ca",
@@ -635,7 +656,8 @@
    "ca-FR",
    "ca-IT"
   ],
-  "slug": "catalan"
+  "slug": "catalan",
+  "iso639_1_status": "current"
  },
  {
   "code": "ce",
@@ -659,7 +681,8 @@
   "locales": [
    "ce-RU"
   ],
-  "slug": "chechen"
+  "slug": "chechen",
+  "iso639_1_status": "current"
  },
  {
   "code": "ch",
@@ -681,7 +704,8 @@
    }
   ],
   "locales": [],
-  "slug": "chamorro"
+  "slug": "chamorro",
+  "iso639_1_status": "current"
  },
  {
   "code": "co",
@@ -698,7 +722,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "corsican"
+  "slug": "corsican",
+  "iso639_1_status": "current"
  },
  {
   "code": "cr",
@@ -715,7 +740,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "cree"
+  "slug": "cree",
+  "iso639_1_status": "current"
  },
  {
   "code": "cs",
@@ -741,7 +767,8 @@
   "locales": [
    "cs-CZ"
   ],
-  "slug": "czech"
+  "slug": "czech",
+  "iso639_1_status": "current"
  },
  {
   "code": "cu",
@@ -762,7 +789,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "church-slavic"
+  "slug": "church-slavic",
+  "iso639_1_status": "current"
  },
  {
   "code": "cv",
@@ -781,7 +809,8 @@
   "locales": [
    "cv-RU"
   ],
-  "slug": "chuvash"
+  "slug": "chuvash",
+  "iso639_1_status": "current"
  },
  {
   "code": "cy",
@@ -807,7 +836,8 @@
   "locales": [
    "cy-GB"
   ],
-  "slug": "welsh"
+  "slug": "welsh",
+  "iso639_1_status": "current"
  },
  {
   "code": "da",
@@ -832,7 +862,8 @@
    "da-DK",
    "da-GL"
   ],
-  "slug": "danish"
+  "slug": "danish",
+  "iso639_1_status": "current"
  },
  {
   "code": "de",
@@ -892,7 +923,8 @@
    "de-LI",
    "de-LU"
   ],
-  "slug": "german"
+  "slug": "german",
+  "iso639_1_status": "current"
  },
  {
   "code": "dv",
@@ -916,7 +948,8 @@
    }
   ],
   "locales": [],
-  "slug": "divehi"
+  "slug": "divehi",
+  "iso639_1_status": "current"
  },
  {
   "code": "dz",
@@ -940,7 +973,8 @@
   "locales": [
    "dz-BT"
   ],
-  "slug": "dzongkha"
+  "slug": "dzongkha",
+  "iso639_1_status": "current"
  },
  {
   "code": "ee",
@@ -965,7 +999,8 @@
    "ee-GH",
    "ee-TG"
   ],
-  "slug": "ewe"
+  "slug": "ewe",
+  "iso639_1_status": "current"
  },
  {
   "code": "el",
@@ -996,7 +1031,8 @@
    "el-CY",
    "el-GR"
   ],
-  "slug": "greek"
+  "slug": "greek",
+  "iso639_1_status": "current"
  },
  {
   "code": "en",
@@ -1493,7 +1529,8 @@
    "en-ZM",
    "en-ZW"
   ],
-  "slug": "english"
+  "slug": "english",
+  "iso639_1_status": "current"
  },
  {
   "code": "eo",
@@ -1510,7 +1547,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "esperanto"
+  "slug": "esperanto",
+  "iso639_1_status": "current"
  },
  {
   "code": "es",
@@ -1645,7 +1683,8 @@
    "es-UY",
    "es-VE"
   ],
-  "slug": "spanish"
+  "slug": "spanish",
+  "iso639_1_status": "current"
  },
  {
   "code": "et",
@@ -1669,7 +1708,8 @@
   "locales": [
    "et-EE"
   ],
-  "slug": "estonian"
+  "slug": "estonian",
+  "iso639_1_status": "current"
  },
  {
   "code": "eu",
@@ -1695,7 +1735,8 @@
   "locales": [
    "eu-ES"
   ],
-  "slug": "basque"
+  "slug": "basque",
+  "iso639_1_status": "current"
  },
  {
   "code": "fa",
@@ -1726,7 +1767,8 @@
    "fa-AF",
    "fa-IR"
   ],
-  "slug": "persian"
+  "slug": "persian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ff",
@@ -1748,7 +1790,8 @@
    }
   ],
   "locales": [],
-  "slug": "fula"
+  "slug": "fula",
+  "iso639_1_status": "current"
  },
  {
   "code": "fi",
@@ -1776,7 +1819,8 @@
   "locales": [
    "fi-FI"
   ],
-  "slug": "finnish"
+  "slug": "finnish",
+  "iso639_1_status": "current"
  },
  {
   "code": "fj",
@@ -1798,7 +1842,8 @@
    }
   ],
   "locales": [],
-  "slug": "fijian"
+  "slug": "fijian",
+  "iso639_1_status": "current"
  },
  {
   "code": "fo",
@@ -1823,7 +1868,8 @@
    "fo-DK",
    "fo-FO"
   ],
-  "slug": "faroese"
+  "slug": "faroese",
+  "iso639_1_status": "current"
  },
  {
   "code": "fr",
@@ -2070,7 +2116,8 @@
    "fr-WF",
    "fr-YT"
   ],
-  "slug": "french"
+  "slug": "french",
+  "iso639_1_status": "current"
  },
  {
   "code": "fy",
@@ -2094,7 +2141,8 @@
   "locales": [
    "fy-NL"
   ],
-  "slug": "western-frisian"
+  "slug": "western-frisian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ga",
@@ -2123,7 +2171,8 @@
    "ga-GB",
    "ga-IE"
   ],
-  "slug": "irish"
+  "slug": "irish",
+  "iso639_1_status": "current"
  },
  {
   "code": "gd",
@@ -2148,7 +2197,8 @@
   "locales": [
    "gd-GB"
   ],
-  "slug": "scottish-gaelic"
+  "slug": "scottish-gaelic",
+  "iso639_1_status": "current"
  },
  {
   "code": "gl",
@@ -2172,7 +2222,8 @@
   "locales": [
    "gl-ES"
   ],
-  "slug": "galician"
+  "slug": "galician",
+  "iso639_1_status": "current"
  },
  {
   "code": "gn",
@@ -2194,7 +2245,8 @@
    }
   ],
   "locales": [],
-  "slug": "guarani"
+  "slug": "guarani",
+  "iso639_1_status": "current"
  },
  {
   "code": "gu",
@@ -2218,7 +2270,8 @@
   "locales": [
    "gu-IN"
   ],
-  "slug": "gujarati"
+  "slug": "gujarati",
+  "iso639_1_status": "current"
  },
  {
   "code": "gv",
@@ -2242,7 +2295,8 @@
   "locales": [
    "gv-IM"
   ],
-  "slug": "manx"
+  "slug": "manx",
+  "iso639_1_status": "current"
  },
  {
   "code": "ha",
@@ -2263,7 +2317,8 @@
    "ha-NE",
    "ha-NG"
   ],
-  "slug": "hausa"
+  "slug": "hausa",
+  "iso639_1_status": "current"
  },
  {
   "code": "he",
@@ -2287,7 +2342,8 @@
   "locales": [
    "he-IL"
   ],
-  "slug": "hebrew"
+  "slug": "hebrew",
+  "iso639_1_status": "current"
  },
  {
   "code": "hi",
@@ -2311,7 +2367,8 @@
   "locales": [
    "hi-IN"
   ],
-  "slug": "hindi"
+  "slug": "hindi",
+  "iso639_1_status": "current"
  },
  {
   "code": "ho",
@@ -2333,7 +2390,8 @@
    }
   ],
   "locales": [],
-  "slug": "hiri-motu"
+  "slug": "hiri-motu",
+  "iso639_1_status": "current"
  },
  {
   "code": "hr",
@@ -2370,7 +2428,8 @@
    "hr-BA",
    "hr-HR"
   ],
-  "slug": "croatian"
+  "slug": "croatian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ht",
@@ -2393,7 +2452,8 @@
    }
   ],
   "locales": [],
-  "slug": "haitian-creole"
+  "slug": "haitian-creole",
+  "iso639_1_status": "current"
  },
  {
   "code": "hu",
@@ -2425,7 +2485,8 @@
   "locales": [
    "hu-HU"
   ],
-  "slug": "hungarian"
+  "slug": "hungarian",
+  "iso639_1_status": "current"
  },
  {
   "code": "hy",
@@ -2451,7 +2512,8 @@
   "locales": [
    "hy-AM"
   ],
-  "slug": "armenian"
+  "slug": "armenian",
+  "iso639_1_status": "current"
  },
  {
   "code": "hz",
@@ -2468,7 +2530,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "herero"
+  "slug": "herero",
+  "iso639_1_status": "current"
  },
  {
   "code": "ia",
@@ -2486,7 +2549,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "interlingua"
+  "slug": "interlingua",
+  "iso639_1_status": "current"
  },
  {
   "code": "id",
@@ -2510,7 +2574,8 @@
   "locales": [
    "id-ID"
   ],
-  "slug": "indonesian"
+  "slug": "indonesian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ie",
@@ -2530,7 +2595,8 @@
   "locales": [
    "ie-EE"
   ],
-  "slug": "interlingue"
+  "slug": "interlingue",
+  "iso639_1_status": "current"
  },
  {
   "code": "ig",
@@ -2549,7 +2615,8 @@
   "locales": [
    "ig-NG"
   ],
-  "slug": "igbo"
+  "slug": "igbo",
+  "iso639_1_status": "current"
  },
  {
   "code": "ii",
@@ -2569,7 +2636,8 @@
   "locales": [
    "ii-CN"
   ],
-  "slug": "sichuan-yi"
+  "slug": "sichuan-yi",
+  "iso639_1_status": "current"
  },
  {
   "code": "ik",
@@ -2586,7 +2654,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "inupiaq"
+  "slug": "inupiaq",
+  "iso639_1_status": "current"
  },
  {
   "code": "io",
@@ -2603,7 +2672,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "ido"
+  "slug": "ido",
+  "iso639_1_status": "current"
  },
  {
   "code": "is",
@@ -2629,7 +2699,8 @@
   "locales": [
    "is-IS"
   ],
-  "slug": "icelandic"
+  "slug": "icelandic",
+  "iso639_1_status": "current"
  },
  {
   "code": "it",
@@ -2672,7 +2743,8 @@
    "it-SM",
    "it-VA"
   ],
-  "slug": "italian"
+  "slug": "italian",
+  "iso639_1_status": "current"
  },
  {
   "code": "iu",
@@ -2695,7 +2767,8 @@
    }
   ],
   "locales": [],
-  "slug": "inuktitut"
+  "slug": "inuktitut",
+  "iso639_1_status": "current"
  },
  {
   "code": "ja",
@@ -2719,7 +2792,8 @@
   "locales": [
    "ja-JP"
   ],
-  "slug": "japanese"
+  "slug": "japanese",
+  "iso639_1_status": "current"
  },
  {
   "code": "jv",
@@ -2738,7 +2812,8 @@
   "locales": [
    "jv-ID"
   ],
-  "slug": "javanese"
+  "slug": "javanese",
+  "iso639_1_status": "current"
  },
  {
   "code": "ka",
@@ -2764,7 +2839,8 @@
   "locales": [
    "ka-GE"
   ],
-  "slug": "georgian"
+  "slug": "georgian",
+  "iso639_1_status": "current"
  },
  {
   "code": "kg",
@@ -2786,7 +2862,8 @@
    }
   ],
   "locales": [],
-  "slug": "kongo"
+  "slug": "kongo",
+  "iso639_1_status": "current"
  },
  {
   "code": "ki",
@@ -2806,7 +2883,8 @@
   "locales": [
    "ki-KE"
   ],
-  "slug": "kikuyu"
+  "slug": "kikuyu",
+  "iso639_1_status": "current"
  },
  {
   "code": "kj",
@@ -2824,7 +2902,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "kuanyama"
+  "slug": "kuanyama",
+  "iso639_1_status": "current"
  },
  {
   "code": "kk",
@@ -2848,7 +2927,8 @@
   "locales": [
    "kk-KZ"
   ],
-  "slug": "kazakh"
+  "slug": "kazakh",
+  "iso639_1_status": "current"
  },
  {
   "code": "kl",
@@ -2877,7 +2957,8 @@
   "locales": [
    "kl-GL"
   ],
-  "slug": "kalaallisut"
+  "slug": "kalaallisut",
+  "iso639_1_status": "current"
  },
  {
   "code": "km",
@@ -2902,7 +2983,8 @@
   "locales": [
    "km-KH"
   ],
-  "slug": "khmer"
+  "slug": "khmer",
+  "iso639_1_status": "current"
  },
  {
   "code": "kn",
@@ -2926,7 +3008,8 @@
   "locales": [
    "kn-IN"
   ],
-  "slug": "kannada"
+  "slug": "kannada",
+  "iso639_1_status": "current"
  },
  {
   "code": "ko",
@@ -2960,7 +3043,8 @@
    "ko-KP",
    "ko-KR"
   ],
-  "slug": "korean"
+  "slug": "korean",
+  "iso639_1_status": "current"
  },
  {
   "code": "kr",
@@ -2977,7 +3061,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "kanuri"
+  "slug": "kanuri",
+  "iso639_1_status": "current"
  },
  {
   "code": "ks",
@@ -2999,7 +3084,8 @@
    }
   ],
   "locales": [],
-  "slug": "kashmiri"
+  "slug": "kashmiri",
+  "iso639_1_status": "current"
  },
  {
   "code": "ku",
@@ -3018,7 +3104,8 @@
   "locales": [
    "ku-TR"
   ],
-  "slug": "kurdish"
+  "slug": "kurdish",
+  "iso639_1_status": "current"
  },
  {
   "code": "kv",
@@ -3040,7 +3127,8 @@
    }
   ],
   "locales": [],
-  "slug": "komi"
+  "slug": "komi",
+  "iso639_1_status": "current"
  },
  {
   "code": "kw",
@@ -3059,7 +3147,8 @@
   "locales": [
    "kw-GB"
   ],
-  "slug": "cornish"
+  "slug": "cornish",
+  "iso639_1_status": "current"
  },
  {
   "code": "ky",
@@ -3084,7 +3173,8 @@
   "locales": [
    "ky-KG"
   ],
-  "slug": "kyrgyz"
+  "slug": "kyrgyz",
+  "iso639_1_status": "current"
  },
  {
   "code": "la",
@@ -3101,7 +3191,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "latin"
+  "slug": "latin",
+  "iso639_1_status": "current"
  },
  {
   "code": "lb",
@@ -3126,7 +3217,8 @@
   "locales": [
    "lb-LU"
   ],
-  "slug": "luxembourgish"
+  "slug": "luxembourgish",
+  "iso639_1_status": "current"
  },
  {
   "code": "lg",
@@ -3146,7 +3238,8 @@
   "locales": [
    "lg-UG"
   ],
-  "slug": "ganda"
+  "slug": "ganda",
+  "iso639_1_status": "current"
  },
  {
   "code": "li",
@@ -3165,7 +3258,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "limburgish"
+  "slug": "limburgish",
+  "iso639_1_status": "current"
  },
  {
   "code": "ln",
@@ -3192,7 +3286,8 @@
    "ln-CF",
    "ln-CG"
   ],
-  "slug": "lingala"
+  "slug": "lingala",
+  "iso639_1_status": "current"
  },
  {
   "code": "lo",
@@ -3216,7 +3311,8 @@
   "locales": [
    "lo-LA"
   ],
-  "slug": "lao"
+  "slug": "lao",
+  "iso639_1_status": "current"
  },
  {
   "code": "lt",
@@ -3244,7 +3340,8 @@
   "locales": [
    "lt-LT"
   ],
-  "slug": "lithuanian"
+  "slug": "lithuanian",
+  "iso639_1_status": "current"
  },
  {
   "code": "lu",
@@ -3263,7 +3360,8 @@
   "locales": [
    "lu-CD"
   ],
-  "slug": "luba-katanga"
+  "slug": "luba-katanga",
+  "iso639_1_status": "current"
  },
  {
   "code": "lv",
@@ -3287,7 +3385,8 @@
   "locales": [
    "lv-LV"
   ],
-  "slug": "latvian"
+  "slug": "latvian",
+  "iso639_1_status": "current"
  },
  {
   "code": "mg",
@@ -3311,7 +3410,8 @@
   "locales": [
    "mg-MG"
   ],
-  "slug": "malagasy"
+  "slug": "malagasy",
+  "iso639_1_status": "current"
  },
  {
   "code": "mh",
@@ -3333,7 +3433,8 @@
    }
   ],
   "locales": [],
-  "slug": "marshallese"
+  "slug": "marshallese",
+  "iso639_1_status": "current"
  },
  {
   "code": "mi",
@@ -3359,7 +3460,8 @@
   "locales": [
    "mi-NZ"
   ],
-  "slug": "maori"
+  "slug": "maori",
+  "iso639_1_status": "current"
  },
  {
   "code": "mk",
@@ -3385,7 +3487,8 @@
   "locales": [
    "mk-MK"
   ],
-  "slug": "macedonian"
+  "slug": "macedonian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ml",
@@ -3409,7 +3512,8 @@
   "locales": [
    "ml-IN"
   ],
-  "slug": "malayalam"
+  "slug": "malayalam",
+  "iso639_1_status": "current"
  },
  {
   "code": "mn",
@@ -3437,7 +3541,8 @@
   "locales": [
    "mn-MN"
   ],
-  "slug": "mongolian"
+  "slug": "mongolian",
+  "iso639_1_status": "current"
  },
  {
   "code": "mr",
@@ -3461,7 +3566,8 @@
   "locales": [
    "mr-IN"
   ],
-  "slug": "marathi"
+  "slug": "marathi",
+  "iso639_1_status": "current"
  },
  {
   "code": "ms",
@@ -3498,7 +3604,8 @@
    "ms-MY",
    "ms-SG"
   ],
-  "slug": "malay"
+  "slug": "malay",
+  "iso639_1_status": "current"
  },
  {
   "code": "mt",
@@ -3522,7 +3629,8 @@
   "locales": [
    "mt-MT"
   ],
-  "slug": "maltese"
+  "slug": "maltese",
+  "iso639_1_status": "current"
  },
  {
   "code": "my",
@@ -3548,7 +3656,8 @@
   "locales": [
    "my-MM"
   ],
-  "slug": "burmese"
+  "slug": "burmese",
+  "iso639_1_status": "current"
  },
  {
   "code": "na",
@@ -3570,7 +3679,8 @@
    }
   ],
   "locales": [],
-  "slug": "nauru"
+  "slug": "nauru",
+  "iso639_1_status": "current"
  },
  {
   "code": "nb",
@@ -3599,7 +3709,8 @@
    "nb-NO",
    "nb-SJ"
   ],
-  "slug": "norwegian-bokmal"
+  "slug": "norwegian-bokmal",
+  "iso639_1_status": "current"
  },
  {
   "code": "nd",
@@ -3623,7 +3734,8 @@
   "locales": [
    "nd-ZW"
   ],
-  "slug": "north-ndebele"
+  "slug": "north-ndebele",
+  "iso639_1_status": "current"
  },
  {
   "code": "ne",
@@ -3652,7 +3764,8 @@
    "ne-IN",
    "ne-NP"
   ],
-  "slug": "nepali"
+  "slug": "nepali",
+  "iso639_1_status": "current"
  },
  {
   "code": "ng",
@@ -3669,7 +3782,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "ndonga"
+  "slug": "ndonga",
+  "iso639_1_status": "current"
  },
  {
   "code": "nl",
@@ -3726,7 +3840,8 @@
    "nl-SR",
    "nl-SX"
   ],
-  "slug": "dutch"
+  "slug": "dutch",
+  "iso639_1_status": "current"
  },
  {
   "code": "nn",
@@ -3750,7 +3865,8 @@
   "locales": [
    "nn-NO"
   ],
-  "slug": "norwegian-nynorsk"
+  "slug": "norwegian-nynorsk",
+  "iso639_1_status": "current"
  },
  {
   "code": "no",
@@ -3772,7 +3888,8 @@
    }
   ],
   "locales": [],
-  "slug": "norwegian"
+  "slug": "norwegian",
+  "iso639_1_status": "current"
  },
  {
   "code": "nr",
@@ -3794,7 +3911,8 @@
    }
   ],
   "locales": [],
-  "slug": "south-ndebele"
+  "slug": "south-ndebele",
+  "iso639_1_status": "current"
  },
  {
   "code": "nv",
@@ -3812,7 +3930,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "navajo"
+  "slug": "navajo",
+  "iso639_1_status": "current"
  },
  {
   "code": "ny",
@@ -3836,7 +3955,8 @@
    }
   ],
   "locales": [],
-  "slug": "nyanja"
+  "slug": "nyanja",
+  "iso639_1_status": "current"
  },
  {
   "code": "oc",
@@ -3861,7 +3981,8 @@
    "oc-ES",
    "oc-FR"
   ],
-  "slug": "occitan"
+  "slug": "occitan",
+  "iso639_1_status": "current"
  },
  {
   "code": "oj",
@@ -3878,7 +3999,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "ojibwa"
+  "slug": "ojibwa",
+  "iso639_1_status": "current"
  },
  {
   "code": "om",
@@ -3898,7 +4020,8 @@
    "om-ET",
    "om-KE"
   ],
-  "slug": "oromo"
+  "slug": "oromo",
+  "iso639_1_status": "current"
  },
  {
   "code": "or",
@@ -3923,7 +4046,8 @@
   "locales": [
    "or-IN"
   ],
-  "slug": "odia"
+  "slug": "odia",
+  "iso639_1_status": "current"
  },
  {
   "code": "os",
@@ -3952,7 +4076,8 @@
    "os-GE",
    "os-RU"
   ],
-  "slug": "ossetic"
+  "slug": "ossetic",
+  "iso639_1_status": "current"
  },
  {
   "code": "pa",
@@ -3975,7 +4100,8 @@
    }
   ],
   "locales": [],
-  "slug": "punjabi"
+  "slug": "punjabi",
+  "iso639_1_status": "current"
  },
  {
   "code": "pi",
@@ -3992,7 +4118,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "pali"
+  "slug": "pali",
+  "iso639_1_status": "current"
  },
  {
   "code": "pl",
@@ -4016,7 +4143,8 @@
   "locales": [
    "pl-PL"
   ],
-  "slug": "polish"
+  "slug": "polish",
+  "iso639_1_status": "current"
  },
  {
   "code": "ps",
@@ -4042,7 +4170,8 @@
    "ps-AF",
    "ps-PK"
   ],
-  "slug": "pashto"
+  "slug": "pashto",
+  "iso639_1_status": "current"
  },
  {
   "code": "pt",
@@ -4113,7 +4242,8 @@
    "pt-ST",
    "pt-TL"
   ],
-  "slug": "portuguese"
+  "slug": "portuguese",
+  "iso639_1_status": "current"
  },
  {
   "code": "qu",
@@ -4147,7 +4277,8 @@
    "qu-EC",
    "qu-PE"
   ],
-  "slug": "quechua"
+  "slug": "quechua",
+  "iso639_1_status": "current"
  },
  {
   "code": "rm",
@@ -4171,7 +4302,8 @@
   "locales": [
    "rm-CH"
   ],
-  "slug": "romansh"
+  "slug": "romansh",
+  "iso639_1_status": "current"
  },
  {
   "code": "rn",
@@ -4195,7 +4327,8 @@
   "locales": [
    "rn-BI"
   ],
-  "slug": "rundi"
+  "slug": "rundi",
+  "iso639_1_status": "current"
  },
  {
   "code": "ro",
@@ -4233,7 +4366,8 @@
    "ro-MD",
    "ro-RO"
   ],
-  "slug": "romanian"
+  "slug": "romanian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ru",
@@ -4278,7 +4412,8 @@
    "ru-RU",
    "ru-UA"
   ],
-  "slug": "russian"
+  "slug": "russian",
+  "iso639_1_status": "current"
  },
  {
   "code": "rw",
@@ -4302,7 +4437,8 @@
   "locales": [
    "rw-RW"
   ],
-  "slug": "kinyarwanda"
+  "slug": "kinyarwanda",
+  "iso639_1_status": "current"
  },
  {
   "code": "sa",
@@ -4326,7 +4462,8 @@
   "locales": [
    "sa-IN"
   ],
-  "slug": "sanskrit"
+  "slug": "sanskrit",
+  "iso639_1_status": "current"
  },
  {
   "code": "sc",
@@ -4345,7 +4482,8 @@
   "locales": [
    "sc-IT"
   ],
-  "slug": "sardinian"
+  "slug": "sardinian",
+  "iso639_1_status": "current"
  },
  {
   "code": "sd",
@@ -4367,7 +4505,8 @@
    }
   ],
   "locales": [],
-  "slug": "sindhi"
+  "slug": "sindhi",
+  "iso639_1_status": "current"
  },
  {
   "code": "se",
@@ -4393,7 +4532,8 @@
    "se-NO",
    "se-SE"
   ],
-  "slug": "northern-sami"
+  "slug": "northern-sami",
+  "iso639_1_status": "current"
  },
  {
   "code": "sg",
@@ -4417,7 +4557,8 @@
   "locales": [
    "sg-CF"
   ],
-  "slug": "sango"
+  "slug": "sango",
+  "iso639_1_status": "current"
  },
  {
   "code": "sh",
@@ -4432,7 +4573,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "serbo-croatian"
+  "slug": "serbo-croatian",
+  "iso639_1_status": "deprecated 2000"
  },
  {
   "code": "si",
@@ -4457,7 +4599,8 @@
   "locales": [
    "si-LK"
   ],
-  "slug": "sinhala"
+  "slug": "sinhala",
+  "iso639_1_status": "current"
  },
  {
   "code": "sk",
@@ -4487,7 +4630,8 @@
   "locales": [
    "sk-SK"
   ],
-  "slug": "slovak"
+  "slug": "slovak",
+  "iso639_1_status": "current"
  },
  {
   "code": "sl",
@@ -4515,7 +4659,8 @@
   "locales": [
    "sl-SI"
   ],
-  "slug": "slovenian"
+  "slug": "slovenian",
+  "iso639_1_status": "current"
  },
  {
   "code": "sm",
@@ -4541,7 +4686,8 @@
    }
   ],
   "locales": [],
-  "slug": "samoan"
+  "slug": "samoan",
+  "iso639_1_status": "current"
  },
  {
   "code": "sn",
@@ -4565,7 +4711,8 @@
   "locales": [
    "sn-ZW"
   ],
-  "slug": "shona"
+  "slug": "shona",
+  "iso639_1_status": "current"
  },
  {
   "code": "so",
@@ -4592,7 +4739,8 @@
    "so-KE",
    "so-SO"
   ],
-  "slug": "somali"
+  "slug": "somali",
+  "iso639_1_status": "current"
  },
  {
   "code": "sq",
@@ -4624,7 +4772,8 @@
    "sq-MK",
    "sq-XK"
   ],
-  "slug": "albanian"
+  "slug": "albanian",
+  "iso639_1_status": "current"
  },
  {
   "code": "sr",
@@ -4654,7 +4803,8 @@
    }
   ],
   "locales": [],
-  "slug": "serbian"
+  "slug": "serbian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ss",
@@ -4680,7 +4830,8 @@
    }
   ],
   "locales": [],
-  "slug": "swati"
+  "slug": "swati",
+  "iso639_1_status": "current"
  },
  {
   "code": "st",
@@ -4709,7 +4860,8 @@
    "st-LS",
    "st-ZA"
   ],
-  "slug": "southern-sotho"
+  "slug": "southern-sotho",
+  "iso639_1_status": "current"
  },
  {
   "code": "su",
@@ -4726,7 +4878,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "sundanese"
+  "slug": "sundanese",
+  "iso639_1_status": "current"
  },
  {
   "code": "sv",
@@ -4760,7 +4913,8 @@
    "sv-FI",
    "sv-SE"
   ],
-  "slug": "swedish"
+  "slug": "swedish",
+  "iso639_1_status": "current"
  },
  {
   "code": "sw",
@@ -4799,7 +4953,8 @@
    "sw-TZ",
    "sw-UG"
   ],
-  "slug": "swahili"
+  "slug": "swahili",
+  "iso639_1_status": "current"
  },
  {
   "code": "ta",
@@ -4834,7 +4989,8 @@
    "ta-MY",
    "ta-SG"
   ],
-  "slug": "tamil"
+  "slug": "tamil",
+  "iso639_1_status": "current"
  },
  {
   "code": "te",
@@ -4858,7 +5014,8 @@
   "locales": [
    "te-IN"
   ],
-  "slug": "telugu"
+  "slug": "telugu",
+  "iso639_1_status": "current"
  },
  {
   "code": "tg",
@@ -4882,7 +5039,8 @@
   "locales": [
    "tg-TJ"
   ],
-  "slug": "tajik"
+  "slug": "tajik",
+  "iso639_1_status": "current"
  },
  {
   "code": "th",
@@ -4906,7 +5064,8 @@
   "locales": [
    "th-TH"
   ],
-  "slug": "thai"
+  "slug": "thai",
+  "iso639_1_status": "current"
  },
  {
   "code": "ti",
@@ -4931,7 +5090,8 @@
    "ti-ER",
    "ti-ET"
   ],
-  "slug": "tigrinya"
+  "slug": "tigrinya",
+  "iso639_1_status": "current"
  },
  {
   "code": "tk",
@@ -4959,7 +5119,8 @@
   "locales": [
    "tk-TM"
   ],
-  "slug": "turkmen"
+  "slug": "turkmen",
+  "iso639_1_status": "current"
  },
  {
   "code": "tl",
@@ -4974,7 +5135,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "tagalog"
+  "slug": "tagalog",
+  "iso639_1_status": "current"
  },
  {
   "code": "tn",
@@ -5003,7 +5165,8 @@
    "tn-BW",
    "tn-ZA"
   ],
-  "slug": "tswana"
+  "slug": "tswana",
+  "iso639_1_status": "current"
  },
  {
   "code": "to",
@@ -5027,7 +5190,8 @@
   "locales": [
    "to-TO"
   ],
-  "slug": "tongan"
+  "slug": "tongan",
+  "iso639_1_status": "current"
  },
  {
   "code": "tr",
@@ -5056,7 +5220,8 @@
    "tr-CY",
    "tr-TR"
   ],
-  "slug": "turkish"
+  "slug": "turkish",
+  "iso639_1_status": "current"
  },
  {
   "code": "ts",
@@ -5078,7 +5243,8 @@
    }
   ],
   "locales": [],
-  "slug": "tsonga"
+  "slug": "tsonga",
+  "iso639_1_status": "current"
  },
  {
   "code": "tt",
@@ -5102,7 +5268,8 @@
   "locales": [
    "tt-RU"
   ],
-  "slug": "tatar"
+  "slug": "tatar",
+  "iso639_1_status": "current"
  },
  {
   "code": "tw",
@@ -5117,7 +5284,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "twi"
+  "slug": "twi",
+  "iso639_1_status": "current"
  },
  {
   "code": "ty",
@@ -5139,7 +5307,8 @@
    }
   ],
   "locales": [],
-  "slug": "tahitian"
+  "slug": "tahitian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ug",
@@ -5164,7 +5333,8 @@
   "locales": [
    "ug-CN"
   ],
-  "slug": "uyghur"
+  "slug": "uyghur",
+  "iso639_1_status": "current"
  },
  {
   "code": "uk",
@@ -5192,7 +5362,8 @@
   "locales": [
    "uk-UA"
   ],
-  "slug": "ukrainian"
+  "slug": "ukrainian",
+  "iso639_1_status": "current"
  },
  {
   "code": "ur",
@@ -5221,7 +5392,8 @@
    "ur-IN",
    "ur-PK"
   ],
-  "slug": "urdu"
+  "slug": "urdu",
+  "iso639_1_status": "current"
  },
  {
   "code": "uz",
@@ -5247,7 +5419,8 @@
    }
   ],
   "locales": [],
-  "slug": "uzbek"
+  "slug": "uzbek",
+  "iso639_1_status": "current"
  },
  {
   "code": "ve",
@@ -5269,7 +5442,8 @@
    }
   ],
   "locales": [],
-  "slug": "venda"
+  "slug": "venda",
+  "iso639_1_status": "current"
  },
  {
   "code": "vi",
@@ -5293,7 +5467,8 @@
   "locales": [
    "vi-VN"
   ],
-  "slug": "vietnamese"
+  "slug": "vietnamese",
+  "iso639_1_status": "current"
  },
  {
   "code": "vo",
@@ -5310,7 +5485,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "volapuk"
+  "slug": "volapuk",
+  "iso639_1_status": "current"
  },
  {
   "code": "wa",
@@ -5327,7 +5503,8 @@
   "added": "2005-10-16",
   "official": [],
   "locales": [],
-  "slug": "walloon"
+  "slug": "walloon",
+  "iso639_1_status": "current"
  },
  {
   "code": "wo",
@@ -5351,7 +5528,8 @@
   "locales": [
    "wo-SN"
   ],
-  "slug": "wolof"
+  "slug": "wolof",
+  "iso639_1_status": "current"
  },
  {
   "code": "xh",
@@ -5375,7 +5553,8 @@
   "locales": [
    "xh-ZA"
   ],
-  "slug": "xhosa"
+  "slug": "xhosa",
+  "iso639_1_status": "current"
  },
  {
   "code": "yi",
@@ -5394,7 +5573,8 @@
   "locales": [
    "yi-UA"
   ],
-  "slug": "yiddish"
+  "slug": "yiddish",
+  "iso639_1_status": "current"
  },
  {
   "code": "yo",
@@ -5419,7 +5599,8 @@
    "yo-BJ",
    "yo-NG"
   ],
-  "slug": "yoruba"
+  "slug": "yoruba",
+  "iso639_1_status": "current"
  },
  {
   "code": "za",
@@ -5444,7 +5625,8 @@
   "locales": [
    "za-CN"
   ],
-  "slug": "zhuang"
+  "slug": "zhuang",
+  "iso639_1_status": "current"
  },
  {
   "code": "zh",
@@ -5484,7 +5666,8 @@
    }
   ],
   "locales": [],
-  "slug": "chinese"
+  "slug": "chinese",
+  "iso639_1_status": "current"
  },
  {
   "code": "zu",
@@ -5508,6 +5691,7 @@
   "locales": [
    "zu-ZA"
   ],
-  "slug": "zulu"
+  "slug": "zulu",
+  "iso639_1_status": "current"
  }
 ]

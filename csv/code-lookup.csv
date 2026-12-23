@@ -1,0 +1,254 @@
+code,kind,country_alpha2,country_name,language_code,language_name,fips10_country_alpha2,fips10_country_name,countries_where_language_is_official,country_names_that_suggest_these_letters,url
+AA,language_only,,,aa,Afar,AW,Aruba,,,https://reftables.vercel.app/code-lookup/aa/
+AB,language_only,,,ab,Abkhazian,,,,Antigua & Barbuda (AG),https://reftables.vercel.app/code-lookup/ab/
+AC,unassigned,,,,,AG,Antigua & Barbuda,,,https://reftables.vercel.app/code-lookup/ac/
+AE,country_and_language,AE,United Arab Emirates,ae,Avestan,,,,,https://reftables.vercel.app/code-lookup/ae/
+AF,country_and_language,AF,Afghanistan,af,Afrikaans,,,,,https://reftables.vercel.app/code-lookup/af/
+AG,country_only,AG,Antigua & Barbuda,,,DZ,Algeria,,,https://reftables.vercel.app/code-lookup/ag/
+AI,country_only,AI,Anguilla,,,,,,Åland Islands (AX),https://reftables.vercel.app/code-lookup/ai/
+AJ,unassigned,,,,,AZ,Azerbaijan,,,https://reftables.vercel.app/code-lookup/aj/
+AK,language_only,,,ak,Akan,,,,,https://reftables.vercel.app/code-lookup/ak/
+AL,country_only,AL,Albania,,,,,,Algeria (DZ),https://reftables.vercel.app/code-lookup/al/
+AM,country_and_language,AM,Armenia,am,Amharic,,,ET,,https://reftables.vercel.app/code-lookup/am/
+AN,language_only,,,an,Aragonese,AD,Andorra,,Andorra (AD); Angola (AO); Anguilla (AI); Antarctica (AQ),https://reftables.vercel.app/code-lookup/an/
+AQ,country_only,AQ,Antarctica,,,AS,American Samoa,,,https://reftables.vercel.app/code-lookup/aq/
+AR,country_and_language,AR,Argentina,ar,Arabic,,,AE BH DJ DZ EG EH ER IL IQ JO KM KW LB LY MA MR OM PS QA SA SD SO SY TD TN YE,Armenia (AM); Aruba (AW),https://reftables.vercel.app/code-lookup/ar/
+AS,country_and_language,AS,American Samoa,as,Assamese,AU,Australia,,,https://reftables.vercel.app/code-lookup/as/
+AU,country_only,AU,Australia,,,AT,Austria,,Austria (AT),https://reftables.vercel.app/code-lookup/au/
+AV,language_only,,,av,Avaric,AI,Anguilla,,,https://reftables.vercel.app/code-lookup/av/
+AY,language_only,,,ay,Aymara,AQ,Antarctica,BO,,https://reftables.vercel.app/code-lookup/ay/
+BA,country_and_language,BA,Bosnia & Herzegovina,ba,Bashkir,BH,Bahrain,,Bahamas (BS); Bahrain (BH); Bangladesh (BD); Barbados (BB),https://reftables.vercel.app/code-lookup/ba/
+BC,unassigned,,,,,BW,Botswana,,,https://reftables.vercel.app/code-lookup/bc/
+BD,country_only,BD,Bangladesh,,,BM,Bermuda,,,https://reftables.vercel.app/code-lookup/bd/
+BE,country_and_language,BE,Belgium,be,Belarusian,,,BY,Belarus (BY); Belize (BZ); Benin (BJ); Bermuda (BM),https://reftables.vercel.app/code-lookup/be/
+BF,country_only,BF,Burkina Faso,,,BS,Bahamas,,,https://reftables.vercel.app/code-lookup/bf/
+BG,country_only,BG,Bulgaria,bg,Bulgarian,BD,Bangladesh,BG,,https://reftables.vercel.app/code-lookup/bg/
+BH,country_only,BH,Bahrain,,,BZ,Belize,,Bhutan (BT); Bosnia & Herzegovina (BA),https://reftables.vercel.app/code-lookup/bh/
+BI,country_and_language,BI,Burundi,bi,Bislama,,,VU,Bouvet Island (BV); British Indian Ocean Territory (IO),https://reftables.vercel.app/code-lookup/bi/
+BK,unassigned,,,,,BA,Bosnia & Herzegovina,,,https://reftables.vercel.app/code-lookup/bk/
+BL,country_only,BL,St. Barthélemy,,,BO,Bolivia,,,https://reftables.vercel.app/code-lookup/bl/
+BM,country_and_language,BM,Bermuda,bm,Bambara,MM,Myanmar (Burma),,,https://reftables.vercel.app/code-lookup/bm/
+BN,country_and_language,BN,Brunei,bn,Bangla,BJ,Benin,BD,,https://reftables.vercel.app/code-lookup/bn/
+BO,country_and_language,BO,Bolivia,bo,Tibetan,BY,Belarus,,Botswana (BW),https://reftables.vercel.app/code-lookup/bo/
+BP,unassigned,,,,,SB,Solomon Islands,,,https://reftables.vercel.app/code-lookup/bp/
+BR,country_and_language,BR,Brazil,br,Breton,,,,Brunei (BN),https://reftables.vercel.app/code-lookup/br/
+BS,country_and_language,BS,Bahamas,bs,Bosnian,,,BA,,https://reftables.vercel.app/code-lookup/bs/
+BU,unassigned,,,,,BG,Bulgaria,,Bulgaria (BG); Burundi (BI),https://reftables.vercel.app/code-lookup/bu/
+BV,country_only,BV,Bouvet Island,,,,,,British Virgin Islands (VG),https://reftables.vercel.app/code-lookup/bv/
+BX,unassigned,,,,,BN,Brunei,,,https://reftables.vercel.app/code-lookup/bx/
+BY,country_only,BY,Belarus,,,BI,Burundi,,,https://reftables.vercel.app/code-lookup/by/
+CA,country_and_language,CA,Canada,ca,Catalan,,,AD,Cambodia (KH); Cameroon (CM); Central African Republic (CF),https://reftables.vercel.app/code-lookup/ca/
+CB,unassigned,,,,,KH,Cambodia,,,https://reftables.vercel.app/code-lookup/cb/
+CD,country_only,CD,Congo - Kinshasa,,,TD,Chad,,Côte d'Ivoire (CI),https://reftables.vercel.app/code-lookup/cd/
+CE,language_only,,,ce,Chechen,LK,Sri Lanka,,,https://reftables.vercel.app/code-lookup/ce/
+CF,country_only,CF,Central African Republic,,,CG,Congo - Brazzaville,,,https://reftables.vercel.app/code-lookup/cf/
+CG,country_only,CG,Congo - Brazzaville,,,CD,Congo - Kinshasa,,,https://reftables.vercel.app/code-lookup/cg/
+CH,country_and_language,CH,Switzerland,ch,Chamorro,CN,China,GU,Chad (TD); Chile (CL); China (CN),https://reftables.vercel.app/code-lookup/ch/
+CI,country_only,CI,Côte d'Ivoire,,,CL,Chile,,Cayman Islands (KY); Christmas Island (CX); Cook Islands (CK),https://reftables.vercel.app/code-lookup/ci/
+CJ,unassigned,,,,,KY,Cayman Islands,,,https://reftables.vercel.app/code-lookup/cj/
+CK,country_only,CK,Cook Islands,,,CC,Cocos (Keeling) Islands,,,https://reftables.vercel.app/code-lookup/ck/
+CN,country_only,CN,China,,,KM,Comoros,,Caribbean Netherlands (BQ),https://reftables.vercel.app/code-lookup/cn/
+CO,country_and_language,CO,Colombia,co,Corsican,,,,Cocos (Keeling) Islands (CC); Comoros (KM); Congo - Brazzaville (CG); Congo - Kinshasa (CD),https://reftables.vercel.app/code-lookup/co/
+CQ,unassigned,,,,,MP,Northern Mariana Islands,,,https://reftables.vercel.app/code-lookup/cq/
+CR,country_and_language,CR,Costa Rica,cr,Cree,,,,Croatia (HR),https://reftables.vercel.app/code-lookup/cr/
+CS,language_only,,,cs,Czech,CR,Costa Rica,CZ,,https://reftables.vercel.app/code-lookup/cs/
+CT,unassigned,,,,,CF,Central African Republic,,,https://reftables.vercel.app/code-lookup/ct/
+CU,country_and_language,CU,Cuba,cu,Church Slavic,,,,Curaçao (CW),https://reftables.vercel.app/code-lookup/cu/
+CV,country_and_language,CV,Cape Verde,cv,Chuvash,,,,,https://reftables.vercel.app/code-lookup/cv/
+CW,country_only,CW,Curaçao,,,CK,Cook Islands,,,https://reftables.vercel.app/code-lookup/cw/
+CY,country_and_language,CY,Cyprus,cy,Welsh,,,,,https://reftables.vercel.app/code-lookup/cy/
+DA,language_only,,,da,Danish,DK,Denmark,DK,,https://reftables.vercel.app/code-lookup/da/
+DE,country_only,DE,Germany,de,German,,,AT BE CH DE LI LU,Denmark (DK),https://reftables.vercel.app/code-lookup/de/
+DO,country_only,DO,Dominican Republic,,,DM,Dominica,,Dominica (DM),https://reftables.vercel.app/code-lookup/do/
+DR,unassigned,,,,,DO,Dominican Republic,,Dominican Republic (DO),https://reftables.vercel.app/code-lookup/dr/
+DV,language_only,,,dv,Divehi,,,MV,,https://reftables.vercel.app/code-lookup/dv/
+DZ,country_and_language,DZ,Algeria,dz,Dzongkha,,,BT,,https://reftables.vercel.app/code-lookup/dz/
+EE,country_and_language,EE,Estonia,ee,Ewe,,,,,https://reftables.vercel.app/code-lookup/ee/
+EG,country_only,EG,Egypt,,,,,,Equatorial Guinea (GQ),https://reftables.vercel.app/code-lookup/eg/
+EI,unassigned,,,,,IE,Ireland,,,https://reftables.vercel.app/code-lookup/ei/
+EK,unassigned,,,,,GQ,Equatorial Guinea,,,https://reftables.vercel.app/code-lookup/ek/
+EL,language_only,,,el,Greek,,,CY GR,,https://reftables.vercel.app/code-lookup/el/
+EN,language_only,,,en,English,EE,Estonia,AG AI AS AU BB BI BM BS BW BZ CA CC CK CM CX DM ER FJ FK FM GB GD GG GH GI GM GS GU GY HK IE IM IN IO JE JM KE KI KN KY LC LR LS MG MH MP MS MT MU MW NA NF NG NR NU NZ PG PH PK PN PR PW RW SB SC SD SG SH SL SS SX SZ TC TK TO TT TV TZ UG UM US VC VG VI VU WS ZA ZM ZW,,https://reftables.vercel.app/code-lookup/en/
+ES,country_only,ES,Spain,es,Spanish,SV,El Salvador,AR BO CL CO CR CU DO EC ES GQ GT HN MX NI PA PE PR PY SV UY VE,El Salvador (SV); Estonia (EE); Eswatini (SZ),https://reftables.vercel.app/code-lookup/es/
+ET,country_and_language,ET,Ethiopia,et,Estonian,,,EE,,https://reftables.vercel.app/code-lookup/et/
+EU,language_only,,,eu,Basque,,,,,https://reftables.vercel.app/code-lookup/eu/
+EZ,unassigned,,,,,CZ,Czechia,,,https://reftables.vercel.app/code-lookup/ez/
+FA,language_only,,,fa,Persian,,,AF IR,,https://reftables.vercel.app/code-lookup/fa/
+FF,language_only,,,ff,Fula,,,,,https://reftables.vercel.app/code-lookup/ff/
+FG,unassigned,,,,,GF,French Guiana,,French Guiana (GF),https://reftables.vercel.app/code-lookup/fg/
+FI,country_only,FI,Finland,fi,Finnish,,,FI,Falkland Islands (FK); Faroe Islands (FO); Fiji (FJ),https://reftables.vercel.app/code-lookup/fi/
+FP,unassigned,,,,,PF,French Polynesia,,French Polynesia (PF),https://reftables.vercel.app/code-lookup/fp/
+FS,unassigned,,,,,TF,French Southern and Antarctic Lands,,French Southern and Antarctic Lands (TF),https://reftables.vercel.app/code-lookup/fs/
+FY,language_only,,,fy,Western Frisian,,,,,https://reftables.vercel.app/code-lookup/fy/
+GA,country_and_language,GA,Gabon,ga,Irish,GM,Gambia,IE,Gambia (GM),https://reftables.vercel.app/code-lookup/ga/
+GB,country_only,GB,United Kingdom,,,GA,Gabon,,,https://reftables.vercel.app/code-lookup/gb/
+GD,country_and_language,GD,Grenada,gd,Scottish Gaelic,,,,,https://reftables.vercel.app/code-lookup/gd/
+GE,country_only,GE,Georgia,,,,,,Germany (DE),https://reftables.vercel.app/code-lookup/ge/
+GG,country_only,GG,Guernsey,,,GE,Georgia,,,https://reftables.vercel.app/code-lookup/gg/
+GJ,unassigned,,,,,GD,Grenada,,,https://reftables.vercel.app/code-lookup/gj/
+GK,unassigned,,,,,GG,Guernsey,,,https://reftables.vercel.app/code-lookup/gk/
+GL,country_and_language,GL,Greenland,gl,Galician,,,,,https://reftables.vercel.app/code-lookup/gl/
+GM,country_only,GM,Gambia,,,DE,Germany,,,https://reftables.vercel.app/code-lookup/gm/
+GN,country_and_language,GN,Guinea,gn,Guarani,,,PY,,https://reftables.vercel.app/code-lookup/gn/
+GQ,country_only,GQ,Equatorial Guinea,,,GU,Guam,,,https://reftables.vercel.app/code-lookup/gq/
+GR,country_only,GR,Greece,,,,,,Greenland (GL); Grenada (GD),https://reftables.vercel.app/code-lookup/gr/
+GU,country_and_language,GU,Guam,gu,Gujarati,,,,Guadeloupe (GP); Guatemala (GT); Guernsey (GG); Guinea (GN); Guinea-Bissau (GW); Guyana (GY),https://reftables.vercel.app/code-lookup/gu/
+GV,language_only,,,gv,Manx,GN,Guinea,IM,,https://reftables.vercel.app/code-lookup/gv/
+HA,language_only,,,ha,Hausa,HT,Haiti,,Haiti (HT),https://reftables.vercel.app/code-lookup/ha/
+HE,language_only,,,he,Hebrew,,,IL,,https://reftables.vercel.app/code-lookup/he/
+HI,language_only,,,hi,Hindi,,,IN,Heard Island & McDonald Islands (HM),https://reftables.vercel.app/code-lookup/hi/
+HO,language_only,,,ho,Hiri Motu,HN,Honduras,PG,Honduras (HN),https://reftables.vercel.app/code-lookup/ho/
+HY,language_only,,,hy,Armenian,,,AM,,https://reftables.vercel.app/code-lookup/hy/
+IC,unassigned,,,,,IS,Iceland,,Iceland (IS),https://reftables.vercel.app/code-lookup/ic/
+IE,country_and_language,IE,Ireland,ie,Interlingue,,,,,https://reftables.vercel.app/code-lookup/ie/
+IN,country_only,IN,India,,,,,,Indonesia (ID),https://reftables.vercel.app/code-lookup/in/
+IO,country_and_language,IO,British Indian Ocean Territory,io,Ido,,,,,https://reftables.vercel.app/code-lookup/io/
+IR,country_only,IR,Iran,,,,,,Iraq (IQ); Ireland (IE),https://reftables.vercel.app/code-lookup/ir/
+IS,country_only,IS,Iceland,is,Icelandic,IL,Israel,IS,Israel (IL),https://reftables.vercel.app/code-lookup/is/
+IU,language_only,,,iu,Inuktitut,,,,,https://reftables.vercel.app/code-lookup/iu/
+IV,unassigned,,,,,CI,Côte d'Ivoire,,,https://reftables.vercel.app/code-lookup/iv/
+IZ,unassigned,,,,,IQ,Iraq,,,https://reftables.vercel.app/code-lookup/iz/
+JA,language_only,,,ja,Japanese,JP,Japan,JP,Jamaica (JM); Japan (JP),https://reftables.vercel.app/code-lookup/ja/
+KA,language_only,,,ka,Georgian,,,GE,Kazakhstan (KZ),https://reftables.vercel.app/code-lookup/ka/
+KG,country_and_language,KG,Kyrgyzstan,kg,Kongo,,,,,https://reftables.vercel.app/code-lookup/kg/
+KI,country_and_language,KI,Kiribati,ki,Kikuyu,,,,,https://reftables.vercel.app/code-lookup/ki/
+KK,language_only,,,kk,Kazakh,,,KZ,,https://reftables.vercel.app/code-lookup/kk/
+KL,language_only,,,kl,Kalaallisut,,,GL,,https://reftables.vercel.app/code-lookup/kl/
+KM,country_and_language,KM,Comoros,km,Khmer,,,KH,,https://reftables.vercel.app/code-lookup/km/
+KN,country_and_language,KN,St. Kitts & Nevis,kn,Kannada,KP,North Korea,,,https://reftables.vercel.app/code-lookup/kn/
+KO,language_only,,,ko,Korean,,,KP KR,,https://reftables.vercel.app/code-lookup/ko/
+KR,country_and_language,KR,South Korea,kr,Kanuri,KI,Kiribati,,,https://reftables.vercel.app/code-lookup/kr/
+KS,language_only,,,ks,Kashmiri,KR,South Korea,,,https://reftables.vercel.app/code-lookup/ks/
+KT,unassigned,,,,,CX,Christmas Island,,,https://reftables.vercel.app/code-lookup/kt/
+KU,language_only,,,ku,Kurdish,KW,Kuwait,,Kuwait (KW),https://reftables.vercel.app/code-lookup/ku/
+KV,language_only,,,kv,Komi,,,,,https://reftables.vercel.app/code-lookup/kv/
+KW,country_and_language,KW,Kuwait,kw,Cornish,,,,,https://reftables.vercel.app/code-lookup/kw/
+KY,country_and_language,KY,Cayman Islands,ky,Kyrgyz,,,KG,Kyrgyzstan (KG),https://reftables.vercel.app/code-lookup/ky/
+LA,country_and_language,LA,Laos,la,Latin,,,,Latvia (LV),https://reftables.vercel.app/code-lookup/la/
+LB,country_and_language,LB,Lebanon,lb,Luxembourgish,,,LU,,https://reftables.vercel.app/code-lookup/lb/
+LE,unassigned,,,,,LB,Lebanon,,Lebanon (LB); Lesotho (LS),https://reftables.vercel.app/code-lookup/le/
+LG,language_only,,,lg,Ganda,LV,Latvia,,,https://reftables.vercel.app/code-lookup/lg/
+LH,unassigned,,,,,LT,Lithuania,,,https://reftables.vercel.app/code-lookup/lh/
+LI,country_and_language,LI,Liechtenstein,li,Limburgish,LR,Liberia,,Liberia (LR); Libya (LY); Lithuania (LT),https://reftables.vercel.app/code-lookup/li/
+LN,language_only,,,ln,Lingala,,,,,https://reftables.vercel.app/code-lookup/ln/
+LO,language_only,,,lo,Lao,SK,Slovakia,LA,,https://reftables.vercel.app/code-lookup/lo/
+LS,country_only,LS,Lesotho,,,LI,Liechtenstein,,,https://reftables.vercel.app/code-lookup/ls/
+LT,country_only,LT,Lithuania,lt,Lithuanian,LS,Lesotho,LT,,https://reftables.vercel.app/code-lookup/lt/
+LU,country_and_language,LU,Luxembourg,lu,Luba-Katanga,,,,,https://reftables.vercel.app/code-lookup/lu/
+MA,country_only,MA,Morocco,,,MG,Madagascar,,Macao (MO); Madagascar (MG); Malawi (MW); Malaysia (MY); Maldives (MV); Mali (ML); Malta (MT); Martinique (MQ); Mauritania (MR); Mauritius (MU); Mayotte (YT),https://reftables.vercel.app/code-lookup/ma/
+MB,unassigned,,,,,MQ,Martinique,,,https://reftables.vercel.app/code-lookup/mb/
+MC,country_only,MC,Monaco,,,MO,Macao,,,https://reftables.vercel.app/code-lookup/mc/
+ME,country_only,ME,Montenegro,,,,,,Mexico (MX),https://reftables.vercel.app/code-lookup/me/
+MF,country_only,MF,St. Martin,,,YT,Mayotte,,,https://reftables.vercel.app/code-lookup/mf/
+MG,country_only,MG,Madagascar,mg,Malagasy,MN,Mongolia,MG,,https://reftables.vercel.app/code-lookup/mg/
+MH,country_only,MH,Marshall Islands,mh,Marshallese,MS,Montserrat,MH,,https://reftables.vercel.app/code-lookup/mh/
+MI,language_only,,,mi,Māori,MW,Malawi,NZ,Marshall Islands (MH); Micronesia (FM),https://reftables.vercel.app/code-lookup/mi/
+MJ,unassigned,,,,,ME,Montenegro,,,https://reftables.vercel.app/code-lookup/mj/
+ML,country_and_language,ML,Mali,ml,Malayalam,,,,,https://reftables.vercel.app/code-lookup/ml/
+MN,country_only,MN,Mongolia,mn,Mongolian,MC,Monaco,MN,,https://reftables.vercel.app/code-lookup/mn/
+MO,country_only,MO,Macao,,,MA,Morocco,,Moldova (MD); Monaco (MC); Mongolia (MN); Montenegro (ME); Montserrat (MS); Morocco (MA); Mozambique (MZ),https://reftables.vercel.app/code-lookup/mo/
+MP,country_only,MP,Northern Mariana Islands,,,MU,Mauritius,,,https://reftables.vercel.app/code-lookup/mp/
+MR,country_and_language,MR,Mauritania,mr,Marathi,,,,,https://reftables.vercel.app/code-lookup/mr/
+MS,country_and_language,MS,Montserrat,ms,Malay,,,BN MY SG,,https://reftables.vercel.app/code-lookup/ms/
+MU,country_only,MU,Mauritius,,,OM,Oman,,,https://reftables.vercel.app/code-lookup/mu/
+MY,country_and_language,MY,Malaysia,my,Burmese,,,MM,Myanmar (Burma) (MM),https://reftables.vercel.app/code-lookup/my/
+NA,country_and_language,NA,Namibia,na,Nauru,,,NR,Nauru (NR),https://reftables.vercel.app/code-lookup/na/
+NB,language_only,,,nb,Norwegian Bokmål,,,NO SJ,,https://reftables.vercel.app/code-lookup/nb/
+ND,language_only,,,nd,North Ndebele,,,ZW,,https://reftables.vercel.app/code-lookup/nd/
+NE,country_and_language,NE,Niger,ne,Nepali,NU,Niue,NP,Nepal (NP); Netherlands (NL),https://reftables.vercel.app/code-lookup/ne/
+NG,country_and_language,NG,Nigeria,ng,Ndonga,NE,Niger,,,https://reftables.vercel.app/code-lookup/ng/
+NH,unassigned,,,,,VU,Vanuatu,,,https://reftables.vercel.app/code-lookup/nh/
+NI,country_only,NI,Nicaragua,,,NG,Nigeria,,Niger (NE); Nigeria (NG); Niue (NU); Norfolk Island (NF),https://reftables.vercel.app/code-lookup/ni/
+NK,unassigned,,,,,,,,North Korea (KP),https://reftables.vercel.app/code-lookup/nk/
+NM,unassigned,,,,,,,,North Macedonia (MK); Northern Mariana Islands (MP),https://reftables.vercel.app/code-lookup/nm/
+NN,language_only,,,nn,Norwegian Nynorsk,,,NO,,https://reftables.vercel.app/code-lookup/nn/
+NR,country_and_language,NR,Nauru,nr,South Ndebele,,,,,https://reftables.vercel.app/code-lookup/nr/
+NS,unassigned,,,,,SR,Suriname,,,https://reftables.vercel.app/code-lookup/ns/
+NU,country_only,NU,Niue,,,NI,Nicaragua,,,https://reftables.vercel.app/code-lookup/nu/
+NY,language_only,,,ny,Nyanja,,,MW,,https://reftables.vercel.app/code-lookup/ny/
+OC,language_only,,,oc,Occitan,,,,,https://reftables.vercel.app/code-lookup/oc/
+OM,country_and_language,OM,Oman,om,Oromo,,,,,https://reftables.vercel.app/code-lookup/om/
+OR,language_only,,,or,Odia,,,,,https://reftables.vercel.app/code-lookup/or/
+OS,language_only,,,os,Ossetic,,,,,https://reftables.vercel.app/code-lookup/os/
+PA,country_and_language,PA,Panama,pa,Punjabi,PY,Paraguay,,Pakistan (PK); Palau (PW); Paraguay (PY),https://reftables.vercel.app/code-lookup/pa/
+PC,unassigned,,,,,PN,Pitcairn Islands,,,https://reftables.vercel.app/code-lookup/pc/
+PI,language_only,,,pi,Pali,,,,Pitcairn Islands (PN),https://reftables.vercel.app/code-lookup/pi/
+PM,country_only,PM,St. Pierre & Miquelon,,,PA,Panama,,,https://reftables.vercel.app/code-lookup/pm/
+PN,country_only,PN,Pitcairn Islands,,,,,,Papua New Guinea (PG),https://reftables.vercel.app/code-lookup/pn/
+PO,unassigned,,,,,PT,Portugal,,Poland (PL); Portugal (PT),https://reftables.vercel.app/code-lookup/po/
+PP,unassigned,,,,,PG,Papua New Guinea,,,https://reftables.vercel.app/code-lookup/pp/
+PS,country_and_language,PS,Palestinian Territories,ps,Pashto,PW,Palau,AF,,https://reftables.vercel.app/code-lookup/ps/
+PT,country_only,PT,Portugal,pt,Portuguese,,,AO BR CV GQ GW MO MZ PT ST TL,Palestinian Territories (PS),https://reftables.vercel.app/code-lookup/pt/
+PU,unassigned,,,,,GW,Guinea-Bissau,,,https://reftables.vercel.app/code-lookup/pu/
+QU,language_only,,,qu,Quechua,,,BO EC PE,,https://reftables.vercel.app/code-lookup/qu/
+RM,language_only,,,rm,Romansh,MH,Marshall Islands,,,https://reftables.vercel.app/code-lookup/rm/
+RN,language_only,,,rn,Rundi,MF,St. Martin,BI,,https://reftables.vercel.app/code-lookup/rn/
+RP,unassigned,,,,,PH,Philippines,,,https://reftables.vercel.app/code-lookup/rp/
+RQ,unassigned,,,,,PR,Puerto Rico,,,https://reftables.vercel.app/code-lookup/rq/
+RS,country_only,RS,Serbia,,,RU,Russia,,,https://reftables.vercel.app/code-lookup/rs/
+SA,country_and_language,SA,Saudi Arabia,sa,Sanskrit,,,,Samoa (WS); South Africa (ZA),https://reftables.vercel.app/code-lookup/sa/
+SB,country_only,SB,Solomon Islands,,,PM,St. Pierre & Miquelon,,St. Barthélemy (BL),https://reftables.vercel.app/code-lookup/sb/
+SC,country_and_language,SC,Seychelles,sc,Sardinian,KN,St. Kitts & Nevis,,,https://reftables.vercel.app/code-lookup/sc/
+SD,country_and_language,SD,Sudan,sd,Sindhi,,,,,https://reftables.vercel.app/code-lookup/sd/
+SE,country_and_language,SE,Sweden,se,Northern Sami,SC,Seychelles,,Senegal (SN); Serbia (RS); Seychelles (SC),https://reftables.vercel.app/code-lookup/se/
+SF,unassigned,,,,,ZA,South Africa,,,https://reftables.vercel.app/code-lookup/sf/
+SG,country_and_language,SG,Singapore,sg,Sango,SN,Senegal,CF,South Georgia & South Sandwich Islands (GS),https://reftables.vercel.app/code-lookup/sg/
+SH,country_and_language,SH,"St. Helena, Ascension & Tristan da Cunha",sh,Serbo-Croatian,,,,,https://reftables.vercel.app/code-lookup/sh/
+SI,country_and_language,SI,Slovenia,si,Sinhala,,,LK,Singapore (SG); Solomon Islands (SB),https://reftables.vercel.app/code-lookup/si/
+SK,country_only,SK,Slovakia,sk,Slovak,,,SK,South Korea (KR); St. Kitts & Nevis (KN),https://reftables.vercel.app/code-lookup/sk/
+SL,country_and_language,SL,Sierra Leone,sl,Slovenian,,,SI,Slovakia (SK); Slovenia (SI); Sri Lanka (LK); St. Lucia (LC),https://reftables.vercel.app/code-lookup/sl/
+SM,country_and_language,SM,San Marino,sm,Samoan,,,AS WS,Sint Maarten (SX); St. Martin (MF),https://reftables.vercel.app/code-lookup/sm/
+SN,country_and_language,SN,Senegal,sn,Shona,SG,Singapore,ZW,,https://reftables.vercel.app/code-lookup/sn/
+SP,unassigned,,,,,ES,Spain,,Spain (ES); St. Pierre & Miquelon (PM),https://reftables.vercel.app/code-lookup/sp/
+SQ,language_only,,,sq,Albanian,,,AL,,https://reftables.vercel.app/code-lookup/sq/
+SR,country_and_language,SR,Suriname,sr,Serbian,,,BA ME RS,,https://reftables.vercel.app/code-lookup/sr/
+SS,country_and_language,SS,South Sudan,ss,Swati,,,SZ,,https://reftables.vercel.app/code-lookup/ss/
+ST,country_and_language,ST,São Tomé & Príncipe,st,Southern Sotho,LC,St. Lucia,LS,,https://reftables.vercel.app/code-lookup/st/
+SU,language_only,,,su,Sundanese,SD,Sudan,,Sudan (SD); Suriname (SR),https://reftables.vercel.app/code-lookup/su/
+SV,country_and_language,SV,El Salvador,sv,Swedish,,,AX FI SE,St. Vincent & Grenadines (VC),https://reftables.vercel.app/code-lookup/sv/
+SW,language_only,,,sw,Swahili,SE,Sweden,KE TZ UG,Sweden (SE); Switzerland (CH),https://reftables.vercel.app/code-lookup/sw/
+SX,country_only,SX,Sint Maarten,,,GS,South Georgia & South Sandwich Islands,,,https://reftables.vercel.app/code-lookup/sx/
+SZ,country_only,SZ,Eswatini,,,CH,Switzerland,,,https://reftables.vercel.app/code-lookup/sz/
+TA,language_only,,,ta,Tamil,,,LK SG,Taiwan (TW); Tajikistan (TJ); Tanzania (TZ),https://reftables.vercel.app/code-lookup/ta/
+TB,unassigned,,,,,BL,St. Barthélemy,,,https://reftables.vercel.app/code-lookup/tb/
+TD,country_only,TD,Chad,,,TT,Trinidad & Tobago,,,https://reftables.vercel.app/code-lookup/td/
+TE,language_only,,,te,Telugu,,,,,https://reftables.vercel.app/code-lookup/te/
+TG,country_and_language,TG,Togo,tg,Tajik,,,TJ,,https://reftables.vercel.app/code-lookup/tg/
+TI,language_only,,,ti,Tigrinya,TJ,Tajikistan,ER,Timor-Leste (TL),https://reftables.vercel.app/code-lookup/ti/
+TK,country_and_language,TK,Tokelau,tk,Turkmen,TC,Turks & Caicos Islands,TM,,https://reftables.vercel.app/code-lookup/tk/
+TL,country_and_language,TL,Timor-Leste,tl,Tagalog,TK,Tokelau,,,https://reftables.vercel.app/code-lookup/tl/
+TN,country_and_language,TN,Tunisia,tn,Tswana,TO,Tonga,BW,,https://reftables.vercel.app/code-lookup/tn/
+TO,country_only,TO,Tonga,to,Tongan,TG,Togo,TO,Togo (TG); Tokelau (TK),https://reftables.vercel.app/code-lookup/to/
+TP,unassigned,,,,,ST,São Tomé & Príncipe,,,https://reftables.vercel.app/code-lookup/tp/
+TS,language_only,,,ts,Tsonga,TN,Tunisia,,,https://reftables.vercel.app/code-lookup/ts/
+TT,country_and_language,TT,Trinidad & Tobago,tt,Tatar,TL,Timor-Leste,,,https://reftables.vercel.app/code-lookup/tt/
+TU,unassigned,,,,,TR,Türkiye,,Tunisia (TN); Türkiye (TR); Turkmenistan (TM); Tuvalu (TV),https://reftables.vercel.app/code-lookup/tu/
+TW,country_and_language,TW,Taiwan,tw,Twi,,,,,https://reftables.vercel.app/code-lookup/tw/
+TX,unassigned,,,,,TM,Turkmenistan,,,https://reftables.vercel.app/code-lookup/tx/
+TY,language_only,,,ty,Tahitian,,,PF,,https://reftables.vercel.app/code-lookup/ty/
+UA,country_only,UA,Ukraine,,,,,,United Arab Emirates (AE),https://reftables.vercel.app/code-lookup/ua/
+UG,country_and_language,UG,Uganda,ug,Uyghur,,,,,https://reftables.vercel.app/code-lookup/ug/
+UK,language_only,,,uk,Ukrainian,GB,United Kingdom,UA,Ukraine (UA); United Kingdom (GB),https://reftables.vercel.app/code-lookup/uk/
+UO,unassigned,,,,,,,,U.S. Outlying Islands (UM),https://reftables.vercel.app/code-lookup/uo/
+UP,unassigned,,,,,UA,Ukraine,,,https://reftables.vercel.app/code-lookup/up/
+UR,language_only,,,ur,Urdu,,,PK,Uruguay (UY),https://reftables.vercel.app/code-lookup/ur/
+UV,unassigned,,,,,BF,Burkina Faso,,U.S. Virgin Islands (VI),https://reftables.vercel.app/code-lookup/uv/
+VA,country_only,VA,Vatican City,,,,,,Vanuatu (VU),https://reftables.vercel.app/code-lookup/va/
+VC,country_only,VC,St. Vincent & Grenadines,,,,,,Vatican City (VA),https://reftables.vercel.app/code-lookup/vc/
+VE,country_and_language,VE,Venezuela,ve,Venda,,,,,https://reftables.vercel.app/code-lookup/ve/
+VI,country_and_language,VI,U.S. Virgin Islands,vi,Vietnamese,VG,British Virgin Islands,VN,Vietnam (VN),https://reftables.vercel.app/code-lookup/vi/
+VM,unassigned,,,,,VN,Vietnam,,,https://reftables.vercel.app/code-lookup/vm/
+VQ,unassigned,,,,,VI,U.S. Virgin Islands,,,https://reftables.vercel.app/code-lookup/vq/
+VT,unassigned,,,,,VA,Vatican City,,,https://reftables.vercel.app/code-lookup/vt/
+WA,language_only,,,wa,Walloon,NA,Namibia,,,https://reftables.vercel.app/code-lookup/wa/
+WI,unassigned,,,,,EH,Western Sahara,,,https://reftables.vercel.app/code-lookup/wi/
+WO,language_only,,,wo,Wolof,,,SN,,https://reftables.vercel.app/code-lookup/wo/
+WS,country_only,WS,Samoa,,,,,,Western Sahara (EH),https://reftables.vercel.app/code-lookup/ws/
+WZ,unassigned,,,,,SZ,Eswatini,,,https://reftables.vercel.app/code-lookup/wz/
+XH,language_only,,,xh,Xhosa,,,,,https://reftables.vercel.app/code-lookup/xh/
+YM,unassigned,,,,,YE,Yemen,,,https://reftables.vercel.app/code-lookup/ym/
+YO,language_only,,,yo,Yoruba,,,NG,,https://reftables.vercel.app/code-lookup/yo/
+ZA,country_and_language,ZA,South Africa,za,Zhuang,ZM,Zambia,,Zambia (ZM),https://reftables.vercel.app/code-lookup/za/
+ZH,language_only,,,zh,Chinese,,,CN HK MO SG TW,,https://reftables.vercel.app/code-lookup/zh/
+ZI,unassigned,,,,,ZW,Zimbabwe,,Zimbabwe (ZW),https://reftables.vercel.app/code-lookup/zi/
+ZU,language_only,,,zu,Zulu,,,,,https://reftables.vercel.app/code-lookup/zu/
