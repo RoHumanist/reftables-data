@@ -1,0 +1,5513 @@
+[
+ {
+  "code": "aa",
+  "name": "Afar",
+  "descriptions": [
+   "Afar"
+  ],
+  "three": [
+   "aar"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "afar"
+ },
+ {
+  "code": "ab",
+  "name": "Abkhazian",
+  "descriptions": [
+   "Abkhazian"
+  ],
+  "three": [
+   "abk"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GE",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "abkhazian"
+ },
+ {
+  "code": "ae",
+  "name": "Avestan",
+  "descriptions": [
+   "Avestan"
+  ],
+  "three": [
+   "ave"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "avestan"
+ },
+ {
+  "code": "af",
+  "name": "Afrikaans",
+  "descriptions": [
+   "Afrikaans"
+  ],
+  "three": [
+   "afr"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "af-NA",
+   "af-ZA"
+  ],
+  "slug": "afrikaans"
+ },
+ {
+  "code": "ak",
+  "name": "Akan",
+  "descriptions": [
+   "Akan"
+  ],
+  "three": [
+   "aka",
+   "twi"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GH",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ak-GH"
+  ],
+  "slug": "akan"
+ },
+ {
+  "code": "am",
+  "name": "Amharic",
+  "descriptions": [
+   "Amharic"
+  ],
+  "three": [
+   "amh"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Ethi",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ET",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "am-ET"
+  ],
+  "slug": "amharic"
+ },
+ {
+  "code": "an",
+  "name": "Aragonese",
+  "descriptions": [
+   "Aragonese"
+  ],
+  "three": [
+   "arg"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "aragonese"
+ },
+ {
+  "code": "ar",
+  "name": "Arabic",
+  "descriptions": [
+   "Arabic"
+  ],
+  "three": [
+   "ara"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Arab",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AE",
+    "status": "official"
+   },
+   {
+    "a2": "BH",
+    "status": "official"
+   },
+   {
+    "a2": "DJ",
+    "status": "official"
+   },
+   {
+    "a2": "DZ",
+    "status": "official"
+   },
+   {
+    "a2": "EG",
+    "status": "official"
+   },
+   {
+    "a2": "EH",
+    "status": "official"
+   },
+   {
+    "a2": "ER",
+    "status": "official"
+   },
+   {
+    "a2": "IL",
+    "status": "official"
+   },
+   {
+    "a2": "IQ",
+    "status": "official"
+   },
+   {
+    "a2": "JO",
+    "status": "official"
+   },
+   {
+    "a2": "KM",
+    "status": "official"
+   },
+   {
+    "a2": "KW",
+    "status": "official"
+   },
+   {
+    "a2": "LB",
+    "status": "official"
+   },
+   {
+    "a2": "LY",
+    "status": "official"
+   },
+   {
+    "a2": "MA",
+    "status": "official"
+   },
+   {
+    "a2": "MR",
+    "status": "official"
+   },
+   {
+    "a2": "OM",
+    "status": "official"
+   },
+   {
+    "a2": "PS",
+    "status": "official"
+   },
+   {
+    "a2": "QA",
+    "status": "official"
+   },
+   {
+    "a2": "SA",
+    "status": "official"
+   },
+   {
+    "a2": "SD",
+    "status": "official"
+   },
+   {
+    "a2": "SO",
+    "status": "official"
+   },
+   {
+    "a2": "SY",
+    "status": "official"
+   },
+   {
+    "a2": "TD",
+    "status": "official"
+   },
+   {
+    "a2": "TN",
+    "status": "official"
+   },
+   {
+    "a2": "YE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ar-AE",
+   "ar-BH",
+   "ar-DJ",
+   "ar-DZ",
+   "ar-EG",
+   "ar-EH",
+   "ar-ER",
+   "ar-IL",
+   "ar-IQ",
+   "ar-JO",
+   "ar-KM",
+   "ar-KW",
+   "ar-LB",
+   "ar-LY",
+   "ar-MA",
+   "ar-MR",
+   "ar-OM",
+   "ar-PS",
+   "ar-QA",
+   "ar-SA",
+   "ar-SD",
+   "ar-SO",
+   "ar-SS",
+   "ar-SY",
+   "ar-TD",
+   "ar-TN",
+   "ar-YE"
+  ],
+  "slug": "arabic"
+ },
+ {
+  "code": "as",
+  "name": "Assamese",
+  "descriptions": [
+   "Assamese"
+  ],
+  "three": [
+   "asm"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Beng",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "as-IN"
+  ],
+  "slug": "assamese"
+ },
+ {
+  "code": "av",
+  "name": "Avaric",
+  "descriptions": [
+   "Avaric"
+  ],
+  "three": [
+   "ava"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RU",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "avaric"
+ },
+ {
+  "code": "ay",
+  "name": "Aymara",
+  "descriptions": [
+   "Aymara"
+  ],
+  "three": [
+   "aym"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BO",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "aymara"
+ },
+ {
+  "code": "az",
+  "name": "Azerbaijani",
+  "descriptions": [
+   "Azerbaijani"
+  ],
+  "three": [
+   "aze"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AZ",
+    "status": "official"
+   },
+   {
+    "a2": "IQ",
+    "status": "official in a region"
+   },
+   {
+    "a2": "RU",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "azerbaijani"
+ },
+ {
+  "code": "ba",
+  "name": "Bashkir",
+  "descriptions": [
+   "Bashkir"
+  ],
+  "three": [
+   "bak"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RU",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ba-RU"
+  ],
+  "slug": "bashkir"
+ },
+ {
+  "code": "be",
+  "name": "Belarusian",
+  "descriptions": [
+   "Belarusian"
+  ],
+  "three": [
+   "bel"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BY",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "be-BY"
+  ],
+  "slug": "belarusian"
+ },
+ {
+  "code": "bg",
+  "name": "Bulgarian",
+  "descriptions": [
+   "Bulgarian"
+  ],
+  "three": [
+   "bul"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "bg-BG"
+  ],
+  "slug": "bulgarian"
+ },
+ {
+  "code": "bi",
+  "name": "Bislama",
+  "descriptions": [
+   "Bislama"
+  ],
+  "three": [
+   "bis"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "VU",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "bislama"
+ },
+ {
+  "code": "bm",
+  "name": "Bambara",
+  "descriptions": [
+   "Bambara"
+  ],
+  "three": [
+   "bam"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "bm-ML"
+  ],
+  "slug": "bambara"
+ },
+ {
+  "code": "bn",
+  "name": "Bangla",
+  "descriptions": [
+   "Bengali",
+   "Bangla"
+  ],
+  "three": [
+   "ben"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Beng",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BD",
+    "status": "official"
+   },
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "bn-BD",
+   "bn-IN"
+  ],
+  "slug": "bangla"
+ },
+ {
+  "code": "bo",
+  "name": "Tibetan",
+  "descriptions": [
+   "Tibetan"
+  ],
+  "three": [
+   "bod"
+  ],
+  "bib": [
+   "tib"
+  ],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "bo-CN",
+   "bo-IN"
+  ],
+  "slug": "tibetan"
+ },
+ {
+  "code": "br",
+  "name": "Breton",
+  "descriptions": [
+   "Breton"
+  ],
+  "three": [
+   "bre"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "br-FR"
+  ],
+  "slug": "breton"
+ },
+ {
+  "code": "bs",
+  "name": "Bosnian",
+  "descriptions": [
+   "Bosnian"
+  ],
+  "three": [
+   "bos"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BA",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "bosnian"
+ },
+ {
+  "code": "ca",
+  "name": "Catalan",
+  "descriptions": [
+   "Catalan",
+   "Valencian"
+  ],
+  "three": [
+   "cat"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AD",
+    "status": "official"
+   },
+   {
+    "a2": "ES",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ca-AD",
+   "ca-ES",
+   "ca-FR",
+   "ca-IT"
+  ],
+  "slug": "catalan"
+ },
+ {
+  "code": "ce",
+  "name": "Chechen",
+  "descriptions": [
+   "Chechen"
+  ],
+  "three": [
+   "che"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RU",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ce-RU"
+  ],
+  "slug": "chechen"
+ },
+ {
+  "code": "ch",
+  "name": "Chamorro",
+  "descriptions": [
+   "Chamorro"
+  ],
+  "three": [
+   "cha"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GU",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "chamorro"
+ },
+ {
+  "code": "co",
+  "name": "Corsican",
+  "descriptions": [
+   "Corsican"
+  ],
+  "three": [
+   "cos"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "corsican"
+ },
+ {
+  "code": "cr",
+  "name": "Cree",
+  "descriptions": [
+   "Cree"
+  ],
+  "three": [
+   "cre"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "cree"
+ },
+ {
+  "code": "cs",
+  "name": "Czech",
+  "descriptions": [
+   "Czech"
+  ],
+  "three": [
+   "ces"
+  ],
+  "bib": [
+   "cze"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CZ",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "cs-CZ"
+  ],
+  "slug": "czech"
+ },
+ {
+  "code": "cu",
+  "name": "Church Slavic",
+  "descriptions": [
+   "Church Slavic",
+   "Church Slavonic",
+   "Old Bulgarian",
+   "Old Church Slavonic",
+   "Old Slavonic"
+  ],
+  "three": [
+   "chu"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "church-slavic"
+ },
+ {
+  "code": "cv",
+  "name": "Chuvash",
+  "descriptions": [
+   "Chuvash"
+  ],
+  "three": [
+   "chv"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "cv-RU"
+  ],
+  "slug": "chuvash"
+ },
+ {
+  "code": "cy",
+  "name": "Welsh",
+  "descriptions": [
+   "Welsh"
+  ],
+  "three": [
+   "cym"
+  ],
+  "bib": [
+   "wel"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GB",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "cy-GB"
+  ],
+  "slug": "welsh"
+ },
+ {
+  "code": "da",
+  "name": "Danish",
+  "descriptions": [
+   "Danish"
+  ],
+  "three": [
+   "dan"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "DK",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "da-DK",
+   "da-GL"
+  ],
+  "slug": "danish"
+ },
+ {
+  "code": "de",
+  "name": "German",
+  "descriptions": [
+   "German"
+  ],
+  "three": [
+   "deu"
+  ],
+  "bib": [
+   "ger"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AT",
+    "status": "official"
+   },
+   {
+    "a2": "BE",
+    "status": "official"
+   },
+   {
+    "a2": "CH",
+    "status": "official"
+   },
+   {
+    "a2": "DE",
+    "status": "official"
+   },
+   {
+    "a2": "DK",
+    "status": "official in a region"
+   },
+   {
+    "a2": "LI",
+    "status": "official"
+   },
+   {
+    "a2": "LU",
+    "status": "official"
+   },
+   {
+    "a2": "PL",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "de-AT",
+   "de-BE",
+   "de-CH",
+   "de-DE",
+   "de-IT",
+   "de-LI",
+   "de-LU"
+  ],
+  "slug": "german"
+ },
+ {
+  "code": "dv",
+  "name": "Divehi",
+  "descriptions": [
+   "Dhivehi",
+   "Divehi",
+   "Maldivian"
+  ],
+  "three": [
+   "div"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Thaa",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MV",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "divehi"
+ },
+ {
+  "code": "dz",
+  "name": "Dzongkha",
+  "descriptions": [
+   "Dzongkha"
+  ],
+  "three": [
+   "dzo"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Tibt",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BT",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "dz-BT"
+  ],
+  "slug": "dzongkha"
+ },
+ {
+  "code": "ee",
+  "name": "Ewe",
+  "descriptions": [
+   "Ewe"
+  ],
+  "three": [
+   "ewe"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GH",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ee-GH",
+   "ee-TG"
+  ],
+  "slug": "ewe"
+ },
+ {
+  "code": "el",
+  "name": "Greek",
+  "descriptions": [
+   "Modern Greek (1453-)"
+  ],
+  "three": [
+   "ell"
+  ],
+  "bib": [
+   "gre"
+  ],
+  "scope": "",
+  "script": "Grek",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CY",
+    "status": "official"
+   },
+   {
+    "a2": "GR",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "el-CY",
+   "el-GR"
+  ],
+  "slug": "greek"
+ },
+ {
+  "code": "en",
+  "name": "English",
+  "descriptions": [
+   "English"
+  ],
+  "three": [
+   "eng"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AG",
+    "status": "official"
+   },
+   {
+    "a2": "AI",
+    "status": "official"
+   },
+   {
+    "a2": "AS",
+    "status": "de facto official"
+   },
+   {
+    "a2": "AU",
+    "status": "de facto official"
+   },
+   {
+    "a2": "BB",
+    "status": "official"
+   },
+   {
+    "a2": "BI",
+    "status": "official"
+   },
+   {
+    "a2": "BM",
+    "status": "official"
+   },
+   {
+    "a2": "BS",
+    "status": "official"
+   },
+   {
+    "a2": "BW",
+    "status": "official"
+   },
+   {
+    "a2": "BZ",
+    "status": "official"
+   },
+   {
+    "a2": "CA",
+    "status": "official"
+   },
+   {
+    "a2": "CC",
+    "status": "de facto official"
+   },
+   {
+    "a2": "CK",
+    "status": "official"
+   },
+   {
+    "a2": "CM",
+    "status": "official"
+   },
+   {
+    "a2": "CX",
+    "status": "official"
+   },
+   {
+    "a2": "DM",
+    "status": "official"
+   },
+   {
+    "a2": "ER",
+    "status": "official"
+   },
+   {
+    "a2": "FJ",
+    "status": "official"
+   },
+   {
+    "a2": "FK",
+    "status": "official"
+   },
+   {
+    "a2": "FM",
+    "status": "official"
+   },
+   {
+    "a2": "GB",
+    "status": "official"
+   },
+   {
+    "a2": "GD",
+    "status": "official"
+   },
+   {
+    "a2": "GG",
+    "status": "official"
+   },
+   {
+    "a2": "GH",
+    "status": "official"
+   },
+   {
+    "a2": "GI",
+    "status": "official"
+   },
+   {
+    "a2": "GM",
+    "status": "official"
+   },
+   {
+    "a2": "GS",
+    "status": "official"
+   },
+   {
+    "a2": "GU",
+    "status": "de facto official"
+   },
+   {
+    "a2": "GY",
+    "status": "official"
+   },
+   {
+    "a2": "HK",
+    "status": "official"
+   },
+   {
+    "a2": "IE",
+    "status": "official"
+   },
+   {
+    "a2": "IM",
+    "status": "official"
+   },
+   {
+    "a2": "IN",
+    "status": "official"
+   },
+   {
+    "a2": "IO",
+    "status": "official"
+   },
+   {
+    "a2": "JE",
+    "status": "official"
+   },
+   {
+    "a2": "JM",
+    "status": "official"
+   },
+   {
+    "a2": "KE",
+    "status": "official"
+   },
+   {
+    "a2": "KI",
+    "status": "official"
+   },
+   {
+    "a2": "KN",
+    "status": "official"
+   },
+   {
+    "a2": "KY",
+    "status": "official"
+   },
+   {
+    "a2": "LC",
+    "status": "official"
+   },
+   {
+    "a2": "LR",
+    "status": "official"
+   },
+   {
+    "a2": "LS",
+    "status": "official"
+   },
+   {
+    "a2": "MG",
+    "status": "official"
+   },
+   {
+    "a2": "MH",
+    "status": "official"
+   },
+   {
+    "a2": "MP",
+    "status": "de facto official"
+   },
+   {
+    "a2": "MS",
+    "status": "official"
+   },
+   {
+    "a2": "MT",
+    "status": "official"
+   },
+   {
+    "a2": "MU",
+    "status": "official"
+   },
+   {
+    "a2": "MW",
+    "status": "official"
+   },
+   {
+    "a2": "NA",
+    "status": "official"
+   },
+   {
+    "a2": "NF",
+    "status": "official"
+   },
+   {
+    "a2": "NG",
+    "status": "official"
+   },
+   {
+    "a2": "NR",
+    "status": "official"
+   },
+   {
+    "a2": "NU",
+    "status": "official"
+   },
+   {
+    "a2": "NZ",
+    "status": "de facto official"
+   },
+   {
+    "a2": "PG",
+    "status": "official"
+   },
+   {
+    "a2": "PH",
+    "status": "official"
+   },
+   {
+    "a2": "PK",
+    "status": "official"
+   },
+   {
+    "a2": "PN",
+    "status": "official"
+   },
+   {
+    "a2": "PR",
+    "status": "de facto official"
+   },
+   {
+    "a2": "PW",
+    "status": "official"
+   },
+   {
+    "a2": "RW",
+    "status": "official"
+   },
+   {
+    "a2": "SB",
+    "status": "official"
+   },
+   {
+    "a2": "SC",
+    "status": "official"
+   },
+   {
+    "a2": "SD",
+    "status": "official"
+   },
+   {
+    "a2": "SG",
+    "status": "official"
+   },
+   {
+    "a2": "SH",
+    "status": "official"
+   },
+   {
+    "a2": "SL",
+    "status": "official"
+   },
+   {
+    "a2": "SS",
+    "status": "official"
+   },
+   {
+    "a2": "SX",
+    "status": "official"
+   },
+   {
+    "a2": "SZ",
+    "status": "official"
+   },
+   {
+    "a2": "TC",
+    "status": "official"
+   },
+   {
+    "a2": "TK",
+    "status": "official"
+   },
+   {
+    "a2": "TO",
+    "status": "official"
+   },
+   {
+    "a2": "TT",
+    "status": "official"
+   },
+   {
+    "a2": "TV",
+    "status": "official"
+   },
+   {
+    "a2": "TZ",
+    "status": "official"
+   },
+   {
+    "a2": "UG",
+    "status": "official"
+   },
+   {
+    "a2": "UM",
+    "status": "de facto official"
+   },
+   {
+    "a2": "US",
+    "status": "de facto official"
+   },
+   {
+    "a2": "VC",
+    "status": "official"
+   },
+   {
+    "a2": "VG",
+    "status": "official"
+   },
+   {
+    "a2": "VI",
+    "status": "de facto official"
+   },
+   {
+    "a2": "VU",
+    "status": "official"
+   },
+   {
+    "a2": "WS",
+    "status": "official"
+   },
+   {
+    "a2": "ZA",
+    "status": "official"
+   },
+   {
+    "a2": "ZM",
+    "status": "official"
+   },
+   {
+    "a2": "ZW",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "en-AE",
+   "en-AG",
+   "en-AI",
+   "en-AS",
+   "en-AT",
+   "en-AU",
+   "en-BB",
+   "en-BE",
+   "en-BI",
+   "en-BM",
+   "en-BS",
+   "en-BW",
+   "en-BZ",
+   "en-CA",
+   "en-CC",
+   "en-CH",
+   "en-CK",
+   "en-CM",
+   "en-CX",
+   "en-CY",
+   "en-CZ",
+   "en-DE",
+   "en-DG",
+   "en-DK",
+   "en-DM",
+   "en-EE",
+   "en-ER",
+   "en-ES",
+   "en-FI",
+   "en-FJ",
+   "en-FK",
+   "en-FM",
+   "en-FR",
+   "en-GB",
+   "en-GD",
+   "en-GE",
+   "en-GG",
+   "en-GH",
+   "en-GI",
+   "en-GM",
+   "en-GS",
+   "en-GU",
+   "en-GY",
+   "en-HK",
+   "en-HU",
+   "en-ID",
+   "en-IE",
+   "en-IL",
+   "en-IM",
+   "en-IN",
+   "en-IO",
+   "en-IT",
+   "en-JE",
+   "en-JM",
+   "en-JP",
+   "en-KE",
+   "en-KI",
+   "en-KN",
+   "en-KY",
+   "en-LC",
+   "en-LR",
+   "en-LS",
+   "en-LT",
+   "en-LV",
+   "en-MG",
+   "en-MH",
+   "en-MO",
+   "en-MP",
+   "en-MS",
+   "en-MT",
+   "en-MU",
+   "en-MV",
+   "en-MW",
+   "en-MY",
+   "en-NA",
+   "en-NF",
+   "en-NG",
+   "en-NL",
+   "en-NO",
+   "en-NR",
+   "en-NU",
+   "en-NZ",
+   "en-PG",
+   "en-PH",
+   "en-PK",
+   "en-PL",
+   "en-PN",
+   "en-PR",
+   "en-PT",
+   "en-PW",
+   "en-RO",
+   "en-RW",
+   "en-SB",
+   "en-SC",
+   "en-SD",
+   "en-SE",
+   "en-SG",
+   "en-SH",
+   "en-SI",
+   "en-SK",
+   "en-SL",
+   "en-SS",
+   "en-SX",
+   "en-SZ",
+   "en-TC",
+   "en-TK",
+   "en-TO",
+   "en-TT",
+   "en-TV",
+   "en-TZ",
+   "en-UA",
+   "en-UG",
+   "en-UM",
+   "en-US",
+   "en-VC",
+   "en-VG",
+   "en-VI",
+   "en-VU",
+   "en-WS",
+   "en-ZA",
+   "en-ZM",
+   "en-ZW"
+  ],
+  "slug": "english"
+ },
+ {
+  "code": "eo",
+  "name": "Esperanto",
+  "descriptions": [
+   "Esperanto"
+  ],
+  "three": [
+   "epo"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "esperanto"
+ },
+ {
+  "code": "es",
+  "name": "Spanish",
+  "descriptions": [
+   "Spanish",
+   "Castilian"
+  ],
+  "three": [
+   "spa"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AR",
+    "status": "official"
+   },
+   {
+    "a2": "BO",
+    "status": "official"
+   },
+   {
+    "a2": "CL",
+    "status": "official"
+   },
+   {
+    "a2": "CO",
+    "status": "official"
+   },
+   {
+    "a2": "CR",
+    "status": "official"
+   },
+   {
+    "a2": "CU",
+    "status": "official"
+   },
+   {
+    "a2": "DO",
+    "status": "official"
+   },
+   {
+    "a2": "EC",
+    "status": "official"
+   },
+   {
+    "a2": "ES",
+    "status": "official"
+   },
+   {
+    "a2": "GQ",
+    "status": "official"
+   },
+   {
+    "a2": "GT",
+    "status": "official"
+   },
+   {
+    "a2": "HN",
+    "status": "official"
+   },
+   {
+    "a2": "MX",
+    "status": "de facto official"
+   },
+   {
+    "a2": "NI",
+    "status": "official"
+   },
+   {
+    "a2": "PA",
+    "status": "official"
+   },
+   {
+    "a2": "PE",
+    "status": "official"
+   },
+   {
+    "a2": "PR",
+    "status": "official"
+   },
+   {
+    "a2": "PY",
+    "status": "official"
+   },
+   {
+    "a2": "SV",
+    "status": "official"
+   },
+   {
+    "a2": "US",
+    "status": "official in a region"
+   },
+   {
+    "a2": "UY",
+    "status": "official"
+   },
+   {
+    "a2": "VE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "es-AR",
+   "es-BO",
+   "es-BR",
+   "es-BZ",
+   "es-CL",
+   "es-CO",
+   "es-CR",
+   "es-CU",
+   "es-DO",
+   "es-EA",
+   "es-EC",
+   "es-ES",
+   "es-GQ",
+   "es-GT",
+   "es-HN",
+   "es-IC",
+   "es-MX",
+   "es-NI",
+   "es-PA",
+   "es-PE",
+   "es-PH",
+   "es-PR",
+   "es-PY",
+   "es-SV",
+   "es-US",
+   "es-UY",
+   "es-VE"
+  ],
+  "slug": "spanish"
+ },
+ {
+  "code": "et",
+  "name": "Estonian",
+  "descriptions": [
+   "Estonian"
+  ],
+  "three": [
+   "est"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "EE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "et-EE"
+  ],
+  "slug": "estonian"
+ },
+ {
+  "code": "eu",
+  "name": "Basque",
+  "descriptions": [
+   "Basque"
+  ],
+  "three": [
+   "eus"
+  ],
+  "bib": [
+   "baq"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ES",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "eu-ES"
+  ],
+  "slug": "basque"
+ },
+ {
+  "code": "fa",
+  "name": "Persian",
+  "descriptions": [
+   "Persian"
+  ],
+  "three": [
+   "fas"
+  ],
+  "bib": [
+   "per"
+  ],
+  "scope": "macrolanguage",
+  "script": "Arab",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AF",
+    "status": "official"
+   },
+   {
+    "a2": "IR",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "fa-AF",
+   "fa-IR"
+  ],
+  "slug": "persian"
+ },
+ {
+  "code": "ff",
+  "name": "Fula",
+  "descriptions": [
+   "Fulah"
+  ],
+  "three": [
+   "ful"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "SN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "fula"
+ },
+ {
+  "code": "fi",
+  "name": "Finnish",
+  "descriptions": [
+   "Finnish"
+  ],
+  "three": [
+   "fin"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "FI",
+    "status": "official"
+   },
+   {
+    "a2": "SE",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "fi-FI"
+  ],
+  "slug": "finnish"
+ },
+ {
+  "code": "fj",
+  "name": "Fijian",
+  "descriptions": [
+   "Fijian"
+  ],
+  "three": [
+   "fij"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "FJ",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "fijian"
+ },
+ {
+  "code": "fo",
+  "name": "Faroese",
+  "descriptions": [
+   "Faroese"
+  ],
+  "three": [
+   "fao"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "FO",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "fo-DK",
+   "fo-FO"
+  ],
+  "slug": "faroese"
+ },
+ {
+  "code": "fr",
+  "name": "French",
+  "descriptions": [
+   "French"
+  ],
+  "three": [
+   "fra"
+  ],
+  "bib": [
+   "fre"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BE",
+    "status": "official"
+   },
+   {
+    "a2": "BF",
+    "status": "official"
+   },
+   {
+    "a2": "BI",
+    "status": "official"
+   },
+   {
+    "a2": "BJ",
+    "status": "official"
+   },
+   {
+    "a2": "BL",
+    "status": "official"
+   },
+   {
+    "a2": "CA",
+    "status": "official"
+   },
+   {
+    "a2": "CD",
+    "status": "official"
+   },
+   {
+    "a2": "CF",
+    "status": "official"
+   },
+   {
+    "a2": "CG",
+    "status": "official"
+   },
+   {
+    "a2": "CH",
+    "status": "official"
+   },
+   {
+    "a2": "CI",
+    "status": "official"
+   },
+   {
+    "a2": "CM",
+    "status": "official"
+   },
+   {
+    "a2": "DJ",
+    "status": "official"
+   },
+   {
+    "a2": "DZ",
+    "status": "official"
+   },
+   {
+    "a2": "FR",
+    "status": "official"
+   },
+   {
+    "a2": "GA",
+    "status": "official"
+   },
+   {
+    "a2": "GF",
+    "status": "official"
+   },
+   {
+    "a2": "GN",
+    "status": "official"
+   },
+   {
+    "a2": "GP",
+    "status": "official"
+   },
+   {
+    "a2": "GQ",
+    "status": "official"
+   },
+   {
+    "a2": "HT",
+    "status": "official"
+   },
+   {
+    "a2": "IT",
+    "status": "official in a region"
+   },
+   {
+    "a2": "KM",
+    "status": "official"
+   },
+   {
+    "a2": "LU",
+    "status": "official"
+   },
+   {
+    "a2": "MA",
+    "status": "de facto official"
+   },
+   {
+    "a2": "MC",
+    "status": "official"
+   },
+   {
+    "a2": "MF",
+    "status": "official"
+   },
+   {
+    "a2": "MG",
+    "status": "official"
+   },
+   {
+    "a2": "ML",
+    "status": "official"
+   },
+   {
+    "a2": "MQ",
+    "status": "official"
+   },
+   {
+    "a2": "MU",
+    "status": "official"
+   },
+   {
+    "a2": "NC",
+    "status": "official"
+   },
+   {
+    "a2": "NE",
+    "status": "official"
+   },
+   {
+    "a2": "PF",
+    "status": "official"
+   },
+   {
+    "a2": "PM",
+    "status": "official"
+   },
+   {
+    "a2": "RE",
+    "status": "official"
+   },
+   {
+    "a2": "RW",
+    "status": "official"
+   },
+   {
+    "a2": "SC",
+    "status": "official"
+   },
+   {
+    "a2": "SN",
+    "status": "official"
+   },
+   {
+    "a2": "TD",
+    "status": "official"
+   },
+   {
+    "a2": "TG",
+    "status": "official"
+   },
+   {
+    "a2": "TN",
+    "status": "official"
+   },
+   {
+    "a2": "VU",
+    "status": "official"
+   },
+   {
+    "a2": "WF",
+    "status": "official"
+   },
+   {
+    "a2": "YT",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "fr-BE",
+   "fr-BF",
+   "fr-BI",
+   "fr-BJ",
+   "fr-BL",
+   "fr-CA",
+   "fr-CD",
+   "fr-CF",
+   "fr-CG",
+   "fr-CH",
+   "fr-CI",
+   "fr-CM",
+   "fr-DJ",
+   "fr-DZ",
+   "fr-FR",
+   "fr-GA",
+   "fr-GF",
+   "fr-GN",
+   "fr-GP",
+   "fr-GQ",
+   "fr-HT",
+   "fr-KM",
+   "fr-LU",
+   "fr-MA",
+   "fr-MC",
+   "fr-MF",
+   "fr-MG",
+   "fr-ML",
+   "fr-MQ",
+   "fr-MR",
+   "fr-MU",
+   "fr-NC",
+   "fr-NE",
+   "fr-PF",
+   "fr-PM",
+   "fr-RE",
+   "fr-RW",
+   "fr-SC",
+   "fr-SN",
+   "fr-SY",
+   "fr-TD",
+   "fr-TG",
+   "fr-TN",
+   "fr-VU",
+   "fr-WF",
+   "fr-YT"
+  ],
+  "slug": "french"
+ },
+ {
+  "code": "fy",
+  "name": "Western Frisian",
+  "descriptions": [
+   "Western Frisian"
+  ],
+  "three": [
+   "fry"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NL",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "fy-NL"
+  ],
+  "slug": "western-frisian"
+ },
+ {
+  "code": "ga",
+  "name": "Irish",
+  "descriptions": [
+   "Irish"
+  ],
+  "three": [
+   "gle"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GB",
+    "status": "official in a region"
+   },
+   {
+    "a2": "IE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ga-GB",
+   "ga-IE"
+  ],
+  "slug": "irish"
+ },
+ {
+  "code": "gd",
+  "name": "Scottish Gaelic",
+  "descriptions": [
+   "Scottish Gaelic",
+   "Gaelic"
+  ],
+  "three": [
+   "gla"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GB",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "gd-GB"
+  ],
+  "slug": "scottish-gaelic"
+ },
+ {
+  "code": "gl",
+  "name": "Galician",
+  "descriptions": [
+   "Galician"
+  ],
+  "three": [
+   "glg"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ES",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "gl-ES"
+  ],
+  "slug": "galician"
+ },
+ {
+  "code": "gn",
+  "name": "Guarani",
+  "descriptions": [
+   "Guarani"
+  ],
+  "three": [
+   "grn"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "PY",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "guarani"
+ },
+ {
+  "code": "gu",
+  "name": "Gujarati",
+  "descriptions": [
+   "Gujarati"
+  ],
+  "three": [
+   "guj"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Gujr",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "gu-IN"
+  ],
+  "slug": "gujarati"
+ },
+ {
+  "code": "gv",
+  "name": "Manx",
+  "descriptions": [
+   "Manx"
+  ],
+  "three": [
+   "glv"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IM",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "gv-IM"
+  ],
+  "slug": "manx"
+ },
+ {
+  "code": "ha",
+  "name": "Hausa",
+  "descriptions": [
+   "Hausa"
+  ],
+  "three": [
+   "hau"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "ha-GH",
+   "ha-NE",
+   "ha-NG"
+  ],
+  "slug": "hausa"
+ },
+ {
+  "code": "he",
+  "name": "Hebrew",
+  "descriptions": [
+   "Hebrew"
+  ],
+  "three": [
+   "heb"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Hebr",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IL",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "he-IL"
+  ],
+  "slug": "hebrew"
+ },
+ {
+  "code": "hi",
+  "name": "Hindi",
+  "descriptions": [
+   "Hindi"
+  ],
+  "three": [
+   "hin"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Deva",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "hi-IN"
+  ],
+  "slug": "hindi"
+ },
+ {
+  "code": "ho",
+  "name": "Hiri Motu",
+  "descriptions": [
+   "Hiri Motu"
+  ],
+  "three": [
+   "hmo"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "PG",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "hiri-motu"
+ },
+ {
+  "code": "hr",
+  "name": "Croatian",
+  "descriptions": [
+   "Croatian"
+  ],
+  "three": [
+   "hrv"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AT",
+    "status": "official in a region"
+   },
+   {
+    "a2": "BA",
+    "status": "official"
+   },
+   {
+    "a2": "HR",
+    "status": "official"
+   },
+   {
+    "a2": "RS",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "hr-BA",
+   "hr-HR"
+  ],
+  "slug": "croatian"
+ },
+ {
+  "code": "ht",
+  "name": "Haitian Creole",
+  "descriptions": [
+   "Haitian",
+   "Haitian Creole"
+  ],
+  "three": [
+   "hat"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "HT",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "haitian-creole"
+ },
+ {
+  "code": "hu",
+  "name": "Hungarian",
+  "descriptions": [
+   "Hungarian"
+  ],
+  "three": [
+   "hun"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AT",
+    "status": "official in a region"
+   },
+   {
+    "a2": "HU",
+    "status": "official"
+   },
+   {
+    "a2": "RS",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "hu-HU"
+  ],
+  "slug": "hungarian"
+ },
+ {
+  "code": "hy",
+  "name": "Armenian",
+  "descriptions": [
+   "Armenian"
+  ],
+  "three": [
+   "hye"
+  ],
+  "bib": [
+   "arm"
+  ],
+  "scope": "",
+  "script": "Armn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AM",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "hy-AM"
+  ],
+  "slug": "armenian"
+ },
+ {
+  "code": "hz",
+  "name": "Herero",
+  "descriptions": [
+   "Herero"
+  ],
+  "three": [
+   "her"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "herero"
+ },
+ {
+  "code": "ia",
+  "name": "Interlingua",
+  "descriptions": [
+   "Interlingua (IALA)",
+   "Interlingua (International Auxiliary Language"
+  ],
+  "three": [
+   "ina"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "interlingua"
+ },
+ {
+  "code": "id",
+  "name": "Indonesian",
+  "descriptions": [
+   "Indonesian"
+  ],
+  "three": [
+   "ind"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ID",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "id-ID"
+  ],
+  "slug": "indonesian"
+ },
+ {
+  "code": "ie",
+  "name": "Interlingue",
+  "descriptions": [
+   "Interlingue",
+   "Occidental"
+  ],
+  "three": [
+   "ile"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "ie-EE"
+  ],
+  "slug": "interlingue"
+ },
+ {
+  "code": "ig",
+  "name": "Igbo",
+  "descriptions": [
+   "Igbo"
+  ],
+  "three": [
+   "ibo"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "ig-NG"
+  ],
+  "slug": "igbo"
+ },
+ {
+  "code": "ii",
+  "name": "Sichuan Yi",
+  "descriptions": [
+   "Sichuan Yi",
+   "Nuosu"
+  ],
+  "three": [
+   "iii"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "ii-CN"
+  ],
+  "slug": "sichuan-yi"
+ },
+ {
+  "code": "ik",
+  "name": "Inupiaq",
+  "descriptions": [
+   "Inupiaq"
+  ],
+  "three": [
+   "ipk"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "inupiaq"
+ },
+ {
+  "code": "io",
+  "name": "Ido",
+  "descriptions": [
+   "Ido"
+  ],
+  "three": [
+   "ido"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "ido"
+ },
+ {
+  "code": "is",
+  "name": "Icelandic",
+  "descriptions": [
+   "Icelandic"
+  ],
+  "three": [
+   "isl"
+  ],
+  "bib": [
+   "ice"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IS",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "is-IS"
+  ],
+  "slug": "icelandic"
+ },
+ {
+  "code": "it",
+  "name": "Italian",
+  "descriptions": [
+   "Italian"
+  ],
+  "three": [
+   "ita"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CH",
+    "status": "official"
+   },
+   {
+    "a2": "HR",
+    "status": "official in a region"
+   },
+   {
+    "a2": "IT",
+    "status": "official"
+   },
+   {
+    "a2": "SM",
+    "status": "official"
+   },
+   {
+    "a2": "VA",
+    "status": "de facto official"
+   }
+  ],
+  "locales": [
+   "it-CH",
+   "it-IT",
+   "it-SM",
+   "it-VA"
+  ],
+  "slug": "italian"
+ },
+ {
+  "code": "iu",
+  "name": "Inuktitut",
+  "descriptions": [
+   "Canadian Inuktut",
+   "Inuktitut"
+  ],
+  "three": [
+   "iku"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "inuktitut"
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "descriptions": [
+   "Japanese"
+  ],
+  "three": [
+   "jpn"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Jpan",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "JP",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ja-JP"
+  ],
+  "slug": "japanese"
+ },
+ {
+  "code": "jv",
+  "name": "Javanese",
+  "descriptions": [
+   "Javanese"
+  ],
+  "three": [
+   "jav"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "jv-ID"
+  ],
+  "slug": "javanese"
+ },
+ {
+  "code": "ka",
+  "name": "Georgian",
+  "descriptions": [
+   "Georgian"
+  ],
+  "three": [
+   "kat"
+  ],
+  "bib": [
+   "geo"
+  ],
+  "scope": "",
+  "script": "Geor",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ka-GE"
+  ],
+  "slug": "georgian"
+ },
+ {
+  "code": "kg",
+  "name": "Kongo",
+  "descriptions": [
+   "Kongo"
+  ],
+  "three": [
+   "kon"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CD",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "kongo"
+ },
+ {
+  "code": "ki",
+  "name": "Kikuyu",
+  "descriptions": [
+   "Kikuyu",
+   "Gikuyu"
+  ],
+  "three": [
+   "kik"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "ki-KE"
+  ],
+  "slug": "kikuyu"
+ },
+ {
+  "code": "kj",
+  "name": "Kuanyama",
+  "descriptions": [
+   "Kuanyama",
+   "Kwanyama"
+  ],
+  "three": [
+   "kua"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "kuanyama"
+ },
+ {
+  "code": "kk",
+  "name": "Kazakh",
+  "descriptions": [
+   "Kazakh"
+  ],
+  "three": [
+   "kaz"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "KZ",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "kk-KZ"
+  ],
+  "slug": "kazakh"
+ },
+ {
+  "code": "kl",
+  "name": "Kalaallisut",
+  "descriptions": [
+   "Kalaallisut",
+   "Greenlandic"
+  ],
+  "three": [
+   "kal"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "DK",
+    "status": "official in a region"
+   },
+   {
+    "a2": "GL",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "kl-GL"
+  ],
+  "slug": "kalaallisut"
+ },
+ {
+  "code": "km",
+  "name": "Khmer",
+  "descriptions": [
+   "Khmer",
+   "Central Khmer"
+  ],
+  "three": [
+   "khm"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Khmr",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "KH",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "km-KH"
+  ],
+  "slug": "khmer"
+ },
+ {
+  "code": "kn",
+  "name": "Kannada",
+  "descriptions": [
+   "Kannada"
+  ],
+  "three": [
+   "kan"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Knda",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "kn-IN"
+  ],
+  "slug": "kannada"
+ },
+ {
+  "code": "ko",
+  "name": "Korean",
+  "descriptions": [
+   "Korean"
+  ],
+  "three": [
+   "kor"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Kore",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CN",
+    "status": "official in a region"
+   },
+   {
+    "a2": "KP",
+    "status": "official"
+   },
+   {
+    "a2": "KR",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ko-CN",
+   "ko-KP",
+   "ko-KR"
+  ],
+  "slug": "korean"
+ },
+ {
+  "code": "kr",
+  "name": "Kanuri",
+  "descriptions": [
+   "Kanuri"
+  ],
+  "three": [
+   "kau"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "kanuri"
+ },
+ {
+  "code": "ks",
+  "name": "Kashmiri",
+  "descriptions": [
+   "Kashmiri"
+  ],
+  "three": [
+   "kas"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "kashmiri"
+ },
+ {
+  "code": "ku",
+  "name": "Kurdish",
+  "descriptions": [
+   "Kurdish"
+  ],
+  "three": [
+   "kur"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "ku-TR"
+  ],
+  "slug": "kurdish"
+ },
+ {
+  "code": "kv",
+  "name": "Komi",
+  "descriptions": [
+   "Komi"
+  ],
+  "three": [
+   "kom"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RU",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "komi"
+ },
+ {
+  "code": "kw",
+  "name": "Cornish",
+  "descriptions": [
+   "Cornish"
+  ],
+  "three": [
+   "cor"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "kw-GB"
+  ],
+  "slug": "cornish"
+ },
+ {
+  "code": "ky",
+  "name": "Kyrgyz",
+  "descriptions": [
+   "Kirghiz",
+   "Kyrgyz"
+  ],
+  "three": [
+   "kir"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "KG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ky-KG"
+  ],
+  "slug": "kyrgyz"
+ },
+ {
+  "code": "la",
+  "name": "Latin",
+  "descriptions": [
+   "Latin"
+  ],
+  "three": [
+   "lat"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "latin"
+ },
+ {
+  "code": "lb",
+  "name": "Luxembourgish",
+  "descriptions": [
+   "Luxembourgish",
+   "Letzeburgesch"
+  ],
+  "three": [
+   "ltz"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "LU",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "lb-LU"
+  ],
+  "slug": "luxembourgish"
+ },
+ {
+  "code": "lg",
+  "name": "Ganda",
+  "descriptions": [
+   "Ganda",
+   "Luganda"
+  ],
+  "three": [
+   "lug"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "lg-UG"
+  ],
+  "slug": "ganda"
+ },
+ {
+  "code": "li",
+  "name": "Limburgish",
+  "descriptions": [
+   "Limburgan",
+   "Limburger",
+   "Limburgish"
+  ],
+  "three": [
+   "lim"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "limburgish"
+ },
+ {
+  "code": "ln",
+  "name": "Lingala",
+  "descriptions": [
+   "Lingala"
+  ],
+  "three": [
+   "lin"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CD",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ln-AO",
+   "ln-CD",
+   "ln-CF",
+   "ln-CG"
+  ],
+  "slug": "lingala"
+ },
+ {
+  "code": "lo",
+  "name": "Lao",
+  "descriptions": [
+   "Lao"
+  ],
+  "three": [
+   "lao"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Laoo",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "LA",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "lo-LA"
+  ],
+  "slug": "lao"
+ },
+ {
+  "code": "lt",
+  "name": "Lithuanian",
+  "descriptions": [
+   "Lithuanian"
+  ],
+  "three": [
+   "lit"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "LT",
+    "status": "official"
+   },
+   {
+    "a2": "PL",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "lt-LT"
+  ],
+  "slug": "lithuanian"
+ },
+ {
+  "code": "lu",
+  "name": "Luba-Katanga",
+  "descriptions": [
+   "Luba-Katanga"
+  ],
+  "three": [
+   "lub"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "lu-CD"
+  ],
+  "slug": "luba-katanga"
+ },
+ {
+  "code": "lv",
+  "name": "Latvian",
+  "descriptions": [
+   "Latvian"
+  ],
+  "three": [
+   "lav"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "LV",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "lv-LV"
+  ],
+  "slug": "latvian"
+ },
+ {
+  "code": "mg",
+  "name": "Malagasy",
+  "descriptions": [
+   "Malagasy"
+  ],
+  "three": [
+   "mlg"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "mg-MG"
+  ],
+  "slug": "malagasy"
+ },
+ {
+  "code": "mh",
+  "name": "Marshallese",
+  "descriptions": [
+   "Marshallese"
+  ],
+  "three": [
+   "mah"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MH",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "marshallese"
+ },
+ {
+  "code": "mi",
+  "name": "Māori",
+  "descriptions": [
+   "Maori"
+  ],
+  "three": [
+   "mri"
+  ],
+  "bib": [
+   "mao"
+  ],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NZ",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "mi-NZ"
+  ],
+  "slug": "maori"
+ },
+ {
+  "code": "mk",
+  "name": "Macedonian",
+  "descriptions": [
+   "Macedonian"
+  ],
+  "three": [
+   "mkd"
+  ],
+  "bib": [
+   "mac"
+  ],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MK",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "mk-MK"
+  ],
+  "slug": "macedonian"
+ },
+ {
+  "code": "ml",
+  "name": "Malayalam",
+  "descriptions": [
+   "Malayalam"
+  ],
+  "three": [
+   "mal"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Mlym",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ml-IN"
+  ],
+  "slug": "malayalam"
+ },
+ {
+  "code": "mn",
+  "name": "Mongolian",
+  "descriptions": [
+   "Mongolian"
+  ],
+  "three": [
+   "mon"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CN",
+    "status": "official in a region"
+   },
+   {
+    "a2": "MN",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "mn-MN"
+  ],
+  "slug": "mongolian"
+ },
+ {
+  "code": "mr",
+  "name": "Marathi",
+  "descriptions": [
+   "Marathi"
+  ],
+  "three": [
+   "mar"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Deva",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "mr-IN"
+  ],
+  "slug": "marathi"
+ },
+ {
+  "code": "ms",
+  "name": "Malay",
+  "descriptions": [
+   "Malay (macrolanguage)"
+  ],
+  "three": [
+   "msa"
+  ],
+  "bib": [
+   "may"
+  ],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BN",
+    "status": "official"
+   },
+   {
+    "a2": "MY",
+    "status": "official"
+   },
+   {
+    "a2": "SG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ms-BN",
+   "ms-ID",
+   "ms-MY",
+   "ms-SG"
+  ],
+  "slug": "malay"
+ },
+ {
+  "code": "mt",
+  "name": "Maltese",
+  "descriptions": [
+   "Maltese"
+  ],
+  "three": [
+   "mlt"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MT",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "mt-MT"
+  ],
+  "slug": "maltese"
+ },
+ {
+  "code": "my",
+  "name": "Burmese",
+  "descriptions": [
+   "Burmese"
+  ],
+  "three": [
+   "mya"
+  ],
+  "bib": [
+   "bur"
+  ],
+  "scope": "",
+  "script": "Mymr",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MM",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "my-MM"
+  ],
+  "slug": "burmese"
+ },
+ {
+  "code": "na",
+  "name": "Nauru",
+  "descriptions": [
+   "Nauru"
+  ],
+  "three": [
+   "nau"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NR",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "nauru"
+ },
+ {
+  "code": "nb",
+  "name": "Norwegian Bokmål",
+  "descriptions": [
+   "Norwegian Bokmål"
+  ],
+  "three": [
+   "nob"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NO",
+    "status": "official"
+   },
+   {
+    "a2": "SJ",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "nb-NO",
+   "nb-SJ"
+  ],
+  "slug": "norwegian-bokmal"
+ },
+ {
+  "code": "nd",
+  "name": "North Ndebele",
+  "descriptions": [
+   "North Ndebele"
+  ],
+  "three": [
+   "nde"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZW",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "nd-ZW"
+  ],
+  "slug": "north-ndebele"
+ },
+ {
+  "code": "ne",
+  "name": "Nepali",
+  "descriptions": [
+   "Nepali (macrolanguage)"
+  ],
+  "three": [
+   "nep"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Deva",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   },
+   {
+    "a2": "NP",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ne-IN",
+   "ne-NP"
+  ],
+  "slug": "nepali"
+ },
+ {
+  "code": "ng",
+  "name": "Ndonga",
+  "descriptions": [
+   "Ndonga"
+  ],
+  "three": [
+   "ndo"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "ndonga"
+ },
+ {
+  "code": "nl",
+  "name": "Dutch",
+  "descriptions": [
+   "Dutch",
+   "Flemish"
+  ],
+  "three": [
+   "nld"
+  ],
+  "bib": [
+   "dut"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AW",
+    "status": "official"
+   },
+   {
+    "a2": "BE",
+    "status": "official"
+   },
+   {
+    "a2": "BQ",
+    "status": "official"
+   },
+   {
+    "a2": "CW",
+    "status": "official"
+   },
+   {
+    "a2": "NL",
+    "status": "official"
+   },
+   {
+    "a2": "SR",
+    "status": "official"
+   },
+   {
+    "a2": "SX",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "nl-AW",
+   "nl-BE",
+   "nl-BQ",
+   "nl-CW",
+   "nl-NL",
+   "nl-SR",
+   "nl-SX"
+  ],
+  "slug": "dutch"
+ },
+ {
+  "code": "nn",
+  "name": "Norwegian Nynorsk",
+  "descriptions": [
+   "Norwegian Nynorsk"
+  ],
+  "three": [
+   "nno"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NO",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "nn-NO"
+  ],
+  "slug": "norwegian-nynorsk"
+ },
+ {
+  "code": "no",
+  "name": "Norwegian",
+  "descriptions": [
+   "Norwegian"
+  ],
+  "three": [
+   "nor"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NO",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "norwegian"
+ },
+ {
+  "code": "nr",
+  "name": "South Ndebele",
+  "descriptions": [
+   "South Ndebele"
+  ],
+  "three": [
+   "nbl"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "south-ndebele"
+ },
+ {
+  "code": "nv",
+  "name": "Navajo",
+  "descriptions": [
+   "Navajo",
+   "Navaho"
+  ],
+  "three": [
+   "nav"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "navajo"
+ },
+ {
+  "code": "ny",
+  "name": "Nyanja",
+  "descriptions": [
+   "Chichewa",
+   "Chewa",
+   "Nyanja"
+  ],
+  "three": [
+   "nya"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MW",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "nyanja"
+ },
+ {
+  "code": "oc",
+  "name": "Occitan",
+  "descriptions": [
+   "Occitan (post 1500)"
+  ],
+  "three": [
+   "oci"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ES",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "oc-ES",
+   "oc-FR"
+  ],
+  "slug": "occitan"
+ },
+ {
+  "code": "oj",
+  "name": "Ojibwa",
+  "descriptions": [
+   "Ojibwa"
+  ],
+  "three": [
+   "oji"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "ojibwa"
+ },
+ {
+  "code": "om",
+  "name": "Oromo",
+  "descriptions": [
+   "Oromo"
+  ],
+  "three": [
+   "orm"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "om-ET",
+   "om-KE"
+  ],
+  "slug": "oromo"
+ },
+ {
+  "code": "or",
+  "name": "Odia",
+  "descriptions": [
+   "Oriya (macrolanguage)",
+   "Odia (macrolanguage)"
+  ],
+  "three": [
+   "ori"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Orya",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "or-IN"
+  ],
+  "slug": "odia"
+ },
+ {
+  "code": "os",
+  "name": "Ossetic",
+  "descriptions": [
+   "Iron Ossetic",
+   "Iron",
+   "Iron Ossetian",
+   "Ossetian",
+   "Ossetic"
+  ],
+  "three": [
+   "oss"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "GE",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "os-GE",
+   "os-RU"
+  ],
+  "slug": "ossetic"
+ },
+ {
+  "code": "pa",
+  "name": "Punjabi",
+  "descriptions": [
+   "Panjabi",
+   "Punjabi"
+  ],
+  "three": [
+   "pan"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Guru",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "punjabi"
+ },
+ {
+  "code": "pi",
+  "name": "Pali",
+  "descriptions": [
+   "Pali"
+  ],
+  "three": [
+   "pli"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "pali"
+ },
+ {
+  "code": "pl",
+  "name": "Polish",
+  "descriptions": [
+   "Polish"
+  ],
+  "three": [
+   "pol"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "PL",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "pl-PL"
+  ],
+  "slug": "polish"
+ },
+ {
+  "code": "ps",
+  "name": "Pashto",
+  "descriptions": [
+   "Pushto",
+   "Pashto"
+  ],
+  "three": [
+   "pus"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Arab",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AF",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ps-AF",
+   "ps-PK"
+  ],
+  "slug": "pashto"
+ },
+ {
+  "code": "pt",
+  "name": "Portuguese",
+  "descriptions": [
+   "Portuguese"
+  ],
+  "three": [
+   "por"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AO",
+    "status": "official"
+   },
+   {
+    "a2": "BR",
+    "status": "official"
+   },
+   {
+    "a2": "CV",
+    "status": "official"
+   },
+   {
+    "a2": "GQ",
+    "status": "official"
+   },
+   {
+    "a2": "GW",
+    "status": "official"
+   },
+   {
+    "a2": "MO",
+    "status": "official"
+   },
+   {
+    "a2": "MZ",
+    "status": "official"
+   },
+   {
+    "a2": "PT",
+    "status": "official"
+   },
+   {
+    "a2": "ST",
+    "status": "official"
+   },
+   {
+    "a2": "TL",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "pt-AO",
+   "pt-BR",
+   "pt-CH",
+   "pt-CV",
+   "pt-GQ",
+   "pt-GW",
+   "pt-LU",
+   "pt-MO",
+   "pt-MZ",
+   "pt-PT",
+   "pt-ST",
+   "pt-TL"
+  ],
+  "slug": "portuguese"
+ },
+ {
+  "code": "qu",
+  "name": "Quechua",
+  "descriptions": [
+   "Quechua"
+  ],
+  "three": [
+   "que"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BO",
+    "status": "official"
+   },
+   {
+    "a2": "EC",
+    "status": "official"
+   },
+   {
+    "a2": "PE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "qu-BO",
+   "qu-EC",
+   "qu-PE"
+  ],
+  "slug": "quechua"
+ },
+ {
+  "code": "rm",
+  "name": "Romansh",
+  "descriptions": [
+   "Romansh"
+  ],
+  "three": [
+   "roh"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CH",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "rm-CH"
+  ],
+  "slug": "romansh"
+ },
+ {
+  "code": "rn",
+  "name": "Rundi",
+  "descriptions": [
+   "Rundi"
+  ],
+  "three": [
+   "run"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BI",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "rn-BI"
+  ],
+  "slug": "rundi"
+ },
+ {
+  "code": "ro",
+  "name": "Romanian",
+  "descriptions": [
+   "Romanian",
+   "Moldavian",
+   "Moldovan"
+  ],
+  "three": [
+   "mol",
+   "ron"
+  ],
+  "bib": [
+   "rum"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "MD",
+    "status": "official"
+   },
+   {
+    "a2": "RO",
+    "status": "official"
+   },
+   {
+    "a2": "RS",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ro-MD",
+   "ro-RO"
+  ],
+  "slug": "romanian"
+ },
+ {
+  "code": "ru",
+  "name": "Russian",
+  "descriptions": [
+   "Russian"
+  ],
+  "three": [
+   "rus"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BY",
+    "status": "official"
+   },
+   {
+    "a2": "KG",
+    "status": "official"
+   },
+   {
+    "a2": "KZ",
+    "status": "official"
+   },
+   {
+    "a2": "RU",
+    "status": "official"
+   },
+   {
+    "a2": "UA",
+    "status": "de facto official"
+   }
+  ],
+  "locales": [
+   "ru-BY",
+   "ru-KG",
+   "ru-KZ",
+   "ru-MD",
+   "ru-RU",
+   "ru-UA"
+  ],
+  "slug": "russian"
+ },
+ {
+  "code": "rw",
+  "name": "Kinyarwanda",
+  "descriptions": [
+   "Kinyarwanda"
+  ],
+  "three": [
+   "kin"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RW",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "rw-RW"
+  ],
+  "slug": "kinyarwanda"
+ },
+ {
+  "code": "sa",
+  "name": "Sanskrit",
+  "descriptions": [
+   "Sanskrit"
+  ],
+  "three": [
+   "san"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "sa-IN"
+  ],
+  "slug": "sanskrit"
+ },
+ {
+  "code": "sc",
+  "name": "Sardinian",
+  "descriptions": [
+   "Sardinian"
+  ],
+  "three": [
+   "srd"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "sc-IT"
+  ],
+  "slug": "sardinian"
+ },
+ {
+  "code": "sd",
+  "name": "Sindhi",
+  "descriptions": [
+   "Sindhi"
+  ],
+  "three": [
+   "snd"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "sindhi"
+ },
+ {
+  "code": "se",
+  "name": "Northern Sami",
+  "descriptions": [
+   "Northern Sami"
+  ],
+  "three": [
+   "sme"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NO",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "se-FI",
+   "se-NO",
+   "se-SE"
+  ],
+  "slug": "northern-sami"
+ },
+ {
+  "code": "sg",
+  "name": "Sango",
+  "descriptions": [
+   "Sango"
+  ],
+  "three": [
+   "sag"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CF",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "sg-CF"
+  ],
+  "slug": "sango"
+ },
+ {
+  "code": "sh",
+  "name": "Serbo-Croatian",
+  "descriptions": [
+   "Serbo-Croatian"
+  ],
+  "three": [],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "serbo-croatian"
+ },
+ {
+  "code": "si",
+  "name": "Sinhala",
+  "descriptions": [
+   "Sinhala",
+   "Sinhalese"
+  ],
+  "three": [
+   "sin"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Sinh",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "LK",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "si-LK"
+  ],
+  "slug": "sinhala"
+ },
+ {
+  "code": "sk",
+  "name": "Slovak",
+  "descriptions": [
+   "Slovak"
+  ],
+  "three": [
+   "slk"
+  ],
+  "bib": [
+   "slo"
+  ],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RS",
+    "status": "official in a region"
+   },
+   {
+    "a2": "SK",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "sk-SK"
+  ],
+  "slug": "slovak"
+ },
+ {
+  "code": "sl",
+  "name": "Slovenian",
+  "descriptions": [
+   "Slovenian"
+  ],
+  "three": [
+   "slv"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AT",
+    "status": "official in a region"
+   },
+   {
+    "a2": "SI",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "sl-SI"
+  ],
+  "slug": "slovenian"
+ },
+ {
+  "code": "sm",
+  "name": "Samoan",
+  "descriptions": [
+   "Samoan"
+  ],
+  "three": [
+   "smo"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AS",
+    "status": "official"
+   },
+   {
+    "a2": "WS",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "samoan"
+ },
+ {
+  "code": "sn",
+  "name": "Shona",
+  "descriptions": [
+   "Shona"
+  ],
+  "three": [
+   "sna"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZW",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "sn-ZW"
+  ],
+  "slug": "shona"
+ },
+ {
+  "code": "so",
+  "name": "Somali",
+  "descriptions": [
+   "Somali"
+  ],
+  "three": [
+   "som"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "SO",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "so-DJ",
+   "so-ET",
+   "so-KE",
+   "so-SO"
+  ],
+  "slug": "somali"
+ },
+ {
+  "code": "sq",
+  "name": "Albanian",
+  "descriptions": [
+   "Albanian"
+  ],
+  "three": [
+   "sqi"
+  ],
+  "bib": [
+   "alb"
+  ],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AL",
+    "status": "official"
+   },
+   {
+    "a2": "MK",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "sq-AL",
+   "sq-MK",
+   "sq-XK"
+  ],
+  "slug": "albanian"
+ },
+ {
+  "code": "sr",
+  "name": "Serbian",
+  "descriptions": [
+   "Serbian"
+  ],
+  "three": [
+   "srp"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BA",
+    "status": "official"
+   },
+   {
+    "a2": "ME",
+    "status": "official"
+   },
+   {
+    "a2": "RS",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "serbian"
+ },
+ {
+  "code": "ss",
+  "name": "Swati",
+  "descriptions": [
+   "Swati"
+  ],
+  "three": [
+   "ssw"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "SZ",
+    "status": "official"
+   },
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "swati"
+ },
+ {
+  "code": "st",
+  "name": "Southern Sotho",
+  "descriptions": [
+   "Southern Sotho"
+  ],
+  "three": [
+   "sot"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "LS",
+    "status": "official"
+   },
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "st-LS",
+   "st-ZA"
+  ],
+  "slug": "southern-sotho"
+ },
+ {
+  "code": "su",
+  "name": "Sundanese",
+  "descriptions": [
+   "Sundanese"
+  ],
+  "three": [
+   "sun"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "sundanese"
+ },
+ {
+  "code": "sv",
+  "name": "Swedish",
+  "descriptions": [
+   "Swedish"
+  ],
+  "three": [
+   "swe"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AX",
+    "status": "official"
+   },
+   {
+    "a2": "FI",
+    "status": "official"
+   },
+   {
+    "a2": "SE",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "sv-AX",
+   "sv-FI",
+   "sv-SE"
+  ],
+  "slug": "swedish"
+ },
+ {
+  "code": "sw",
+  "name": "Swahili",
+  "descriptions": [
+   "Swahili (macrolanguage)"
+  ],
+  "three": [
+   "swa"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CD",
+    "status": "official in a region"
+   },
+   {
+    "a2": "KE",
+    "status": "official"
+   },
+   {
+    "a2": "TZ",
+    "status": "official"
+   },
+   {
+    "a2": "UG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "sw-CD",
+   "sw-KE",
+   "sw-TZ",
+   "sw-UG"
+  ],
+  "slug": "swahili"
+ },
+ {
+  "code": "ta",
+  "name": "Tamil",
+  "descriptions": [
+   "Tamil"
+  ],
+  "three": [
+   "tam"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Taml",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   },
+   {
+    "a2": "LK",
+    "status": "official"
+   },
+   {
+    "a2": "SG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ta-IN",
+   "ta-LK",
+   "ta-MY",
+   "ta-SG"
+  ],
+  "slug": "tamil"
+ },
+ {
+  "code": "te",
+  "name": "Telugu",
+  "descriptions": [
+   "Telugu"
+  ],
+  "three": [
+   "tel"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Telu",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "te-IN"
+  ],
+  "slug": "telugu"
+ },
+ {
+  "code": "tg",
+  "name": "Tajik",
+  "descriptions": [
+   "Tajik"
+  ],
+  "three": [
+   "tgk"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "TJ",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "tg-TJ"
+  ],
+  "slug": "tajik"
+ },
+ {
+  "code": "th",
+  "name": "Thai",
+  "descriptions": [
+   "Thai"
+  ],
+  "three": [
+   "tha"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Thai",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "TH",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "th-TH"
+  ],
+  "slug": "thai"
+ },
+ {
+  "code": "ti",
+  "name": "Tigrinya",
+  "descriptions": [
+   "Tigrinya"
+  ],
+  "three": [
+   "tir"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Ethi",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ER",
+    "status": "de facto official"
+   }
+  ],
+  "locales": [
+   "ti-ER",
+   "ti-ET"
+  ],
+  "slug": "tigrinya"
+ },
+ {
+  "code": "tk",
+  "name": "Turkmen",
+  "descriptions": [
+   "Turkmen"
+  ],
+  "three": [
+   "tuk"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AF",
+    "status": "official in a region"
+   },
+   {
+    "a2": "TM",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "tk-TM"
+  ],
+  "slug": "turkmen"
+ },
+ {
+  "code": "tl",
+  "name": "Tagalog",
+  "descriptions": [
+   "Tagalog"
+  ],
+  "three": [],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "tagalog"
+ },
+ {
+  "code": "tn",
+  "name": "Tswana",
+  "descriptions": [
+   "Tswana"
+  ],
+  "three": [
+   "tsn"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "BW",
+    "status": "official"
+   },
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "tn-BW",
+   "tn-ZA"
+  ],
+  "slug": "tswana"
+ },
+ {
+  "code": "to",
+  "name": "Tongan",
+  "descriptions": [
+   "Tonga (Tonga Islands)"
+  ],
+  "three": [
+   "ton"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "TO",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "to-TO"
+  ],
+  "slug": "tongan"
+ },
+ {
+  "code": "tr",
+  "name": "Turkish",
+  "descriptions": [
+   "Turkish"
+  ],
+  "three": [
+   "tur"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CY",
+    "status": "official"
+   },
+   {
+    "a2": "TR",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "tr-CY",
+   "tr-TR"
+  ],
+  "slug": "turkish"
+ },
+ {
+  "code": "ts",
+  "name": "Tsonga",
+  "descriptions": [
+   "Tsonga"
+  ],
+  "three": [
+   "tso"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "tsonga"
+ },
+ {
+  "code": "tt",
+  "name": "Tatar",
+  "descriptions": [
+   "Tatar"
+  ],
+  "three": [
+   "tat"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RU",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "tt-RU"
+  ],
+  "slug": "tatar"
+ },
+ {
+  "code": "tw",
+  "name": "Twi",
+  "descriptions": [
+   "Twi"
+  ],
+  "three": [],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "twi"
+ },
+ {
+  "code": "ty",
+  "name": "Tahitian",
+  "descriptions": [
+   "Tahitian"
+  ],
+  "three": [
+   "tah"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "PF",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "tahitian"
+ },
+ {
+  "code": "ug",
+  "name": "Uyghur",
+  "descriptions": [
+   "Uighur",
+   "Uyghur"
+  ],
+  "three": [
+   "uig"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "ug-CN"
+  ],
+  "slug": "uyghur"
+ },
+ {
+  "code": "uk",
+  "name": "Ukrainian",
+  "descriptions": [
+   "Ukrainian"
+  ],
+  "three": [
+   "ukr"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Cyrl",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "RS",
+    "status": "official in a region"
+   },
+   {
+    "a2": "UA",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "uk-UA"
+  ],
+  "slug": "ukrainian"
+ },
+ {
+  "code": "ur",
+  "name": "Urdu",
+  "descriptions": [
+   "Urdu"
+  ],
+  "three": [
+   "urd"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Arab",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "IN",
+    "status": "official in a region"
+   },
+   {
+    "a2": "PK",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "ur-IN",
+   "ur-PK"
+  ],
+  "slug": "urdu"
+ },
+ {
+  "code": "uz",
+  "name": "Uzbek",
+  "descriptions": [
+   "Uzbek"
+  ],
+  "three": [
+   "uzb"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "AF",
+    "status": "official in a region"
+   },
+   {
+    "a2": "UZ",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "uzbek"
+ },
+ {
+  "code": "ve",
+  "name": "Venda",
+  "descriptions": [
+   "Venda"
+  ],
+  "three": [
+   "ven"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [],
+  "slug": "venda"
+ },
+ {
+  "code": "vi",
+  "name": "Vietnamese",
+  "descriptions": [
+   "Vietnamese"
+  ],
+  "three": [
+   "vie"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "VN",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "vi-VN"
+  ],
+  "slug": "vietnamese"
+ },
+ {
+  "code": "vo",
+  "name": "Volapük",
+  "descriptions": [
+   "Volapük"
+  ],
+  "three": [
+   "vol"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "volapuk"
+ },
+ {
+  "code": "wa",
+  "name": "Walloon",
+  "descriptions": [
+   "Walloon"
+  ],
+  "three": [
+   "wln"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [],
+  "slug": "walloon"
+ },
+ {
+  "code": "wo",
+  "name": "Wolof",
+  "descriptions": [
+   "Wolof"
+  ],
+  "three": [
+   "wol"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "SN",
+    "status": "de facto official"
+   }
+  ],
+  "locales": [
+   "wo-SN"
+  ],
+  "slug": "wolof"
+ },
+ {
+  "code": "xh",
+  "name": "Xhosa",
+  "descriptions": [
+   "Xhosa"
+  ],
+  "three": [
+   "xho"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "xh-ZA"
+  ],
+  "slug": "xhosa"
+ },
+ {
+  "code": "yi",
+  "name": "Yiddish",
+  "descriptions": [
+   "Yiddish"
+  ],
+  "three": [
+   "yid"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "Hebr",
+  "added": "2005-10-16",
+  "official": [],
+  "locales": [
+   "yi-UA"
+  ],
+  "slug": "yiddish"
+ },
+ {
+  "code": "yo",
+  "name": "Yoruba",
+  "descriptions": [
+   "Yoruba"
+  ],
+  "three": [
+   "yor"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "NG",
+    "status": "official"
+   }
+  ],
+  "locales": [
+   "yo-BJ",
+   "yo-NG"
+  ],
+  "slug": "yoruba"
+ },
+ {
+  "code": "za",
+  "name": "Zhuang",
+  "descriptions": [
+   "Zhuang",
+   "Chuang"
+  ],
+  "three": [
+   "zha"
+  ],
+  "bib": [],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CN",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "za-CN"
+  ],
+  "slug": "zhuang"
+ },
+ {
+  "code": "zh",
+  "name": "Chinese",
+  "descriptions": [
+   "Chinese"
+  ],
+  "three": [
+   "zho"
+  ],
+  "bib": [
+   "chi"
+  ],
+  "scope": "macrolanguage",
+  "script": "",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "CN",
+    "status": "official"
+   },
+   {
+    "a2": "HK",
+    "status": "official"
+   },
+   {
+    "a2": "MO",
+    "status": "official"
+   },
+   {
+    "a2": "SG",
+    "status": "official"
+   },
+   {
+    "a2": "TW",
+    "status": "official"
+   }
+  ],
+  "locales": [],
+  "slug": "chinese"
+ },
+ {
+  "code": "zu",
+  "name": "Zulu",
+  "descriptions": [
+   "Zulu"
+  ],
+  "three": [
+   "zul"
+  ],
+  "bib": [],
+  "scope": "",
+  "script": "Latn",
+  "added": "2005-10-16",
+  "official": [
+   {
+    "a2": "ZA",
+    "status": "official in a region"
+   }
+  ],
+  "locales": [
+   "zu-ZA"
+  ],
+  "slug": "zulu"
+ }
+]

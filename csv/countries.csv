@@ -1,0 +1,250 @@
+alpha2,alpha3,numeric,name,region,continent,currencies,official_languages,calling_code,internet_domains,time_zones
+AD,AND,020,Andorra,Southern Europe,Europe,EUR,ca,376,.ad,Europe/Andorra
+AE,ARE,784,United Arab Emirates,Western Asia,Asia,AED,ar,971,.ae,Asia/Dubai
+AF,AFG,004,Afghanistan,Southern Asia,Asia,AFN,fa ps,93,.af,Asia/Kabul
+AG,ATG,028,Antigua & Barbuda,Caribbean,Americas,XCD,en,1,.ag,America/Puerto_Rico
+AI,AIA,660,Anguilla,Caribbean,Americas,XCD,en,1,.ai,America/Puerto_Rico
+AL,ALB,008,Albania,Southern Europe,Europe,ALL,sq,355,.al,Europe/Tirane
+AM,ARM,051,Armenia,Western Asia,Asia,AMD,hy,374,.am,Asia/Yerevan
+AO,AGO,024,Angola,Middle Africa,Africa,AOA,pt,244,.ao,Africa/Lagos
+AQ,ATA,010,Antarctica,,Antarctica,,,,.aq,Antarctica/Casey Antarctica/Davis Antarctica/Mawson Antarctica/Palmer Antarctica/Rothera Antarctica/Troll Antarctica/Vostok Pacific/Auckland Pacific/Port_Moresby Asia/Riyadh Asia/Singapore
+AR,ARG,032,Argentina,South America,Americas,ARS,es,54,.ar,America/Argentina/Buenos_Aires America/Argentina/Cordoba America/Argentina/Salta America/Argentina/Jujuy America/Argentina/Tucuman America/Argentina/Catamarca America/Argentina/La_Rioja America/Argentina/San_Juan America/Argentina/Mendoza America/Argentina/San_Luis America/Argentina/Rio_Gallegos America/Argentina/Ushuaia
+AS,ASM,016,American Samoa,Polynesia,Oceania,USD,sm,1,.as,Pacific/Pago_Pago
+AT,AUT,040,Austria,Western Europe,Europe,EUR,de,43,.at,Europe/Vienna
+AU,AUS,036,Australia,Australasia,Oceania,AUD,,61,.au,Australia/Lord_Howe Antarctica/Macquarie Australia/Hobart Australia/Melbourne Australia/Sydney Australia/Broken_Hill Australia/Brisbane Australia/Lindeman Australia/Adelaide Australia/Darwin Australia/Perth Australia/Eucla Asia/Tokyo
+AW,ABW,533,Aruba,Caribbean,Americas,AWG,nl pap,297,.aw,America/Puerto_Rico
+AX,ALA,248,Åland Islands,Northern Europe,Europe,EUR,sv,358,.ax,Europe/Helsinki
+AZ,AZE,031,Azerbaijan,Western Asia,Asia,AZN,az az-Cyrl,994,.az,Asia/Baku
+BA,BIH,070,Bosnia & Herzegovina,Southern Europe,Europe,BAM,bs bs-Cyrl hr sr sr-Latn,387,.ba,Europe/Belgrade
+BB,BRB,052,Barbados,Caribbean,Americas,BBD,en,1,.bb,America/Barbados
+BD,BGD,050,Bangladesh,Southern Asia,Asia,BDT,bn,880,.bd,Asia/Dhaka
+BE,BEL,056,Belgium,Western Europe,Europe,EUR,de fr nl,32,.be,Europe/Brussels
+BF,BFA,854,Burkina Faso,Western Africa,Africa,XOF,fr,226,.bf,Africa/Abidjan
+BG,BGR,100,Bulgaria,Eastern Europe,Europe,EUR,bg,359,.bg,Europe/Sofia
+BH,BHR,048,Bahrain,Western Asia,Asia,BHD,ar,973,.bh,Asia/Qatar
+BI,BDI,108,Burundi,Eastern Africa,Africa,BIF,en fr rn,257,.bi,Africa/Maputo
+BJ,BEN,204,Benin,Western Africa,Africa,XOF,fr,229,.bj,Africa/Lagos
+BL,BLM,652,St. Barthélemy,Caribbean,Americas,EUR,fr,590,,America/Puerto_Rico
+BM,BMU,060,Bermuda,Northern America,Americas,BMD,en,1,.bm,Atlantic/Bermuda
+BN,BRN,096,Brunei,Southeast Asia,Asia,BND,ms ms-Arab,673,.bn,Asia/Kuching
+BO,BOL,068,Bolivia,South America,Americas,BOB,ay es qu,591,.bo,America/La_Paz
+BQ,BES,535,Caribbean Netherlands,Caribbean,Americas,USD,nl,599,,America/Puerto_Rico
+BR,BRA,076,Brazil,South America,Americas,BRL,pt,55,.br,America/Noronha America/Belem America/Fortaleza America/Recife America/Araguaina America/Maceio America/Bahia America/Sao_Paulo America/Campo_Grande America/Cuiaba America/Santarem America/Porto_Velho America/Boa_Vista America/Manaus America/Eirunepe America/Rio_Branco
+BS,BHS,044,Bahamas,Caribbean,Americas,BSD,en,1,.bs,America/Toronto
+BT,BTN,064,Bhutan,Southern Asia,Asia,BTN INR,dz,975,.bt,Asia/Thimphu
+BV,BVT,074,Bouvet Island,South America,Americas,NOK,,,.bv,
+BW,BWA,072,Botswana,Southern Africa,Africa,BWP,en tn,267,.bw,Africa/Maputo
+BY,BLR,112,Belarus,Eastern Europe,Europe,BYN,be ru,375,.by,Europe/Minsk
+BZ,BLZ,084,Belize,Central America,Americas,BZD,en,501,.bz,America/Belize
+CA,CAN,124,Canada,Northern America,Americas,CAD,en fr,1,.ca,America/St_Johns America/Halifax America/Glace_Bay America/Moncton America/Goose_Bay America/Toronto America/Iqaluit America/Winnipeg America/Resolute America/Rankin_Inlet America/Regina America/Swift_Current America/Edmonton America/Cambridge_Bay America/Inuvik America/Vancouver America/Dawson_Creek America/Fort_Nelson America/Whitehorse America/Dawson America/Panama America/Puerto_Rico America/Phoenix
+CC,CCK,166,Cocos (Keeling) Islands,Australasia,Oceania,AUD,,61,.cc,Asia/Yangon
+CD,COD,180,Congo - Kinshasa,Middle Africa,Africa,CDF,fr,243,.cd,Africa/Maputo Africa/Lagos
+CF,CAF,140,Central African Republic,Middle Africa,Africa,XAF,fr sg,236,.cf,Africa/Lagos
+CG,COG,178,Congo - Brazzaville,Middle Africa,Africa,XAF,fr,242,.cg,Africa/Lagos
+CH,CHE,756,Switzerland,Western Europe,Europe,CHF,de fr it,41,.ch,Europe/Zurich
+CI,CIV,384,Côte d'Ivoire,Western Africa,Africa,XOF,fr,225,.ci,Africa/Abidjan
+CK,COK,184,Cook Islands,Polynesia,Oceania,NZD,en,682,.ck,Pacific/Rarotonga
+CL,CHL,152,Chile,South America,Americas,CLP,es,56,.cl,America/Santiago America/Coyhaique America/Punta_Arenas Pacific/Easter
+CM,CMR,120,Cameroon,Middle Africa,Africa,XAF,en fr,237,.cm,Africa/Lagos
+CN,CHN,156,China,Eastern Asia,Asia,CNY,zh,86,.cn,Asia/Shanghai Asia/Urumqi
+CO,COL,170,Colombia,South America,Americas,COP,es,57,.co,America/Bogota
+CR,CRI,188,Costa Rica,Central America,Americas,CRC,es,506,.cr,America/Costa_Rica
+CU,CUB,192,Cuba,Caribbean,Americas,CUP,es,53,.cu,America/Havana
+CV,CPV,132,Cape Verde,Western Africa,Africa,CVE,pt,238,.cv,Atlantic/Cape_Verde
+CW,CUW,531,Curaçao,Caribbean,Americas,XCG,nl,599,.cw,America/Puerto_Rico
+CX,CXR,162,Christmas Island,Australasia,Oceania,AUD,en,61,.cx,Asia/Bangkok
+CY,CYP,196,Cyprus,Western Asia,Asia,EUR,el tr,357,.cy,Asia/Nicosia Asia/Famagusta
+CZ,CZE,203,Czechia,Eastern Europe,Europe,CZK,cs,420,.cz,Europe/Prague
+DE,DEU,276,Germany,Western Europe,Europe,EUR,de,49,.de,Europe/Zurich Europe/Berlin
+DJ,DJI,262,Djibouti,Eastern Africa,Africa,DJF,ar fr,253,.dj,Africa/Nairobi
+DK,DNK,208,Denmark,Northern Europe,Europe,DKK,da,45,.dk,Europe/Berlin
+DM,DMA,212,Dominica,Caribbean,Americas,XCD,en,1,.dm,America/Puerto_Rico
+DO,DOM,214,Dominican Republic,Caribbean,Americas,DOP,es,1,.do,America/Santo_Domingo
+DZ,DZA,012,Algeria,Northern Africa,Africa,DZD,ar fr,213,.dz,Africa/Algiers
+EC,ECU,218,Ecuador,South America,Americas,USD,es qu,593,.ec,America/Guayaquil Pacific/Galapagos
+EE,EST,233,Estonia,Northern Europe,Europe,EUR,et,372,.ee,Europe/Tallinn
+EG,EGY,818,Egypt,Northern Africa,Africa,EGP,ar,20,.eg,Africa/Cairo
+EH,ESH,732,Western Sahara,Northern Africa,Africa,MAD,ar,212,,Africa/El_Aaiun
+ER,ERI,232,Eritrea,Eastern Africa,Africa,ERN,ar en,291,.er,Africa/Nairobi
+ES,ESP,724,Spain,Southern Europe,Europe,EUR,es,34,.es,Europe/Madrid Africa/Ceuta Atlantic/Canary
+ET,ETH,231,Ethiopia,Eastern Africa,Africa,ETB,am,251,.et,Africa/Nairobi
+FI,FIN,246,Finland,Northern Europe,Europe,EUR,fi sv,358,.fi,Europe/Helsinki
+FJ,FJI,242,Fiji,Melanesia,Oceania,FJD,en fj hif,679,.fj,Pacific/Fiji
+FK,FLK,238,Falkland Islands,South America,Americas,FKP,en,500,.fk,Atlantic/Stanley
+FM,FSM,583,Micronesia,Micronesian Region,Oceania,USD,en,691,.fm,Pacific/Kosrae Pacific/Port_Moresby Pacific/Guadalcanal
+FO,FRO,234,Faroe Islands,Northern Europe,Europe,DKK,fo,298,.fo,Atlantic/Faroe
+FR,FRA,250,France,Western Europe,Europe,EUR,fr,33,.fr,Europe/Paris
+GA,GAB,266,Gabon,Middle Africa,Africa,XAF,fr,241,.ga,Africa/Lagos
+GB,GBR,826,United Kingdom,Northern Europe,Europe,GBP,en,44,.gb .uk,Europe/London
+GD,GRD,308,Grenada,Caribbean,Americas,XCD,en,1,.gd,America/Puerto_Rico
+GE,GEO,268,Georgia,Western Asia,Asia,GEL,ka,995,.ge,Asia/Tbilisi
+GF,GUF,254,French Guiana,South America,Americas,EUR,fr,594,.gf,America/Cayenne
+GG,GGY,831,Guernsey,Northern Europe,Europe,GBP,en,44,.gg,Europe/London
+GH,GHA,288,Ghana,Western Africa,Africa,GHS,en,233,.gh,Africa/Abidjan
+GI,GIB,292,Gibraltar,Southern Europe,Europe,GIP,en,350,.gi,Europe/Gibraltar
+GL,GRL,304,Greenland,Northern America,Americas,DKK,kl,299,.gl,America/Nuuk America/Danmarkshavn America/Scoresbysund America/Thule
+GM,GMB,270,Gambia,Western Africa,Africa,GMD,en,220,.gm,Africa/Abidjan
+GN,GIN,324,Guinea,Western Africa,Africa,GNF,fr,224,.gn,Africa/Abidjan
+GP,GLP,312,Guadeloupe,Caribbean,Americas,EUR,fr,590,.gp,America/Puerto_Rico
+GQ,GNQ,226,Equatorial Guinea,Middle Africa,Africa,XAF,es fr pt,240,.gq,Africa/Lagos
+GR,GRC,300,Greece,Southern Europe,Europe,EUR,el,30,.gr,Europe/Athens
+GS,SGS,239,South Georgia & South Sandwich Islands,South America,Americas,GBP,en,,.gs,Atlantic/South_Georgia
+GT,GTM,320,Guatemala,Central America,Americas,GTQ,es,502,.gt,America/Guatemala
+GU,GUM,316,Guam,Micronesian Region,Oceania,USD,ch,1,.gu,Pacific/Guam
+GW,GNB,624,Guinea-Bissau,Western Africa,Africa,XOF,pt,245,.gw,Africa/Bissau
+GY,GUY,328,Guyana,South America,Americas,GYD,en,592,.gy,America/Guyana
+HK,HKG,344,Hong Kong,Eastern Asia,Asia,HKD,en zh-Hant,852,.hk,Asia/Hong_Kong
+HM,HMD,334,Heard Island & McDonald Islands,Australasia,Oceania,AUD,,,.hm,
+HN,HND,340,Honduras,Central America,Americas,HNL,es,504,.hn,America/Tegucigalpa
+HR,HRV,191,Croatia,Southern Europe,Europe,EUR,hr,385,.hr,Europe/Belgrade
+HT,HTI,332,Haiti,Caribbean,Americas,HTG USD,fr ht,509,.ht,America/Port-au-Prince
+HU,HUN,348,Hungary,Eastern Europe,Europe,HUF,hu,36,.hu,Europe/Budapest
+ID,IDN,360,Indonesia,Southeast Asia,Asia,IDR,id,62,.id,Asia/Jakarta Asia/Pontianak Asia/Makassar Asia/Jayapura
+IE,IRL,372,Ireland,Northern Europe,Europe,EUR,en ga,353,.ie,Europe/Dublin
+IL,ISR,376,Israel,Western Asia,Asia,ILS,ar he,972,.il,Asia/Jerusalem
+IM,IMN,833,Isle of Man,Northern Europe,Europe,GBP,en gv,44,.im,Europe/London
+IN,IND,356,India,Southern Asia,Asia,INR,en hi,91,.in,Asia/Kolkata
+IO,IOT,086,British Indian Ocean Territory,Eastern Africa,Africa,USD,en,246,.io,Indian/Chagos
+IQ,IRQ,368,Iraq,Western Asia,Asia,IQD,ar,964,.iq,Asia/Baghdad
+IR,IRN,364,Iran,Southern Asia,Asia,IRR,fa,98,.ir,Asia/Tehran
+IS,ISL,352,Iceland,Northern Europe,Europe,ISK,is,354,.is,Africa/Abidjan
+IT,ITA,380,Italy,Southern Europe,Europe,EUR,it,39,.it,Europe/Rome
+JE,JEY,832,Jersey,Northern Europe,Europe,GBP,en,44,.je,Europe/London
+JM,JAM,388,Jamaica,Caribbean,Americas,JMD,en,1,.jm,America/Jamaica
+JO,JOR,400,Jordan,Western Asia,Asia,JOD,ar,962,.jo,Asia/Amman
+JP,JPN,392,Japan,Eastern Asia,Asia,JPY,ja,81,.jp,Asia/Tokyo
+KE,KEN,404,Kenya,Eastern Africa,Africa,KES,en sw,254,.ke,Africa/Nairobi
+KG,KGZ,417,Kyrgyzstan,Central Asia,Asia,KGS,ky ru,996,.kg,Asia/Bishkek
+KH,KHM,116,Cambodia,Southeast Asia,Asia,KHR,km,855,.kh,Asia/Bangkok
+KI,KIR,296,Kiribati,Micronesian Region,Oceania,AUD,en gil,686,.ki,Pacific/Tarawa Pacific/Kanton Pacific/Kiritimati
+KM,COM,174,Comoros,Eastern Africa,Africa,KMF,ar fr wni zdj,269,.km,Africa/Nairobi
+KN,KNA,659,St. Kitts & Nevis,Caribbean,Americas,XCD,en,1,.kn,America/Puerto_Rico
+KP,PRK,408,North Korea,Eastern Asia,Asia,KPW,ko,850,.kp,Asia/Pyongyang
+KR,KOR,410,South Korea,Eastern Asia,Asia,KRW,ko,82,.kr,Asia/Seoul
+KW,KWT,414,Kuwait,Western Asia,Asia,KWD,ar,965,.kw,Asia/Riyadh
+KY,CYM,136,Cayman Islands,Caribbean,Americas,KYD,en,1,.ky,America/Panama
+KZ,KAZ,398,Kazakhstan,Central Asia,Asia,KZT,kk ru,7,.kz,Asia/Almaty Asia/Qyzylorda Asia/Qostanay Asia/Aqtobe Asia/Aqtau Asia/Atyrau Asia/Oral
+LA,LAO,418,Laos,Southeast Asia,Asia,LAK,lo,856,.la,Asia/Bangkok
+LB,LBN,422,Lebanon,Western Asia,Asia,LBP,ar,961,.lb,Asia/Beirut
+LC,LCA,662,St. Lucia,Caribbean,Americas,XCD,en,1,.lc,America/Puerto_Rico
+LI,LIE,438,Liechtenstein,Western Europe,Europe,CHF,de,423,.li,Europe/Zurich
+LK,LKA,144,Sri Lanka,Southern Asia,Asia,LKR,si ta,94,.lk,Asia/Colombo
+LR,LBR,430,Liberia,Western Africa,Africa,LRD,en,231,.lr,Africa/Monrovia
+LS,LSO,426,Lesotho,Southern Africa,Africa,ZAR LSL,en st,266,.ls,Africa/Johannesburg
+LT,LTU,440,Lithuania,Northern Europe,Europe,EUR,lt,370,.lt,Europe/Vilnius
+LU,LUX,442,Luxembourg,Western Europe,Europe,EUR,de fr lb,352,.lu,Europe/Brussels
+LV,LVA,428,Latvia,Northern Europe,Europe,EUR,lv,371,.lv,Europe/Riga
+LY,LBY,434,Libya,Northern Africa,Africa,LYD,ar,218,.ly,Africa/Tripoli
+MA,MAR,504,Morocco,Northern Africa,Africa,MAD,ar tzm,212,.ma,Africa/Casablanca
+MC,MCO,492,Monaco,Western Europe,Europe,EUR,fr,377,.mc,Europe/Paris
+MD,MDA,498,Moldova,Eastern Europe,Europe,MDL,ro,373,.md,Europe/Chisinau
+ME,MNE,499,Montenegro,Southern Europe,Europe,EUR,sr-Latn,382,.me,Europe/Belgrade
+MF,MAF,663,St. Martin,Caribbean,Americas,EUR,fr,590,,America/Puerto_Rico
+MG,MDG,450,Madagascar,Eastern Africa,Africa,MGA,en fr mg,261,.mg,Africa/Nairobi
+MH,MHL,584,Marshall Islands,Micronesian Region,Oceania,USD,en mh,692,.mh,Pacific/Tarawa Pacific/Kwajalein
+MK,MKD,807,North Macedonia,Southern Europe,Europe,MKD,mk,389,.mk,Europe/Belgrade
+ML,MLI,466,Mali,Western Africa,Africa,XOF,fr,223,.ml,Africa/Abidjan
+MM,MMR,104,Myanmar (Burma),Southeast Asia,Asia,MMK,my,95,.mm,Asia/Yangon
+MN,MNG,496,Mongolia,Eastern Asia,Asia,MNT,mn,976,.mn,Asia/Ulaanbaatar Asia/Hovd
+MO,MAC,446,Macao,Eastern Asia,Asia,MOP,pt zh-Hant,853,.mo,Asia/Macau
+MP,MNP,580,Northern Mariana Islands,Micronesian Region,Oceania,USD,,1,.mp,Pacific/Guam
+MQ,MTQ,474,Martinique,Caribbean,Americas,EUR,fr,596,.mq,America/Martinique
+MR,MRT,478,Mauritania,Western Africa,Africa,MRU,ar,222,.mr,Africa/Abidjan
+MS,MSR,500,Montserrat,Caribbean,Americas,XCD,en,1,.ms,America/Puerto_Rico
+MT,MLT,470,Malta,Southern Europe,Europe,EUR,en mt,356,.mt,Europe/Malta
+MU,MUS,480,Mauritius,Eastern Africa,Africa,MUR,en fr,230,.mu,Indian/Mauritius
+MV,MDV,462,Maldives,Southern Asia,Asia,MVR,dv,960,.mv,Indian/Maldives
+MW,MWI,454,Malawi,Eastern Africa,Africa,MWK,en ny,265,.mw,Africa/Maputo
+MX,MEX,484,Mexico,Central America,Americas,MXN,,52,.mx,America/Mexico_City America/Cancun America/Merida America/Monterrey America/Matamoros America/Chihuahua America/Ciudad_Juarez America/Ojinaga America/Mazatlan America/Bahia_Banderas America/Hermosillo America/Tijuana
+MY,MYS,458,Malaysia,Southeast Asia,Asia,MYR,ms,60,.my,Asia/Kuching Asia/Singapore
+MZ,MOZ,508,Mozambique,Eastern Africa,Africa,MZN,pt,258,.mz,Africa/Maputo
+NA,NAM,516,Namibia,Southern Africa,Africa,NAD ZAR,en,264,.na,Africa/Windhoek
+NC,NCL,540,New Caledonia,Melanesia,Oceania,XPF,fr,687,.nc,Pacific/Noumea
+NE,NER,562,Niger,Western Africa,Africa,XOF,fr,227,.ne,Africa/Lagos
+NF,NFK,574,Norfolk Island,Australasia,Oceania,AUD,en,672,.nf,Pacific/Norfolk
+NG,NGA,566,Nigeria,Western Africa,Africa,NGN,en yo,234,.ng,Africa/Lagos
+NI,NIC,558,Nicaragua,Central America,Americas,NIO,es,505,.ni,America/Managua
+NL,NLD,528,Netherlands,Western Europe,Europe,EUR,nl,31,.nl,Europe/Brussels
+NO,NOR,578,Norway,Northern Europe,Europe,NOK,nb nn no,47,.no,Europe/Berlin
+NP,NPL,524,Nepal,Southern Asia,Asia,NPR,ne,977,.np,Asia/Kathmandu
+NR,NRU,520,Nauru,Micronesian Region,Oceania,AUD,en na,674,.nr,Pacific/Nauru
+NU,NIU,570,Niue,Polynesia,Oceania,NZD,en niu,683,.nu,Pacific/Niue
+NZ,NZL,554,New Zealand,Australasia,Oceania,NZD,mi,64,.nz,Pacific/Auckland Pacific/Chatham
+OM,OMN,512,Oman,Western Asia,Asia,OMR,ar,968,.om,Asia/Dubai
+PA,PAN,591,Panama,Central America,Americas,PAB USD,es,507,.pa,America/Panama
+PE,PER,604,Peru,South America,Americas,PEN,es qu,51,.pe,America/Lima
+PF,PYF,258,French Polynesia,Polynesia,Oceania,XPF,fr ty,689,.pf,Pacific/Tahiti Pacific/Marquesas Pacific/Gambier
+PG,PNG,598,Papua New Guinea,Melanesia,Oceania,PGK,en ho tpi,675,.pg,Pacific/Port_Moresby Pacific/Bougainville
+PH,PHL,608,Philippines,Southeast Asia,Asia,PHP,en fil,63,.ph,Asia/Manila
+PK,PAK,586,Pakistan,Southern Asia,Asia,PKR,en ur,92,.pk,Asia/Karachi
+PL,POL,616,Poland,Eastern Europe,Europe,PLN,pl,48,.pl,Europe/Warsaw
+PM,SPM,666,St. Pierre & Miquelon,Northern America,Americas,EUR,fr,508,.pm,America/Miquelon
+PN,PCN,612,Pitcairn Islands,Polynesia,Oceania,NZD,en,,.pn,Pacific/Pitcairn
+PR,PRI,630,Puerto Rico,Caribbean,Americas,USD,es,1,.pr,America/Puerto_Rico
+PS,PSE,275,Palestinian Territories,Western Asia,Asia,ILS JOD,ar,970,.ps,Asia/Gaza Asia/Hebron
+PT,PRT,620,Portugal,Southern Europe,Europe,EUR,pt,351,.pt,Europe/Lisbon Atlantic/Madeira Atlantic/Azores
+PW,PLW,585,Palau,Micronesian Region,Oceania,USD,en pau,680,.pw,Pacific/Palau
+PY,PRY,600,Paraguay,South America,Americas,PYG,es gn,595,.py,America/Asuncion
+QA,QAT,634,Qatar,Western Asia,Asia,QAR,ar,974,.qa,Asia/Qatar
+RE,REU,638,Réunion,Eastern Africa,Africa,EUR,fr,262,.re,Asia/Dubai
+RO,ROU,642,Romania,Eastern Europe,Europe,RON,ro,40,.ro,Europe/Bucharest
+RS,SRB,688,Serbia,Southern Europe,Europe,RSD,sr sr-Latn,381,.rs,Europe/Belgrade
+RU,RUS,643,Russia,Eastern Europe,Europe,RUB,ru,7,.ru,Europe/Kaliningrad Europe/Moscow Europe/Simferopol Europe/Kirov Europe/Volgograd Europe/Astrakhan Europe/Saratov Europe/Ulyanovsk Europe/Samara Asia/Yekaterinburg Asia/Omsk Asia/Novosibirsk Asia/Barnaul Asia/Tomsk Asia/Novokuznetsk Asia/Krasnoyarsk Asia/Irkutsk Asia/Chita Asia/Yakutsk Asia/Khandyga Asia/Vladivostok Asia/Ust-Nera Asia/Magadan Asia/Sakhalin Asia/Srednekolymsk Asia/Kamchatka Asia/Anadyr
+RW,RWA,646,Rwanda,Eastern Africa,Africa,RWF,en fr rw,250,.rw,Africa/Maputo
+SA,SAU,682,Saudi Arabia,Western Asia,Asia,SAR,ar,966,.sa,Asia/Riyadh
+SB,SLB,090,Solomon Islands,Melanesia,Oceania,SBD,en,677,.sb,Pacific/Guadalcanal
+SC,SYC,690,Seychelles,Eastern Africa,Africa,SCR,en fr,248,.sc,Asia/Dubai
+SD,SDN,729,Sudan,Northern Africa,Africa,SDG,ar en,249,.sd,Africa/Khartoum
+SE,SWE,752,Sweden,Northern Europe,Europe,SEK,sv,46,.se,Europe/Berlin
+SG,SGP,702,Singapore,Southeast Asia,Asia,SGD,en ms ta zh,65,.sg,Asia/Singapore
+SH,SHN,654,"St. Helena, Ascension & Tristan da Cunha",Western Africa,Africa,SHP,en,290,.sh,Africa/Abidjan
+SI,SVN,705,Slovenia,Southern Europe,Europe,EUR,sl,386,.si,Europe/Belgrade
+SJ,SJM,744,Svalbard & Jan Mayen,Northern Europe,Europe,NOK,nb,47,.sj,Europe/Berlin
+SK,SVK,703,Slovakia,Eastern Europe,Europe,EUR,sk,421,.sk,Europe/Prague
+SL,SLE,694,Sierra Leone,Western Africa,Africa,SLE,en,232,.sl,Africa/Abidjan
+SM,SMR,674,San Marino,Southern Europe,Europe,EUR,it,378,.sm,Europe/Rome
+SN,SEN,686,Senegal,Western Africa,Africa,XOF,fr,221,.sn,Africa/Abidjan
+SO,SOM,706,Somalia,Eastern Africa,Africa,SOS,ar so,252,.so,Africa/Nairobi
+SR,SUR,740,Suriname,South America,Americas,SRD,nl,597,.sr,America/Paramaribo
+SS,SSD,728,South Sudan,Eastern Africa,Africa,SSP,en,211,.ss,Africa/Juba
+ST,STP,678,São Tomé & Príncipe,Middle Africa,Africa,STN,pt,239,.st,Africa/Sao_Tome
+SV,SLV,222,El Salvador,Central America,Americas,USD,es,503,.sv,America/El_Salvador
+SX,SXM,534,Sint Maarten,Caribbean,Americas,XCG,en nl,1,.sx,America/Puerto_Rico
+SY,SYR,760,Syria,Western Asia,Asia,SYP,ar,963,.sy,Asia/Damascus
+SZ,SWZ,748,Eswatini,Southern Africa,Africa,SZL,en ss,268,.sz,Africa/Johannesburg
+TC,TCA,796,Turks & Caicos Islands,Caribbean,Americas,USD,en,1,.tc,America/Grand_Turk
+TD,TCD,148,Chad,Middle Africa,Africa,XAF,ar fr,235,.td,Africa/Ndjamena
+TF,ATF,260,French Southern and Antarctic Lands,Eastern Africa,Africa,EUR,,,.tf,Asia/Dubai Indian/Maldives
+TG,TGO,768,Togo,Western Africa,Africa,XOF,fr,228,.tg,Africa/Abidjan
+TH,THA,764,Thailand,Southeast Asia,Asia,THB,th,66,.th,Asia/Bangkok
+TJ,TJK,762,Tajikistan,Central Asia,Asia,TJS,tg,992,.tj,Asia/Dushanbe
+TK,TKL,772,Tokelau,Polynesia,Oceania,NZD,en tkl,690,.tk,Pacific/Fakaofo
+TL,TLS,626,Timor-Leste,Southeast Asia,Asia,USD,pt tet,670,.tl,Asia/Dili
+TM,TKM,795,Turkmenistan,Central Asia,Asia,TMT,tk,993,.tm,Asia/Ashgabat
+TN,TUN,788,Tunisia,Northern Africa,Africa,TND,ar fr,216,.tn,Africa/Tunis
+TO,TON,776,Tonga,Polynesia,Oceania,TOP,en to,676,.to,Pacific/Tongatapu
+TR,TUR,792,Türkiye,Western Asia,Asia,TRY,tr,90,.tr,Europe/Istanbul
+TT,TTO,780,Trinidad & Tobago,Caribbean,Americas,TTD,en,1,.tt,America/Puerto_Rico
+TV,TUV,798,Tuvalu,Polynesia,Oceania,AUD,en tvl,688,.tv,Pacific/Tarawa
+TW,TWN,158,Taiwan,Eastern Asia,Asia,TWD,hak-Hant nan-Hant zh-Hant,886,.tw,Asia/Taipei
+TZ,TZA,834,Tanzania,Eastern Africa,Africa,TZS,en sw,255,.tz,Africa/Nairobi
+UA,UKR,804,Ukraine,Eastern Europe,Europe,UAH,uk,380,.ua,Europe/Simferopol Europe/Kyiv
+UG,UGA,800,Uganda,Eastern Africa,Africa,UGX,en sw,256,.ug,Africa/Nairobi
+UM,UMI,581,U.S. Outlying Islands,Micronesian Region,Oceania,USD,,,,Pacific/Pago_Pago Pacific/Tarawa
+US,USA,840,United States,Northern America,Americas,USD,,1,.us,America/New_York America/Detroit America/Kentucky/Louisville America/Kentucky/Monticello America/Indiana/Indianapolis America/Indiana/Vincennes America/Indiana/Winamac America/Indiana/Marengo America/Indiana/Petersburg America/Indiana/Vevay America/Chicago America/Indiana/Tell_City America/Indiana/Knox America/Menominee America/North_Dakota/Center America/North_Dakota/New_Salem America/North_Dakota/Beulah America/Denver America/Boise America/Phoenix America/Los_Angeles America/Anchorage America/Juneau America/Sitka America/Metlakatla America/Yakutat America/Nome America/Adak Pacific/Honolulu
+UY,URY,858,Uruguay,South America,Americas,UYU,es,598,.uy,America/Montevideo
+UZ,UZB,860,Uzbekistan,Central Asia,Asia,UZS,uz uz-Cyrl,998,.uz,Asia/Samarkand Asia/Tashkent
+VA,VAT,336,Vatican City,Southern Europe,Europe,EUR,,39,.va,Europe/Rome
+VC,VCT,670,St. Vincent & Grenadines,Caribbean,Americas,XCD,en,1,.vc,America/Puerto_Rico
+VE,VEN,862,Venezuela,South America,Americas,VES,es,58,.ve,America/Caracas
+VG,VGB,092,British Virgin Islands,Caribbean,Americas,USD,en,1,.vg,America/Puerto_Rico
+VI,VIR,850,U.S. Virgin Islands,Caribbean,Americas,USD,,1,.vi,America/Puerto_Rico
+VN,VNM,704,Vietnam,Southeast Asia,Asia,VND,vi,84,.vn,Asia/Bangkok Asia/Ho_Chi_Minh
+VU,VUT,548,Vanuatu,Melanesia,Oceania,VUV,bi en fr,678,.vu,Pacific/Efate
+WF,WLF,876,Wallis & Futuna,Polynesia,Oceania,XPF,fr,681,.wf,Pacific/Tarawa
+WS,WSM,882,Samoa,Polynesia,Oceania,WST,en sm,685,.ws,Pacific/Apia
+YE,YEM,887,Yemen,Western Asia,Asia,YER,ar,967,.ye,Asia/Riyadh
+YT,MYT,175,Mayotte,Eastern Africa,Africa,EUR,fr,262,.yt,Africa/Nairobi
+ZA,ZAF,710,South Africa,Southern Africa,Africa,ZAR,en,27,.za,Africa/Johannesburg
+ZM,ZMB,894,Zambia,Eastern Africa,Africa,ZMW,en,260,.zm,Africa/Maputo
+ZW,ZWE,716,Zimbabwe,Eastern Africa,Africa,ZWG USD,en nd sn,263,.zw,Africa/Maputo

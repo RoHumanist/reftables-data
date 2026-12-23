@@ -1,0 +1,1926 @@
+[
+ {
+  "name": "aliceblue",
+  "title": "Alice Blue",
+  "hex": "#F0F8FF",
+  "rgb": [
+   240,
+   248,
+   255
+  ],
+  "hsl": "hsl(208, 100%, 97.1%)",
+  "oklch": "oklch(97.51% 0.0127 244.25)",
+  "url": "https://reftables.vercel.app/colors/aliceblue/"
+ },
+ {
+  "name": "antiquewhite",
+  "title": "Antique White",
+  "hex": "#FAEBD7",
+  "rgb": [
+   250,
+   235,
+   215
+  ],
+  "hsl": "hsl(34, 77.8%, 91.2%)",
+  "oklch": "oklch(94.67% 0.0311 75.22)",
+  "url": "https://reftables.vercel.app/colors/antiquewhite/"
+ },
+ {
+  "name": "aqua",
+  "title": "Aqua",
+  "hex": "#00FFFF",
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "hsl": "hsl(180, 100%, 50%)",
+  "oklch": "oklch(90.54% 0.1546 194.77)",
+  "url": "https://reftables.vercel.app/colors/aqua/"
+ },
+ {
+  "name": "aquamarine",
+  "title": "Aquamarine",
+  "hex": "#7FFFD4",
+  "rgb": [
+   127,
+   255,
+   212
+  ],
+  "hsl": "hsl(160, 100%, 74.9%)",
+  "oklch": "oklch(91.5% 0.1304 168.99)",
+  "url": "https://reftables.vercel.app/colors/aquamarine/"
+ },
+ {
+  "name": "azure",
+  "title": "Azure",
+  "hex": "#F0FFFF",
+  "rgb": [
+   240,
+   255,
+   255
+  ],
+  "hsl": "hsl(180, 100%, 97.1%)",
+  "oklch": "oklch(98.9% 0.0157 196.9)",
+  "url": "https://reftables.vercel.app/colors/azure/"
+ },
+ {
+  "name": "beige",
+  "title": "Beige",
+  "hex": "#F5F5DC",
+  "rgb": [
+   245,
+   245,
+   220
+  ],
+  "hsl": "hsl(60, 55.6%, 91.2%)",
+  "oklch": "oklch(96.36% 0.0328 107)",
+  "url": "https://reftables.vercel.app/colors/beige/"
+ },
+ {
+  "name": "bisque",
+  "title": "Bisque",
+  "hex": "#FFE4C4",
+  "rgb": [
+   255,
+   228,
+   196
+  ],
+  "hsl": "hsl(33, 100%, 88.4%)",
+  "oklch": "oklch(93.29% 0.0514 71.85)",
+  "url": "https://reftables.vercel.app/colors/bisque/"
+ },
+ {
+  "name": "black",
+  "title": "Black",
+  "hex": "#000000",
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "hsl": "hsl(0, 0%, 0%)",
+  "oklch": "oklch(0% 0 0)",
+  "url": "https://reftables.vercel.app/colors/black/"
+ },
+ {
+  "name": "blanchedalmond",
+  "title": "Blanched Almond",
+  "hex": "#FFEBCD",
+  "rgb": [
+   255,
+   235,
+   205
+  ],
+  "hsl": "hsl(36, 100%, 90.2%)",
+  "oklch": "oklch(94.84% 0.0449 78.06)",
+  "url": "https://reftables.vercel.app/colors/blanchedalmond/"
+ },
+ {
+  "name": "blue",
+  "title": "Blue",
+  "hex": "#0000FF",
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "hsl": "hsl(240, 100%, 50%)",
+  "oklch": "oklch(45.2% 0.3132 264.05)",
+  "url": "https://reftables.vercel.app/colors/blue/"
+ },
+ {
+  "name": "blueviolet",
+  "title": "Blue Violet",
+  "hex": "#8A2BE2",
+  "rgb": [
+   138,
+   43,
+   226
+  ],
+  "hsl": "hsl(271, 75.9%, 52.7%)",
+  "oklch": "oklch(53.38% 0.2503 301.37)",
+  "url": "https://reftables.vercel.app/colors/blueviolet/"
+ },
+ {
+  "name": "brown",
+  "title": "Brown",
+  "hex": "#A52A2A",
+  "rgb": [
+   165,
+   42,
+   42
+  ],
+  "hsl": "hsl(0, 59.4%, 40.6%)",
+  "oklch": "oklch(48.06% 0.1597 25.56)",
+  "url": "https://reftables.vercel.app/colors/brown/"
+ },
+ {
+  "name": "burlywood",
+  "title": "Burlywood",
+  "hex": "#DEB887",
+  "rgb": [
+   222,
+   184,
+   135
+  ],
+  "hsl": "hsl(34, 56.9%, 70%)",
+  "oklch": "oklch(80.45% 0.0779 73.42)",
+  "url": "https://reftables.vercel.app/colors/burlywood/"
+ },
+ {
+  "name": "cadetblue",
+  "title": "Cadet Blue",
+  "hex": "#5F9EA0",
+  "rgb": [
+   95,
+   158,
+   160
+  ],
+  "hsl": "hsl(182, 25.5%, 50%)",
+  "oklch": "oklch(65.77% 0.065 198.3)",
+  "url": "https://reftables.vercel.app/colors/cadetblue/"
+ },
+ {
+  "name": "chartreuse",
+  "title": "Chartreuse",
+  "hex": "#7FFF00",
+  "rgb": [
+   127,
+   255,
+   0
+  ],
+  "hsl": "hsl(90, 100%, 50%)",
+  "oklch": "oklch(89.03% 0.2648 136.01)",
+  "url": "https://reftables.vercel.app/colors/chartreuse/"
+ },
+ {
+  "name": "chocolate",
+  "title": "Chocolate",
+  "hex": "#D2691E",
+  "rgb": [
+   210,
+   105,
+   30
+  ],
+  "hsl": "hsl(25, 75%, 47.1%)",
+  "oklch": "oklch(63.44% 0.155 50.27)",
+  "url": "https://reftables.vercel.app/colors/chocolate/"
+ },
+ {
+  "name": "coral",
+  "title": "Coral",
+  "hex": "#FF7F50",
+  "rgb": [
+   255,
+   127,
+   80
+  ],
+  "hsl": "hsl(16, 100%, 65.7%)",
+  "oklch": "oklch(73.51% 0.168 40.25)",
+  "url": "https://reftables.vercel.app/colors/coral/"
+ },
+ {
+  "name": "cornflowerblue",
+  "title": "Cornflower Blue",
+  "hex": "#6495ED",
+  "rgb": [
+   100,
+   149,
+   237
+  ],
+  "hsl": "hsl(219, 79.2%, 66.1%)",
+  "oklch": "oklch(67.46% 0.1414 261.34)",
+  "url": "https://reftables.vercel.app/colors/cornflowerblue/"
+ },
+ {
+  "name": "cornsilk",
+  "title": "Cornsilk",
+  "hex": "#FFF8DC",
+  "rgb": [
+   255,
+   248,
+   220
+  ],
+  "hsl": "hsl(48, 100%, 93.1%)",
+  "oklch": "oklch(97.73% 0.0373 95.44)",
+  "url": "https://reftables.vercel.app/colors/cornsilk/"
+ },
+ {
+  "name": "crimson",
+  "title": "Crimson",
+  "hex": "#DC143C",
+  "rgb": [
+   220,
+   20,
+   60
+  ],
+  "hsl": "hsl(348, 83.3%, 47.1%)",
+  "oklch": "oklch(57.12% 0.2219 20.09)",
+  "url": "https://reftables.vercel.app/colors/crimson/"
+ },
+ {
+  "name": "cyan",
+  "title": "Cyan",
+  "hex": "#00FFFF",
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "hsl": "hsl(180, 100%, 50%)",
+  "oklch": "oklch(90.54% 0.1546 194.77)",
+  "url": "https://reftables.vercel.app/colors/cyan/"
+ },
+ {
+  "name": "darkblue",
+  "title": "Dark Blue",
+  "hex": "#00008B",
+  "rgb": [
+   0,
+   0,
+   139
+  ],
+  "hsl": "hsl(240, 100%, 27.3%)",
+  "oklch": "oklch(28.78% 0.1994 264.05)",
+  "url": "https://reftables.vercel.app/colors/darkblue/"
+ },
+ {
+  "name": "darkcyan",
+  "title": "Dark Cyan",
+  "hex": "#008B8B",
+  "rgb": [
+   0,
+   139,
+   139
+  ],
+  "hsl": "hsl(180, 100%, 27.3%)",
+  "oklch": "oklch(57.65% 0.0984 194.77)",
+  "url": "https://reftables.vercel.app/colors/darkcyan/"
+ },
+ {
+  "name": "darkgoldenrod",
+  "title": "Dark Goldenrod",
+  "hex": "#B8860B",
+  "rgb": [
+   184,
+   134,
+   11
+  ],
+  "hsl": "hsl(43, 88.7%, 38.2%)",
+  "oklch": "oklch(65.21% 0.1322 81.57)",
+  "url": "https://reftables.vercel.app/colors/darkgoldenrod/"
+ },
+ {
+  "name": "darkgray",
+  "title": "Dark Gray",
+  "hex": "#A9A9A9",
+  "rgb": [
+   169,
+   169,
+   169
+  ],
+  "hsl": "hsl(0, 0%, 66.3%)",
+  "oklch": "oklch(73.48% 0 0)",
+  "url": "https://reftables.vercel.app/colors/darkgray/"
+ },
+ {
+  "name": "darkgreen",
+  "title": "Dark Green",
+  "hex": "#006400",
+  "rgb": [
+   0,
+   100,
+   0
+  ],
+  "hsl": "hsl(120, 100%, 19.6%)",
+  "oklch": "oklch(43.6% 0.1484 142.5)",
+  "url": "https://reftables.vercel.app/colors/darkgreen/"
+ },
+ {
+  "name": "darkgrey",
+  "title": "Dark Grey",
+  "hex": "#A9A9A9",
+  "rgb": [
+   169,
+   169,
+   169
+  ],
+  "hsl": "hsl(0, 0%, 66.3%)",
+  "oklch": "oklch(73.48% 0 0)",
+  "url": "https://reftables.vercel.app/colors/darkgrey/"
+ },
+ {
+  "name": "darkkhaki",
+  "title": "Dark Khaki",
+  "hex": "#BDB76B",
+  "rgb": [
+   189,
+   183,
+   107
+  ],
+  "hsl": "hsl(56, 38.3%, 58%)",
+  "oklch": "oklch(76.75% 0.098 104.51)",
+  "url": "https://reftables.vercel.app/colors/darkkhaki/"
+ },
+ {
+  "name": "darkmagenta",
+  "title": "Dark Magenta",
+  "hex": "#8B008B",
+  "rgb": [
+   139,
+   0,
+   139
+  ],
+  "hsl": "hsl(300, 100%, 27.3%)",
+  "oklch": "oklch(44.68% 0.2053 328.36)",
+  "url": "https://reftables.vercel.app/colors/darkmagenta/"
+ },
+ {
+  "name": "darkolivegreen",
+  "title": "Dark Olive Green",
+  "hex": "#556B2F",
+  "rgb": [
+   85,
+   107,
+   47
+  ],
+  "hsl": "hsl(82, 39%, 30.2%)",
+  "oklch": "oklch(49.55% 0.0896 126.19)",
+  "url": "https://reftables.vercel.app/colors/darkolivegreen/"
+ },
+ {
+  "name": "darkorange",
+  "title": "Dark Orange",
+  "hex": "#FF8C00",
+  "rgb": [
+   255,
+   140,
+   0
+  ],
+  "hsl": "hsl(33, 100%, 50%)",
+  "oklch": "oklch(75.05% 0.1791 58.28)",
+  "url": "https://reftables.vercel.app/colors/darkorange/"
+ },
+ {
+  "name": "darkorchid",
+  "title": "Dark Orchid",
+  "hex": "#9932CC",
+  "rgb": [
+   153,
+   50,
+   204
+  ],
+  "hsl": "hsl(280, 60.6%, 49.8%)",
+  "oklch": "oklch(54.11% 0.2272 311.51)",
+  "url": "https://reftables.vercel.app/colors/darkorchid/"
+ },
+ {
+  "name": "darkred",
+  "title": "Dark Red",
+  "hex": "#8B0000",
+  "rgb": [
+   139,
+   0,
+   0
+  ],
+  "hsl": "hsl(0, 100%, 27.3%)",
+  "oklch": "oklch(39.99% 0.1641 29.23)",
+  "url": "https://reftables.vercel.app/colors/darkred/"
+ },
+ {
+  "name": "darksalmon",
+  "title": "Dark Salmon",
+  "hex": "#E9967A",
+  "rgb": [
+   233,
+   150,
+   122
+  ],
+  "hsl": "hsl(15, 71.6%, 69.6%)",
+  "oklch": "oklch(75.07% 0.1082 39.39)",
+  "url": "https://reftables.vercel.app/colors/darksalmon/"
+ },
+ {
+  "name": "darkseagreen",
+  "title": "Dark Sea Green",
+  "hex": "#8FBC8F",
+  "rgb": [
+   143,
+   188,
+   143
+  ],
+  "hsl": "hsl(120, 25.1%, 64.9%)",
+  "oklch": "oklch(75.09% 0.0797 144.73)",
+  "url": "https://reftables.vercel.app/colors/darkseagreen/"
+ },
+ {
+  "name": "darkslateblue",
+  "title": "Dark Slate Blue",
+  "hex": "#483D8B",
+  "rgb": [
+   72,
+   61,
+   139
+  ],
+  "hsl": "hsl(248, 39%, 39.2%)",
+  "oklch": "oklch(41.43% 0.1248 286.04)",
+  "url": "https://reftables.vercel.app/colors/darkslateblue/"
+ },
+ {
+  "name": "darkslategray",
+  "title": "Dark Slate Gray",
+  "hex": "#2F4F4F",
+  "rgb": [
+   47,
+   79,
+   79
+  ],
+  "hsl": "hsl(180, 25.4%, 24.7%)",
+  "oklch": "oklch(40.3% 0.0377 195.76)",
+  "url": "https://reftables.vercel.app/colors/darkslategray/"
+ },
+ {
+  "name": "darkslategrey",
+  "title": "Dark Slate Grey",
+  "hex": "#2F4F4F",
+  "rgb": [
+   47,
+   79,
+   79
+  ],
+  "hsl": "hsl(180, 25.4%, 24.7%)",
+  "oklch": "oklch(40.3% 0.0377 195.76)",
+  "url": "https://reftables.vercel.app/colors/darkslategrey/"
+ },
+ {
+  "name": "darkturquoise",
+  "title": "Dark Turquoise",
+  "hex": "#00CED1",
+  "rgb": [
+   0,
+   206,
+   209
+  ],
+  "hsl": "hsl(181, 100%, 41%)",
+  "oklch": "oklch(77.19% 0.1314 196.64)",
+  "url": "https://reftables.vercel.app/colors/darkturquoise/"
+ },
+ {
+  "name": "darkviolet",
+  "title": "Dark Violet",
+  "hex": "#9400D3",
+  "rgb": [
+   148,
+   0,
+   211
+  ],
+  "hsl": "hsl(282, 100%, 41.4%)",
+  "oklch": "oklch(51.49% 0.2607 309.81)",
+  "url": "https://reftables.vercel.app/colors/darkviolet/"
+ },
+ {
+  "name": "deeppink",
+  "title": "Deep Pink",
+  "hex": "#FF1493",
+  "rgb": [
+   255,
+   20,
+   147
+  ],
+  "hsl": "hsl(328, 100%, 53.9%)",
+  "oklch": "oklch(65.49% 0.2613 356.94)",
+  "url": "https://reftables.vercel.app/colors/deeppink/"
+ },
+ {
+  "name": "deepskyblue",
+  "title": "Deep Sky Blue",
+  "hex": "#00BFFF",
+  "rgb": [
+   0,
+   191,
+   255
+  ],
+  "hsl": "hsl(195, 100%, 50%)",
+  "oklch": "oklch(75.54% 0.1534 231.64)",
+  "url": "https://reftables.vercel.app/colors/deepskyblue/"
+ },
+ {
+  "name": "dimgray",
+  "title": "Dim Gray",
+  "hex": "#696969",
+  "rgb": [
+   105,
+   105,
+   105
+  ],
+  "hsl": "hsl(0, 0%, 41.2%)",
+  "oklch": "oklch(52.08% 0 0)",
+  "url": "https://reftables.vercel.app/colors/dimgray/"
+ },
+ {
+  "name": "dimgrey",
+  "title": "Dim Grey",
+  "hex": "#696969",
+  "rgb": [
+   105,
+   105,
+   105
+  ],
+  "hsl": "hsl(0, 0%, 41.2%)",
+  "oklch": "oklch(52.08% 0 0)",
+  "url": "https://reftables.vercel.app/colors/dimgrey/"
+ },
+ {
+  "name": "dodgerblue",
+  "title": "Dodger Blue",
+  "hex": "#1E90FF",
+  "rgb": [
+   30,
+   144,
+   255
+  ],
+  "hsl": "hsl(210, 100%, 55.9%)",
+  "oklch": "oklch(65.2% 0.1901 253.21)",
+  "url": "https://reftables.vercel.app/colors/dodgerblue/"
+ },
+ {
+  "name": "firebrick",
+  "title": "Firebrick",
+  "hex": "#B22222",
+  "rgb": [
+   178,
+   34,
+   34
+  ],
+  "hsl": "hsl(0, 67.9%, 41.6%)",
+  "oklch": "oklch(49.68% 0.1797 26.81)",
+  "url": "https://reftables.vercel.app/colors/firebrick/"
+ },
+ {
+  "name": "floralwhite",
+  "title": "Floral White",
+  "hex": "#FFFAF0",
+  "rgb": [
+   255,
+   250,
+   240
+  ],
+  "hsl": "hsl(40, 100%, 97.1%)",
+  "oklch": "oklch(98.62% 0.0142 84.58)",
+  "url": "https://reftables.vercel.app/colors/floralwhite/"
+ },
+ {
+  "name": "forestgreen",
+  "title": "Forest Green",
+  "hex": "#228B22",
+  "rgb": [
+   34,
+   139,
+   34
+  ],
+  "hsl": "hsl(120, 60.7%, 33.9%)",
+  "oklch": "oklch(55.78% 0.1688 142.89)",
+  "url": "https://reftables.vercel.app/colors/forestgreen/"
+ },
+ {
+  "name": "fuchsia",
+  "title": "Fuchsia",
+  "hex": "#FF00FF",
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "hsl": "hsl(300, 100%, 50%)",
+  "oklch": "oklch(70.17% 0.3225 328.36)",
+  "url": "https://reftables.vercel.app/colors/fuchsia/"
+ },
+ {
+  "name": "gainsboro",
+  "title": "Gainsboro",
+  "hex": "#DCDCDC",
+  "rgb": [
+   220,
+   220,
+   220
+  ],
+  "hsl": "hsl(0, 0%, 86.3%)",
+  "oklch": "oklch(89.45% 0 0)",
+  "url": "https://reftables.vercel.app/colors/gainsboro/"
+ },
+ {
+  "name": "ghostwhite",
+  "title": "Ghost White",
+  "hex": "#F8F8FF",
+  "rgb": [
+   248,
+   248,
+   255
+  ],
+  "hsl": "hsl(240, 100%, 98.6%)",
+  "oklch": "oklch(98.11% 0.0093 286.23)",
+  "url": "https://reftables.vercel.app/colors/ghostwhite/"
+ },
+ {
+  "name": "gold",
+  "title": "Gold",
+  "hex": "#FFD700",
+  "rgb": [
+   255,
+   215,
+   0
+  ],
+  "hsl": "hsl(51, 100%, 50%)",
+  "oklch": "oklch(88.68% 0.1822 95.33)",
+  "url": "https://reftables.vercel.app/colors/gold/"
+ },
+ {
+  "name": "goldenrod",
+  "title": "Goldenrod",
+  "hex": "#DAA520",
+  "rgb": [
+   218,
+   165,
+   32
+  ],
+  "hsl": "hsl(43, 74.4%, 49%)",
+  "oklch": "oklch(75.16% 0.1469 83.99)",
+  "url": "https://reftables.vercel.app/colors/goldenrod/"
+ },
+ {
+  "name": "gray",
+  "title": "Gray",
+  "hex": "#808080",
+  "rgb": [
+   128,
+   128,
+   128
+  ],
+  "hsl": "hsl(0, 0%, 50.2%)",
+  "oklch": "oklch(59.99% 0 0)",
+  "url": "https://reftables.vercel.app/colors/gray/"
+ },
+ {
+  "name": "green",
+  "title": "Green",
+  "hex": "#008000",
+  "rgb": [
+   0,
+   128,
+   0
+  ],
+  "hsl": "hsl(120, 100%, 25.1%)",
+  "oklch": "oklch(51.98% 0.1769 142.5)",
+  "url": "https://reftables.vercel.app/colors/green/"
+ },
+ {
+  "name": "greenyellow",
+  "title": "Green Yellow",
+  "hex": "#ADFF2F",
+  "rgb": [
+   173,
+   255,
+   47
+  ],
+  "hsl": "hsl(84, 100%, 59.2%)",
+  "oklch": "oklch(91.3% 0.2335 130.02)",
+  "url": "https://reftables.vercel.app/colors/greenyellow/"
+ },
+ {
+  "name": "grey",
+  "title": "Grey",
+  "hex": "#808080",
+  "rgb": [
+   128,
+   128,
+   128
+  ],
+  "hsl": "hsl(0, 0%, 50.2%)",
+  "oklch": "oklch(59.99% 0 0)",
+  "url": "https://reftables.vercel.app/colors/grey/"
+ },
+ {
+  "name": "honeydew",
+  "title": "Honeydew",
+  "hex": "#F0FFF0",
+  "rgb": [
+   240,
+   255,
+   240
+  ],
+  "hsl": "hsl(120, 100%, 97.1%)",
+  "oklch": "oklch(98.48% 0.0252 145.38)",
+  "url": "https://reftables.vercel.app/colors/honeydew/"
+ },
+ {
+  "name": "hotpink",
+  "title": "Hot Pink",
+  "hex": "#FF69B4",
+  "rgb": [
+   255,
+   105,
+   180
+  ],
+  "hsl": "hsl(330, 100%, 70.6%)",
+  "oklch": "oklch(72.83% 0.1971 351.99)",
+  "url": "https://reftables.vercel.app/colors/hotpink/"
+ },
+ {
+  "name": "indianred",
+  "title": "Indian Red",
+  "hex": "#CD5C5C",
+  "rgb": [
+   205,
+   92,
+   92
+  ],
+  "hsl": "hsl(0, 53.1%, 58.2%)",
+  "oklch": "oklch(61.54% 0.1442 22.23)",
+  "url": "https://reftables.vercel.app/colors/indianred/"
+ },
+ {
+  "name": "indigo",
+  "title": "Indigo",
+  "hex": "#4B0082",
+  "rgb": [
+   75,
+   0,
+   130
+  ],
+  "hsl": "hsl(275, 100%, 25.5%)",
+  "oklch": "oklch(33.9% 0.1793 301.68)",
+  "url": "https://reftables.vercel.app/colors/indigo/"
+ },
+ {
+  "name": "ivory",
+  "title": "Ivory",
+  "hex": "#FFFFF0",
+  "rgb": [
+   255,
+   255,
+   240
+  ],
+  "hsl": "hsl(60, 100%, 97.1%)",
+  "oklch": "oklch(99.6% 0.0196 106.75)",
+  "url": "https://reftables.vercel.app/colors/ivory/"
+ },
+ {
+  "name": "khaki",
+  "title": "Khaki",
+  "hex": "#F0E68C",
+  "rgb": [
+   240,
+   230,
+   140
+  ],
+  "hsl": "hsl(54, 76.9%, 74.5%)",
+  "oklch": "oklch(91.35% 0.1119 102.83)",
+  "url": "https://reftables.vercel.app/colors/khaki/"
+ },
+ {
+  "name": "lavender",
+  "title": "Lavender",
+  "hex": "#E6E6FA",
+  "rgb": [
+   230,
+   230,
+   250
+  ],
+  "hsl": "hsl(240, 66.7%, 94.1%)",
+  "oklch": "oklch(93.09% 0.0269 285.86)",
+  "url": "https://reftables.vercel.app/colors/lavender/"
+ },
+ {
+  "name": "lavenderblush",
+  "title": "Lavender Blush",
+  "hex": "#FFF0F5",
+  "rgb": [
+   255,
+   240,
+   245
+  ],
+  "hsl": "hsl(340, 100%, 97.1%)",
+  "oklch": "oklch(96.83% 0.0174 355.1)",
+  "url": "https://reftables.vercel.app/colors/lavenderblush/"
+ },
+ {
+  "name": "lawngreen",
+  "title": "Lawn Green",
+  "hex": "#7CFC00",
+  "rgb": [
+   124,
+   252,
+   0
+  ],
+  "hsl": "hsl(90, 100%, 49.4%)",
+  "oklch": "oklch(88.18% 0.2631 136.17)",
+  "url": "https://reftables.vercel.app/colors/lawngreen/"
+ },
+ {
+  "name": "lemonchiffon",
+  "title": "Lemon Chiffon",
+  "hex": "#FFFACD",
+  "rgb": [
+   255,
+   250,
+   205
+  ],
+  "hsl": "hsl(54, 100%, 90.2%)",
+  "oklch": "oklch(97.78% 0.0582 102.16)",
+  "url": "https://reftables.vercel.app/colors/lemonchiffon/"
+ },
+ {
+  "name": "lightblue",
+  "title": "Light Blue",
+  "hex": "#ADD8E6",
+  "rgb": [
+   173,
+   216,
+   230
+  ],
+  "hsl": "hsl(195, 53.3%, 79%)",
+  "oklch": "oklch(85.62% 0.0489 219.65)",
+  "url": "https://reftables.vercel.app/colors/lightblue/"
+ },
+ {
+  "name": "lightcoral",
+  "title": "Light Coral",
+  "hex": "#F08080",
+  "rgb": [
+   240,
+   128,
+   128
+  ],
+  "hsl": "hsl(0, 78.9%, 72.2%)",
+  "oklch": "oklch(72.46% 0.1377 21.03)",
+  "url": "https://reftables.vercel.app/colors/lightcoral/"
+ },
+ {
+  "name": "lightcyan",
+  "title": "Light Cyan",
+  "hex": "#E0FFFF",
+  "rgb": [
+   224,
+   255,
+   255
+  ],
+  "hsl": "hsl(180, 100%, 93.9%)",
+  "oklch": "oklch(97.79% 0.032 196.64)",
+  "url": "https://reftables.vercel.app/colors/lightcyan/"
+ },
+ {
+  "name": "lightgoldenrodyellow",
+  "title": "Light Goldenrod Yellow",
+  "hex": "#FAFAD2",
+  "rgb": [
+   250,
+   250,
+   210
+  ],
+  "hsl": "hsl(60, 80%, 90.2%)",
+  "oklch": "oklch(97.5% 0.0518 107.32)",
+  "url": "https://reftables.vercel.app/colors/lightgoldenrodyellow/"
+ },
+ {
+  "name": "lightgray",
+  "title": "Light Gray",
+  "hex": "#D3D3D3",
+  "rgb": [
+   211,
+   211,
+   211
+  ],
+  "hsl": "hsl(0, 0%, 82.7%)",
+  "oklch": "oklch(86.69% 0 0)",
+  "url": "https://reftables.vercel.app/colors/lightgray/"
+ },
+ {
+  "name": "lightgreen",
+  "title": "Light Green",
+  "hex": "#90EE90",
+  "rgb": [
+   144,
+   238,
+   144
+  ],
+  "hsl": "hsl(120, 73.4%, 74.9%)",
+  "oklch": "oklch(86.8% 0.1558 144.09)",
+  "url": "https://reftables.vercel.app/colors/lightgreen/"
+ },
+ {
+  "name": "lightgrey",
+  "title": "Light Grey",
+  "hex": "#D3D3D3",
+  "rgb": [
+   211,
+   211,
+   211
+  ],
+  "hsl": "hsl(0, 0%, 82.7%)",
+  "oklch": "oklch(86.69% 0 0)",
+  "url": "https://reftables.vercel.app/colors/lightgrey/"
+ },
+ {
+  "name": "lightpink",
+  "title": "Light Pink",
+  "hex": "#FFB6C1",
+  "rgb": [
+   255,
+   182,
+   193
+  ],
+  "hsl": "hsl(351, 100%, 85.7%)",
+  "oklch": "oklch(84.74% 0.0858 9.09)",
+  "url": "https://reftables.vercel.app/colors/lightpink/"
+ },
+ {
+  "name": "lightsalmon",
+  "title": "Light Salmon",
+  "hex": "#FFA07A",
+  "rgb": [
+   255,
+   160,
+   122
+  ],
+  "hsl": "hsl(17, 100%, 73.9%)",
+  "oklch": "oklch(79.38% 0.1248 42.42)",
+  "url": "https://reftables.vercel.app/colors/lightsalmon/"
+ },
+ {
+  "name": "lightseagreen",
+  "title": "Light Sea Green",
+  "hex": "#20B2AA",
+  "rgb": [
+   32,
+   178,
+   170
+  ],
+  "hsl": "hsl(177, 69.5%, 41.2%)",
+  "oklch": "oklch(69.12% 0.1142 188.96)",
+  "url": "https://reftables.vercel.app/colors/lightseagreen/"
+ },
+ {
+  "name": "lightskyblue",
+  "title": "Light Sky Blue",
+  "hex": "#87CEFA",
+  "rgb": [
+   135,
+   206,
+   250
+  ],
+  "hsl": "hsl(203, 92%, 75.5%)",
+  "oklch": "oklch(82.06% 0.0945 236.75)",
+  "url": "https://reftables.vercel.app/colors/lightskyblue/"
+ },
+ {
+  "name": "lightslategray",
+  "title": "Light Slate Gray",
+  "hex": "#778899",
+  "rgb": [
+   119,
+   136,
+   153
+  ],
+  "hsl": "hsl(210, 14.3%, 53.3%)",
+  "oklch": "oklch(61.9% 0.0325 248.35)",
+  "url": "https://reftables.vercel.app/colors/lightslategray/"
+ },
+ {
+  "name": "lightslategrey",
+  "title": "Light Slate Grey",
+  "hex": "#778899",
+  "rgb": [
+   119,
+   136,
+   153
+  ],
+  "hsl": "hsl(210, 14.3%, 53.3%)",
+  "oklch": "oklch(61.9% 0.0325 248.35)",
+  "url": "https://reftables.vercel.app/colors/lightslategrey/"
+ },
+ {
+  "name": "lightsteelblue",
+  "title": "Light Steel Blue",
+  "hex": "#B0C4DE",
+  "rgb": [
+   176,
+   196,
+   222
+  ],
+  "hsl": "hsl(214, 41.1%, 78%)",
+  "oklch": "oklch(81.36% 0.0428 255.03)",
+  "url": "https://reftables.vercel.app/colors/lightsteelblue/"
+ },
+ {
+  "name": "lightyellow",
+  "title": "Light Yellow",
+  "hex": "#FFFFE0",
+  "rgb": [
+   255,
+   255,
+   224
+  ],
+  "hsl": "hsl(60, 100%, 93.9%)",
+  "oklch": "oklch(99.2% 0.0402 107.11)",
+  "url": "https://reftables.vercel.app/colors/lightyellow/"
+ },
+ {
+  "name": "lime",
+  "title": "Lime",
+  "hex": "#00FF00",
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "hsl": "hsl(120, 100%, 50%)",
+  "oklch": "oklch(86.64% 0.2948 142.5)",
+  "url": "https://reftables.vercel.app/colors/lime/"
+ },
+ {
+  "name": "limegreen",
+  "title": "Lime Green",
+  "hex": "#32CD32",
+  "rgb": [
+   50,
+   205,
+   50
+  ],
+  "hsl": "hsl(120, 60.8%, 50%)",
+  "oklch": "oklch(74.19% 0.2286 142.83)",
+  "url": "https://reftables.vercel.app/colors/limegreen/"
+ },
+ {
+  "name": "linen",
+  "title": "Linen",
+  "hex": "#FAF0E6",
+  "rgb": [
+   250,
+   240,
+   230
+  ],
+  "hsl": "hsl(30, 66.7%, 94.1%)",
+  "oklch": "oklch(96.02% 0.0171 67.62)",
+  "url": "https://reftables.vercel.app/colors/linen/"
+ },
+ {
+  "name": "magenta",
+  "title": "Magenta",
+  "hex": "#FF00FF",
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "hsl": "hsl(300, 100%, 50%)",
+  "oklch": "oklch(70.17% 0.3225 328.36)",
+  "url": "https://reftables.vercel.app/colors/magenta/"
+ },
+ {
+  "name": "maroon",
+  "title": "Maroon",
+  "hex": "#800000",
+  "rgb": [
+   128,
+   0,
+   0
+  ],
+  "hsl": "hsl(0, 100%, 25.1%)",
+  "oklch": "oklch(37.67% 0.1546 29.23)",
+  "url": "https://reftables.vercel.app/colors/maroon/"
+ },
+ {
+  "name": "mediumaquamarine",
+  "title": "Medium Aquamarine",
+  "hex": "#66CDAA",
+  "rgb": [
+   102,
+   205,
+   170
+  ],
+  "hsl": "hsl(160, 50.7%, 60.2%)",
+  "oklch": "oklch(77.67% 0.1098 168.82)",
+  "url": "https://reftables.vercel.app/colors/mediumaquamarine/"
+ },
+ {
+  "name": "mediumblue",
+  "title": "Medium Blue",
+  "hex": "#0000CD",
+  "rgb": [
+   0,
+   0,
+   205
+  ],
+  "hsl": "hsl(240, 100%, 40.2%)",
+  "oklch": "oklch(38.35% 0.2657 264.05)",
+  "url": "https://reftables.vercel.app/colors/mediumblue/"
+ },
+ {
+  "name": "mediumorchid",
+  "title": "Medium Orchid",
+  "hex": "#BA55D3",
+  "rgb": [
+   186,
+   85,
+   211
+  ],
+  "hsl": "hsl(288, 58.9%, 58%)",
+  "oklch": "oklch(62.56% 0.2024 319.23)",
+  "url": "https://reftables.vercel.app/colors/mediumorchid/"
+ },
+ {
+  "name": "mediumpurple",
+  "title": "Medium Purple",
+  "hex": "#9370DB",
+  "rgb": [
+   147,
+   112,
+   219
+  ],
+  "hsl": "hsl(260, 59.8%, 64.9%)",
+  "oklch": "oklch(62.69% 0.158 296.67)",
+  "url": "https://reftables.vercel.app/colors/mediumpurple/"
+ },
+ {
+  "name": "mediumseagreen",
+  "title": "Medium Sea Green",
+  "hex": "#3CB371",
+  "rgb": [
+   60,
+   179,
+   113
+  ],
+  "hsl": "hsl(147, 49.8%, 46.9%)",
+  "oklch": "oklch(68.4% 0.144 155)",
+  "url": "https://reftables.vercel.app/colors/mediumseagreen/"
+ },
+ {
+  "name": "mediumslateblue",
+  "title": "Medium Slate Blue",
+  "hex": "#7B68EE",
+  "rgb": [
+   123,
+   104,
+   238
+  ],
+  "hsl": "hsl(249, 79.8%, 67.1%)",
+  "oklch": "oklch(60.45% 0.1939 285.5)",
+  "url": "https://reftables.vercel.app/colors/mediumslateblue/"
+ },
+ {
+  "name": "mediumspringgreen",
+  "title": "Medium Spring Green",
+  "hex": "#00FA9A",
+  "rgb": [
+   0,
+   250,
+   154
+  ],
+  "hsl": "hsl(157, 100%, 49%)",
+  "oklch": "oklch(86.68% 0.2067 156.9)",
+  "url": "https://reftables.vercel.app/colors/mediumspringgreen/"
+ },
+ {
+  "name": "mediumturquoise",
+  "title": "Medium Turquoise",
+  "hex": "#48D1CC",
+  "rgb": [
+   72,
+   209,
+   204
+  ],
+  "hsl": "hsl(178, 59.8%, 55.1%)",
+  "oklch": "oklch(78.68% 0.1162 191.56)",
+  "url": "https://reftables.vercel.app/colors/mediumturquoise/"
+ },
+ {
+  "name": "mediumvioletred",
+  "title": "Medium Violet Red",
+  "hex": "#C71585",
+  "rgb": [
+   199,
+   21,
+   133
+  ],
+  "hsl": "hsl(322, 80.9%, 43.1%)",
+  "oklch": "oklch(55.34% 0.2217 349.69)",
+  "url": "https://reftables.vercel.app/colors/mediumvioletred/"
+ },
+ {
+  "name": "midnightblue",
+  "title": "Midnight Blue",
+  "hex": "#191970",
+  "rgb": [
+   25,
+   25,
+   112
+  ],
+  "hsl": "hsl(240, 63.5%, 26.9%)",
+  "oklch": "oklch(28.81% 0.1436 272.76)",
+  "url": "https://reftables.vercel.app/colors/midnightblue/"
+ },
+ {
+  "name": "mintcream",
+  "title": "Mint Cream",
+  "hex": "#F5FFFA",
+  "rgb": [
+   245,
+   255,
+   250
+  ],
+  "hsl": "hsl(150, 100%, 98%)",
+  "oklch": "oklch(99.12% 0.0124 164.81)",
+  "url": "https://reftables.vercel.app/colors/mintcream/"
+ },
+ {
+  "name": "mistyrose",
+  "title": "Misty Rose",
+  "hex": "#FFE4E1",
+  "rgb": [
+   255,
+   228,
+   225
+  ],
+  "hsl": "hsl(6, 100%, 94.1%)",
+  "oklch": "oklch(94% 0.0301 25.28)",
+  "url": "https://reftables.vercel.app/colors/mistyrose/"
+ },
+ {
+  "name": "moccasin",
+  "title": "Moccasin",
+  "hex": "#FFE4B5",
+  "rgb": [
+   255,
+   228,
+   181
+  ],
+  "hsl": "hsl(38, 100%, 85.5%)",
+  "oklch": "oklch(92.96% 0.0675 81.38)",
+  "url": "https://reftables.vercel.app/colors/moccasin/"
+ },
+ {
+  "name": "navajowhite",
+  "title": "Navajo White",
+  "hex": "#FFDEAD",
+  "rgb": [
+   255,
+   222,
+   173
+  ],
+  "hsl": "hsl(36, 100%, 83.9%)",
+  "oklch": "oklch(91.64% 0.073 77.44)",
+  "url": "https://reftables.vercel.app/colors/navajowhite/"
+ },
+ {
+  "name": "navy",
+  "title": "Navy",
+  "hex": "#000080",
+  "rgb": [
+   0,
+   0,
+   128
+  ],
+  "hsl": "hsl(240, 100%, 25.1%)",
+  "oklch": "oklch(27.11% 0.1879 264.05)",
+  "url": "https://reftables.vercel.app/colors/navy/"
+ },
+ {
+  "name": "oldlace",
+  "title": "Old Lace",
+  "hex": "#FDF5E6",
+  "rgb": [
+   253,
+   245,
+   230
+  ],
+  "hsl": "hsl(39, 85.2%, 94.7%)",
+  "oklch": "oklch(97.23% 0.0216 83.26)",
+  "url": "https://reftables.vercel.app/colors/oldlace/"
+ },
+ {
+  "name": "olive",
+  "title": "Olive",
+  "hex": "#808000",
+  "rgb": [
+   128,
+   128,
+   0
+  ],
+  "hsl": "hsl(60, 100%, 25.1%)",
+  "oklch": "oklch(58.07% 0.1266 109.77)",
+  "url": "https://reftables.vercel.app/colors/olive/"
+ },
+ {
+  "name": "olivedrab",
+  "title": "Olive Drab",
+  "hex": "#6B8E23",
+  "rgb": [
+   107,
+   142,
+   35
+  ],
+  "hsl": "hsl(80, 60.5%, 34.7%)",
+  "oklch": "oklch(59.95% 0.1374 126.32)",
+  "url": "https://reftables.vercel.app/colors/olivedrab/"
+ },
+ {
+  "name": "orange",
+  "title": "Orange",
+  "hex": "#FFA500",
+  "rgb": [
+   255,
+   165,
+   0
+  ],
+  "hsl": "hsl(39, 100%, 50%)",
+  "oklch": "oklch(79.27% 0.171 70.67)",
+  "url": "https://reftables.vercel.app/colors/orange/"
+ },
+ {
+  "name": "orangered",
+  "title": "Orange Red",
+  "hex": "#FF4500",
+  "rgb": [
+   255,
+   69,
+   0
+  ],
+  "hsl": "hsl(16, 100%, 50%)",
+  "oklch": "oklch(66.02% 0.2294 35.4)",
+  "url": "https://reftables.vercel.app/colors/orangered/"
+ },
+ {
+  "name": "orchid",
+  "title": "Orchid",
+  "hex": "#DA70D6",
+  "rgb": [
+   218,
+   112,
+   214
+  ],
+  "hsl": "hsl(302, 58.9%, 64.7%)",
+  "oklch": "oklch(70.21% 0.1813 328.71)",
+  "url": "https://reftables.vercel.app/colors/orchid/"
+ },
+ {
+  "name": "palegoldenrod",
+  "title": "Pale Goldenrod",
+  "hex": "#EEE8AA",
+  "rgb": [
+   238,
+   232,
+   170
+  ],
+  "hsl": "hsl(55, 66.7%, 80%)",
+  "oklch": "oklch(92.1% 0.0798 103.18)",
+  "url": "https://reftables.vercel.app/colors/palegoldenrod/"
+ },
+ {
+  "name": "palegreen",
+  "title": "Pale Green",
+  "hex": "#98FB98",
+  "rgb": [
+   152,
+   251,
+   152
+  ],
+  "hsl": "hsl(120, 92.5%, 79%)",
+  "oklch": "oklch(90.35% 0.1624 144.09)",
+  "url": "https://reftables.vercel.app/colors/palegreen/"
+ },
+ {
+  "name": "paleturquoise",
+  "title": "Pale Turquoise",
+  "hex": "#AFEEEE",
+  "rgb": [
+   175,
+   238,
+   238
+  ],
+  "hsl": "hsl(180, 64.9%, 81%)",
+  "oklch": "oklch(90.69% 0.0632 196.09)",
+  "url": "https://reftables.vercel.app/colors/paleturquoise/"
+ },
+ {
+  "name": "palevioletred",
+  "title": "Pale Violet Red",
+  "hex": "#DB7093",
+  "rgb": [
+   219,
+   112,
+   147
+  ],
+  "hsl": "hsl(340, 59.8%, 64.9%)",
+  "oklch": "oklch(67.79% 0.1382 0.68)",
+  "url": "https://reftables.vercel.app/colors/palevioletred/"
+ },
+ {
+  "name": "papayawhip",
+  "title": "Papaya Whip",
+  "hex": "#FFEFD5",
+  "rgb": [
+   255,
+   239,
+   213
+  ],
+  "hsl": "hsl(37, 100%, 91.8%)",
+  "oklch": "oklch(95.81% 0.0383 80.03)",
+  "url": "https://reftables.vercel.app/colors/papayawhip/"
+ },
+ {
+  "name": "peachpuff",
+  "title": "Peach Puff",
+  "hex": "#FFDAB9",
+  "rgb": [
+   255,
+   218,
+   185
+  ],
+  "hsl": "hsl(28, 100%, 86.3%)",
+  "oklch": "oklch(91.13% 0.06 63.7)",
+  "url": "https://reftables.vercel.app/colors/peachpuff/"
+ },
+ {
+  "name": "peru",
+  "title": "Peru",
+  "hex": "#CD853F",
+  "rgb": [
+   205,
+   133,
+   63
+  ],
+  "hsl": "hsl(30, 58.7%, 52.5%)",
+  "oklch": "oklch(67.82% 0.1227 62.18)",
+  "url": "https://reftables.vercel.app/colors/peru/"
+ },
+ {
+  "name": "pink",
+  "title": "Pink",
+  "hex": "#FFC0CB",
+  "rgb": [
+   255,
+   192,
+   203
+  ],
+  "hsl": "hsl(350, 100%, 87.6%)",
+  "oklch": "oklch(86.77% 0.0735 7.09)",
+  "url": "https://reftables.vercel.app/colors/pink/"
+ },
+ {
+  "name": "plum",
+  "title": "Plum",
+  "hex": "#DDA0DD",
+  "rgb": [
+   221,
+   160,
+   221
+  ],
+  "hsl": "hsl(300, 47.3%, 74.7%)",
+  "oklch": "oklch(78.33% 0.1078 326.54)",
+  "url": "https://reftables.vercel.app/colors/plum/"
+ },
+ {
+  "name": "powderblue",
+  "title": "Powder Blue",
+  "hex": "#B0E0E6",
+  "rgb": [
+   176,
+   224,
+   230
+  ],
+  "hsl": "hsl(187, 51.9%, 79.6%)",
+  "oklch": "oklch(87.51% 0.0502 205.73)",
+  "url": "https://reftables.vercel.app/colors/powderblue/"
+ },
+ {
+  "name": "purple",
+  "title": "Purple",
+  "hex": "#800080",
+  "rgb": [
+   128,
+   0,
+   128
+  ],
+  "hsl": "hsl(300, 100%, 25.1%)",
+  "oklch": "oklch(42.09% 0.1935 328.36)",
+  "url": "https://reftables.vercel.app/colors/purple/"
+ },
+ {
+  "name": "rebeccapurple",
+  "title": "Rebecca Purple",
+  "hex": "#663399",
+  "rgb": [
+   102,
+   51,
+   153
+  ],
+  "hsl": "hsl(270, 50%, 40%)",
+  "oklch": "oklch(44.03% 0.1603 303.37)",
+  "url": "https://reftables.vercel.app/colors/rebeccapurple/"
+ },
+ {
+  "name": "red",
+  "title": "Red",
+  "hex": "#FF0000",
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "hsl": "hsl(0, 100%, 50%)",
+  "oklch": "oklch(62.8% 0.2577 29.23)",
+  "url": "https://reftables.vercel.app/colors/red/"
+ },
+ {
+  "name": "rosybrown",
+  "title": "Rosy Brown",
+  "hex": "#BC8F8F",
+  "rgb": [
+   188,
+   143,
+   143
+  ],
+  "hsl": "hsl(0, 25.1%, 64.9%)",
+  "oklch": "oklch(69.27% 0.0548 18.57)",
+  "url": "https://reftables.vercel.app/colors/rosybrown/"
+ },
+ {
+  "name": "royalblue",
+  "title": "Royal Blue",
+  "hex": "#4169E1",
+  "rgb": [
+   65,
+   105,
+   225
+  ],
+  "hsl": "hsl(225, 72.7%, 56.9%)",
+  "oklch": "oklch(55.98% 0.1882 266.4)",
+  "url": "https://reftables.vercel.app/colors/royalblue/"
+ },
+ {
+  "name": "saddlebrown",
+  "title": "Saddle Brown",
+  "hex": "#8B4513",
+  "rgb": [
+   139,
+   69,
+   19
+  ],
+  "hsl": "hsl(25, 75.9%, 31%)",
+  "oklch": "oklch(47.08% 0.1121 50.85)",
+  "url": "https://reftables.vercel.app/colors/saddlebrown/"
+ },
+ {
+  "name": "salmon",
+  "title": "Salmon",
+  "hex": "#FA8072",
+  "rgb": [
+   250,
+   128,
+   114
+  ],
+  "hsl": "hsl(6, 93.2%, 71.4%)",
+  "oklch": "oklch(73.5% 0.1515 28.06)",
+  "url": "https://reftables.vercel.app/colors/salmon/"
+ },
+ {
+  "name": "sandybrown",
+  "title": "Sandy Brown",
+  "hex": "#F4A460",
+  "rgb": [
+   244,
+   164,
+   96
+  ],
+  "hsl": "hsl(28, 87.1%, 66.7%)",
+  "oklch": "oklch(78.4% 0.1269 59.71)",
+  "url": "https://reftables.vercel.app/colors/sandybrown/"
+ },
+ {
+  "name": "seagreen",
+  "title": "Sea Green",
+  "hex": "#2E8B57",
+  "rgb": [
+   46,
+   139,
+   87
+  ],
+  "hsl": "hsl(146, 50.3%, 36.3%)",
+  "oklch": "oklch(56.85% 0.1187 154.95)",
+  "url": "https://reftables.vercel.app/colors/seagreen/"
+ },
+ {
+  "name": "seashell",
+  "title": "Seashell",
+  "hex": "#FFF5EE",
+  "rgb": [
+   255,
+   245,
+   238
+  ],
+  "hsl": "hsl(25, 100%, 96.7%)",
+  "oklch": "oklch(97.6% 0.0143 57.59)",
+  "url": "https://reftables.vercel.app/colors/seashell/"
+ },
+ {
+  "name": "sienna",
+  "title": "Sienna",
+  "hex": "#A0522D",
+  "rgb": [
+   160,
+   82,
+   45
+  ],
+  "hsl": "hsl(19, 56.1%, 40.2%)",
+  "oklch": "oklch(52.65% 0.1151 44.6)",
+  "url": "https://reftables.vercel.app/colors/sienna/"
+ },
+ {
+  "name": "silver",
+  "title": "Silver",
+  "hex": "#C0C0C0",
+  "rgb": [
+   192,
+   192,
+   192
+  ],
+  "hsl": "hsl(0, 0%, 75.3%)",
+  "oklch": "oklch(80.78% 0 0)",
+  "url": "https://reftables.vercel.app/colors/silver/"
+ },
+ {
+  "name": "skyblue",
+  "title": "Sky Blue",
+  "hex": "#87CEEB",
+  "rgb": [
+   135,
+   206,
+   235
+  ],
+  "hsl": "hsl(197, 71.4%, 72.5%)",
+  "oklch": "oklch(81.48% 0.0819 225.75)",
+  "url": "https://reftables.vercel.app/colors/skyblue/"
+ },
+ {
+  "name": "slateblue",
+  "title": "Slate Blue",
+  "hex": "#6A5ACD",
+  "rgb": [
+   106,
+   90,
+   205
+  ],
+  "hsl": "hsl(248, 53.5%, 57.8%)",
+  "oklch": "oklch(54.36% 0.1712 285.54)",
+  "url": "https://reftables.vercel.app/colors/slateblue/"
+ },
+ {
+  "name": "slategray",
+  "title": "Slate Gray",
+  "hex": "#708090",
+  "rgb": [
+   112,
+   128,
+   144
+  ],
+  "hsl": "hsl(210, 12.6%, 50.2%)",
+  "oklch": "oklch(59.25% 0.0309 248.35)",
+  "url": "https://reftables.vercel.app/colors/slategray/"
+ },
+ {
+  "name": "slategrey",
+  "title": "Slate Grey",
+  "hex": "#708090",
+  "rgb": [
+   112,
+   128,
+   144
+  ],
+  "hsl": "hsl(210, 12.6%, 50.2%)",
+  "oklch": "oklch(59.25% 0.0309 248.35)",
+  "url": "https://reftables.vercel.app/colors/slategrey/"
+ },
+ {
+  "name": "snow",
+  "title": "Snow",
+  "hex": "#FFFAFA",
+  "rgb": [
+   255,
+   250,
+   250
+  ],
+  "hsl": "hsl(0, 100%, 99%)",
+  "oklch": "oklch(98.89% 0.0053 17.25)",
+  "url": "https://reftables.vercel.app/colors/snow/"
+ },
+ {
+  "name": "springgreen",
+  "title": "Spring Green",
+  "hex": "#00FF7F",
+  "rgb": [
+   0,
+   255,
+   127
+  ],
+  "hsl": "hsl(150, 100%, 50%)",
+  "oklch": "oklch(87.49% 0.2353 151.02)",
+  "url": "https://reftables.vercel.app/colors/springgreen/"
+ },
+ {
+  "name": "steelblue",
+  "title": "Steel Blue",
+  "hex": "#4682B4",
+  "rgb": [
+   70,
+   130,
+   180
+  ],
+  "hsl": "hsl(207, 44%, 49%)",
+  "oklch": "oklch(58.8% 0.0993 245.74)",
+  "url": "https://reftables.vercel.app/colors/steelblue/"
+ },
+ {
+  "name": "tan",
+  "title": "Tan",
+  "hex": "#D2B48C",
+  "rgb": [
+   210,
+   180,
+   140
+  ],
+  "hsl": "hsl(34, 43.7%, 68.6%)",
+  "oklch": "oklch(78.62% 0.0638 74.62)",
+  "url": "https://reftables.vercel.app/colors/tan/"
+ },
+ {
+  "name": "teal",
+  "title": "Teal",
+  "hex": "#008080",
+  "rgb": [
+   0,
+   128,
+   128
+  ],
+  "hsl": "hsl(180, 100%, 25.1%)",
+  "oklch": "oklch(54.31% 0.0927 194.77)",
+  "url": "https://reftables.vercel.app/colors/teal/"
+ },
+ {
+  "name": "thistle",
+  "title": "Thistle",
+  "hex": "#D8BFD8",
+  "rgb": [
+   216,
+   191,
+   216
+  ],
+  "hsl": "hsl(300, 24.3%, 79.8%)",
+  "oklch": "oklch(83.33% 0.0439 325.96)",
+  "url": "https://reftables.vercel.app/colors/thistle/"
+ },
+ {
+  "name": "tomato",
+  "title": "Tomato",
+  "hex": "#FF6347",
+  "rgb": [
+   255,
+   99,
+   71
+  ],
+  "hsl": "hsl(9, 100%, 63.9%)",
+  "oklch": "oklch(69.62% 0.1955 32.32)",
+  "url": "https://reftables.vercel.app/colors/tomato/"
+ },
+ {
+  "name": "turquoise",
+  "title": "Turquoise",
+  "hex": "#40E0D0",
+  "rgb": [
+   64,
+   224,
+   208
+  ],
+  "hsl": "hsl(174, 72.1%, 56.5%)",
+  "oklch": "oklch(82.23% 0.1307 185.09)",
+  "url": "https://reftables.vercel.app/colors/turquoise/"
+ },
+ {
+  "name": "violet",
+  "title": "Violet",
+  "hex": "#EE82EE",
+  "rgb": [
+   238,
+   130,
+   238
+  ],
+  "hsl": "hsl(300, 76.1%, 72.2%)",
+  "oklch": "oklch(76.19% 0.1861 327.21)",
+  "url": "https://reftables.vercel.app/colors/violet/"
+ },
+ {
+  "name": "wheat",
+  "title": "Wheat",
+  "hex": "#F5DEB3",
+  "rgb": [
+   245,
+   222,
+   179
+  ],
+  "hsl": "hsl(39, 76.7%, 83.1%)",
+  "oklch": "oklch(90.88% 0.0615 83.03)",
+  "url": "https://reftables.vercel.app/colors/wheat/"
+ },
+ {
+  "name": "white",
+  "title": "White",
+  "hex": "#FFFFFF",
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "hsl": "hsl(0, 0%, 100%)",
+  "oklch": "oklch(100% 0 0)",
+  "url": "https://reftables.vercel.app/colors/white/"
+ },
+ {
+  "name": "whitesmoke",
+  "title": "White Smoke",
+  "hex": "#F5F5F5",
+  "rgb": [
+   245,
+   245,
+   245
+  ],
+  "hsl": "hsl(0, 0%, 96.1%)",
+  "oklch": "oklch(97.02% 0 0)",
+  "url": "https://reftables.vercel.app/colors/whitesmoke/"
+ },
+ {
+  "name": "yellow",
+  "title": "Yellow",
+  "hex": "#FFFF00",
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "hsl": "hsl(60, 100%, 50%)",
+  "oklch": "oklch(96.8% 0.211 109.77)",
+  "url": "https://reftables.vercel.app/colors/yellow/"
+ },
+ {
+  "name": "yellowgreen",
+  "title": "Yellow Green",
+  "hex": "#9ACD32",
+  "rgb": [
+   154,
+   205,
+   50
+  ],
+  "hsl": "hsl(80, 60.8%, 50%)",
+  "oklch": "oklch(78.49% 0.1837 126.64)",
+  "url": "https://reftables.vercel.app/colors/yellowgreen/"
+ }
+]

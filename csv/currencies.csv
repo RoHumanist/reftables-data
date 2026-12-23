@@ -1,0 +1,154 @@
+code,numeric,name,symbol,decimal_places,countries
+AED,784,United Arab Emirates Dirham,,2,AE
+AFN,971,Afghan Afghani,,0,AF
+ALL,8,Albanian Lek,,0,AL
+AMD,51,Armenian Dram,,2,AM
+AOA,973,Angolan Kwanza,,2,AO
+ARS,32,Argentine Peso,,2,AR
+AUD,36,Australian Dollar,A$,2,AU CC CX HM KI NF NR TV
+AWG,533,Aruban Florin,,2,AW
+AZN,944,Azerbaijani Manat,,2,AZ
+BAM,977,Bosnia-Herzegovina Convertible Mark,,2,BA
+BBD,52,Barbadian Dollar,,2,BB
+BDT,50,Bangladeshi Taka,,2,BD
+BHD,48,Bahraini Dinar,,3,BH
+BIF,108,Burundian Franc,,0,BI
+BMD,60,Bermudan Dollar,,2,BM
+BND,96,Brunei Dollar,,2,BN
+BOB,68,Bolivian Boliviano,,2,BO
+BRL,986,Brazilian Real,R$,2,BR
+BSD,44,Bahamian Dollar,,2,BS
+BTN,64,Bhutanese Ngultrum,,2,BT
+BWP,72,Botswanan Pula,,2,BW
+BYN,,Belarusian Ruble,,2,BY
+BZD,84,Belize Dollar,,2,BZ
+CAD,124,Canadian Dollar,CA$,2,CA
+CDF,976,Congolese Franc,,2,CD
+CHF,756,Swiss Franc,,2,CH LI
+CLP,152,Chilean Peso,,0,CL
+CNY,156,Chinese Yuan,CN¥,2,CN
+COP,170,Colombian Peso,,0,CO
+CRC,188,Costa Rican Colón,,2,CR
+CUP,192,Cuban Peso,,2,CU
+CVE,132,Cape Verdean Escudo,,2,CV
+CZK,203,Czech Koruna,,2,CZ
+DJF,262,Djiboutian Franc,,0,DJ
+DKK,208,Danish Krone,,2,DK FO GL
+DOP,214,Dominican Peso,,2,DO
+DZD,12,Algerian Dinar,,2,DZ
+EGP,818,Egyptian Pound,,2,EG
+ERN,232,Eritrean Nakfa,,2,ER
+ETB,230,Ethiopian Birr,,2,ET
+EUR,978,Euro,€,2,AD AT AX BE BG BL CY DE EE ES FI FR GF GP GR HR IE IT LT LU LV MC ME MF MQ MT NL PM PT RE SI SK SM TF VA YT
+FJD,242,Fijian Dollar,,2,FJ
+FKP,238,Falkland Islands Pound,,2,FK
+GBP,826,British Pound,£,2,GB GG GS IM JE
+GEL,981,Georgian Lari,,2,GE
+GHS,936,Ghanaian Cedi,,2,GH
+GIP,292,Gibraltar Pound,,2,GI
+GMD,270,Gambian Dalasi,,2,GM
+GNF,324,Guinean Franc,,0,GN
+GTQ,320,Guatemalan Quetzal,,2,GT
+GYD,328,Guyanaese Dollar,,2,GY
+HKD,344,Hong Kong Dollar,HK$,2,HK
+HNL,340,Honduran Lempira,,2,HN
+HTG,332,Haitian Gourde,,2,HT
+HUF,348,Hungarian Forint,,0,HU
+IDR,360,Indonesian Rupiah,,0,ID
+ILS,376,Israeli New Shekel,₪,2,IL PS
+INR,356,Indian Rupee,₹,2,BT IN
+IQD,368,Iraqi Dinar,,0,IQ
+IRR,364,Iranian Rial,,0,IR
+ISK,352,Icelandic Króna,,0,IS
+JMD,388,Jamaican Dollar,,2,JM
+JOD,400,Jordanian Dinar,,3,JO PS
+JPY,392,Japanese Yen,¥,0,JP
+KES,404,Kenyan Shilling,,2,KE
+KGS,417,Kyrgyz Som,,2,KG
+KHR,116,Cambodian Riel,,2,KH
+KMF,174,Comorian Franc,,0,KM
+KPW,408,North Korean Won,,0,KP
+KRW,410,South Korean Won,₩,0,KR
+KWD,414,Kuwaiti Dinar,,3,KW
+KYD,136,Cayman Islands Dollar,,2,KY
+KZT,398,Kazakhstani Tenge,,2,KZ
+LAK,418,Laotian Kip,,0,LA
+LBP,422,Lebanese Pound,,0,LB
+LKR,144,Sri Lankan Rupee,,2,LK
+LRD,430,Liberian Dollar,,2,LR
+LSL,426,Lesotho Loti,,2,LS
+LYD,434,Libyan Dinar,,3,LY
+MAD,504,Moroccan Dirham,,2,EH MA
+MDL,498,Moldovan Leu,,2,MD
+MGA,969,Malagasy Ariary,,0,MG
+MKD,807,Macedonian Denar,,2,MK
+MMK,104,Myanmar Kyat,,0,MM
+MNT,496,Mongolian Tugrik,,2,MN
+MOP,446,Macanese Pataca,,2,MO
+MRU,929,Mauritanian Ouguiya,,2,MR
+MUR,480,Mauritian Rupee,,2,MU
+MVR,462,Maldivian Rufiyaa,,2,MV
+MWK,454,Malawian Kwacha,,2,MW
+MXN,484,Mexican Peso,MX$,2,MX
+MYR,458,Malaysian Ringgit,,2,MY
+MZN,943,Mozambican Metical,,2,MZ
+NAD,516,Namibian Dollar,,2,NA
+NGN,566,Nigerian Naira,,2,NG
+NIO,558,Nicaraguan Córdoba,,2,NI
+NOK,578,Norwegian Krone,,2,BV NO SJ
+NPR,524,Nepalese Rupee,,2,NP
+NZD,554,New Zealand Dollar,NZ$,2,CK NU NZ PN TK
+OMR,512,Omani Rial,,3,OM
+PAB,590,Panamanian Balboa,,2,PA
+PEN,604,Peruvian Sol,,2,PE
+PGK,598,Papua New Guinean Kina,,2,PG
+PHP,608,Philippine Peso,₱,2,PH
+PKR,586,Pakistani Rupee,,2,PK
+PLN,985,Polish Zloty,,2,PL
+PYG,600,Paraguayan Guarani,,0,PY
+QAR,634,Qatari Riyal,,2,QA
+RON,946,Romanian Leu,,2,RO
+RSD,941,Serbian Dinar,,2,RS
+RUB,643,Russian Ruble,,2,RU
+RWF,646,Rwandan Franc,,0,RW
+SAR,682,Saudi Riyal,,2,SA
+SBD,90,Solomon Islands Dollar,,2,SB
+SCR,690,Seychellois Rupee,,2,SC
+SDG,938,Sudanese Pound,,2,SD
+SEK,752,Swedish Krona,,2,SE
+SGD,702,Singapore Dollar,,2,SG
+SHP,654,St. Helena Pound,,2,SH
+SLE,,Sierra Leonean Leone,,2,SL
+SOS,706,Somali Shilling,,0,SO
+SRD,968,Surinamese Dollar,,2,SR
+SSP,728,South Sudanese Pound,,2,SS
+STN,930,São Tomé & Príncipe Dobra,,2,ST
+SYP,760,Syrian Pound,,0,SY
+SZL,748,Swazi Lilangeni,,2,SZ
+THB,764,Thai Baht,,2,TH
+TJS,972,Tajikistani Somoni,,2,TJ
+TMT,934,Turkmenistani Manat,,2,TM
+TND,788,Tunisian Dinar,,3,TN
+TOP,776,Tongan Paʻanga,,2,TO
+TRY,949,Turkish Lira,,2,TR
+TTD,780,Trinidad & Tobago Dollar,,2,TT
+TWD,901,New Taiwan Dollar,NT$,2,TW
+TZS,834,Tanzanian Shilling,,2,TZ
+UAH,980,Ukrainian Hryvnia,,2,UA
+UGX,800,Ugandan Shilling,,0,UG
+USD,840,US Dollar,$,2,AS BQ EC FM GU HT IO MH MP PA PR PW SV TC TL UM US VG VI ZW
+UYU,858,Uruguayan Peso,,2,UY
+UZS,860,Uzbekistani Som,,2,UZ
+VES,928,Venezuelan Bolívar,,2,VE
+VND,704,Vietnamese Dong,₫,0,VN
+VUV,548,Vanuatu Vatu,,0,VU
+WST,882,Samoan Tala,,2,WS
+XAF,950,Central African CFA Franc,FCFA,0,CF CG CM GA GQ TD
+XCD,951,East Caribbean Dollar,EC$,2,AG AI DM GD KN LC MS VC
+XCG,,Caribbean guilder,Cg.,2,CW SX
+XOF,952,West African CFA Franc,F CFA,0,BF BJ CI GW ML NE SN TG
+XPF,953,CFP Franc,CFPF,0,NC PF WF
+YER,886,Yemeni Rial,,0,YE
+ZAR,710,South African Rand,,2,LS NA ZA
+ZMW,967,Zambian Kwacha,,2,ZM
+ZWG,,Zimbabwean Gold,,2,ZW

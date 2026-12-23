@@ -1,0 +1,313 @@
+id,countries,utc_offsets_minutes_in_2027,abbreviations,changes_clock
+Europe/Andorra,AD,60 120,CET CEST,yes
+Asia/Dubai,AE OM RE SC TF,240,,no
+Asia/Kabul,AF,270,,no
+Europe/Tirane,AL,60 120,CET CEST,yes
+Asia/Yerevan,AM,240,,no
+Antarctica/Casey,AQ,480,,no
+Antarctica/Davis,AQ,420,,no
+Antarctica/Mawson,AQ,300,,no
+Antarctica/Palmer,AQ,-180,,no
+Antarctica/Rothera,AQ,-180,,no
+Antarctica/Troll,AQ,0 120,,yes
+Antarctica/Vostok,AQ,300,,no
+America/Argentina/Buenos_Aires,AR,-180,,no
+America/Argentina/Cordoba,AR,-180,,no
+America/Argentina/Salta,AR,-180,,no
+America/Argentina/Jujuy,AR,-180,,no
+America/Argentina/Tucuman,AR,-180,,no
+America/Argentina/Catamarca,AR,-180,,no
+America/Argentina/La_Rioja,AR,-180,,no
+America/Argentina/San_Juan,AR,-180,,no
+America/Argentina/Mendoza,AR,-180,,no
+America/Argentina/San_Luis,AR,-180,,no
+America/Argentina/Rio_Gallegos,AR,-180,,no
+America/Argentina/Ushuaia,AR,-180,,no
+Pacific/Pago_Pago,AS UM,-660,SST,no
+Europe/Vienna,AT,60 120,CET CEST,yes
+Australia/Lord_Howe,AU,660 630,,yes
+Antarctica/Macquarie,AU,660 600,AEDT AEST,yes
+Australia/Hobart,AU,660 600,AEDT AEST,yes
+Australia/Melbourne,AU,660 600,AEDT AEST,yes
+Australia/Sydney,AU,660 600,AEDT AEST,yes
+Australia/Broken_Hill,AU,630 570,ACDT ACST,yes
+Australia/Brisbane,AU,600,AEST,no
+Australia/Lindeman,AU,600,AEST,no
+Australia/Adelaide,AU,630 570,ACDT ACST,yes
+Australia/Darwin,AU,570,ACST,no
+Australia/Perth,AU,480,AWST,no
+Australia/Eucla,AU,525,,no
+Asia/Baku,AZ,240,,no
+America/Barbados,BB,-240,AST,no
+Asia/Dhaka,BD,360,,no
+Europe/Brussels,BE LU NL,60 120,CET CEST,yes
+Europe/Sofia,BG,120 180,EET EEST,yes
+Atlantic/Bermuda,BM,-240 -180,AST ADT,yes
+America/La_Paz,BO,-240,,no
+America/Noronha,BR,-120,,no
+America/Belem,BR,-180,,no
+America/Fortaleza,BR,-180,,no
+America/Recife,BR,-180,,no
+America/Araguaina,BR,-180,,no
+America/Maceio,BR,-180,,no
+America/Bahia,BR,-180,,no
+America/Sao_Paulo,BR,-180,,no
+America/Campo_Grande,BR,-240,,no
+America/Cuiaba,BR,-240,,no
+America/Santarem,BR,-180,,no
+America/Porto_Velho,BR,-240,,no
+America/Boa_Vista,BR,-240,,no
+America/Manaus,BR,-240,,no
+America/Eirunepe,BR,-300,,no
+America/Rio_Branco,BR,-300,,no
+Asia/Thimphu,BT,360,,no
+Europe/Minsk,BY,180,,no
+America/Belize,BZ,-360,CST,no
+America/St_Johns,CA,-210 -150,NST NDT,yes
+America/Halifax,CA,-240 -180,AST ADT,yes
+America/Glace_Bay,CA,-240 -180,AST ADT,yes
+America/Moncton,CA,-240 -180,AST ADT,yes
+America/Goose_Bay,CA,-240 -180,AST ADT,yes
+America/Toronto,CA BS,-300 -240,EST EDT,yes
+America/Iqaluit,CA,-300 -240,EST EDT,yes
+America/Winnipeg,CA,-300,EST,no
+America/Resolute,CA,-360 -300,CST CDT,yes
+America/Rankin_Inlet,CA,-360 -300,CST CDT,yes
+America/Regina,CA,-360,CST,no
+America/Swift_Current,CA,-360,CST,no
+America/Edmonton,CA,-360,CST,no
+America/Cambridge_Bay,CA,-420 -360,MST MDT,yes
+America/Inuvik,CA,-360,CST,no
+America/Vancouver,CA,-420,MST,no
+America/Dawson_Creek,CA,-420,MST,no
+America/Fort_Nelson,CA,-420,MST,no
+America/Whitehorse,CA,-420,MST,no
+America/Dawson,CA,-420,MST,no
+Europe/Zurich,CH DE LI,60 120,CET CEST,yes
+Africa/Abidjan,CI BF GH GM GN IS ML MR SH SL SN TG,0,GMT,no
+Pacific/Rarotonga,CK,-600,,no
+America/Santiago,CL,-180 -240,,yes
+America/Coyhaique,CL,-180,,no
+America/Punta_Arenas,CL,-180,,no
+Pacific/Easter,CL,-300 -360,,yes
+Asia/Shanghai,CN,480,CST,no
+Asia/Urumqi,CN,360,,no
+America/Bogota,CO,-300,,no
+America/Costa_Rica,CR,-360,CST,no
+America/Havana,CU,-240 -300,CDT CST,yes
+Atlantic/Cape_Verde,CV,-60,,no
+Asia/Nicosia,CY,120 180,EET EEST,yes
+Asia/Famagusta,CY,120 180,EET EEST,yes
+Europe/Prague,CZ SK,60 120,CET CEST,yes
+Europe/Berlin,DE DK NO SE SJ,60 120,CET CEST,yes
+America/Santo_Domingo,DO,-240,AST,no
+Africa/Algiers,DZ,60,CET,no
+America/Guayaquil,EC,-300,,no
+Pacific/Galapagos,EC,-360,,no
+Europe/Tallinn,EE,120 180,EET EEST,yes
+Africa/Cairo,EG,120 180,EET EEST,yes
+Africa/El_Aaiun,EH,0,,no
+Europe/Madrid,ES,60 120,CET CEST,yes
+Africa/Ceuta,ES,60 120,CET CEST,yes
+Atlantic/Canary,ES,0 60,WET WEST,yes
+Europe/Helsinki,FI AX,120 180,EET EEST,yes
+Pacific/Fiji,FJ,720,,no
+Atlantic/Stanley,FK,-180,,no
+Pacific/Kosrae,FM,660,,no
+Atlantic/Faroe,FO,0 60,WET WEST,yes
+Europe/Paris,FR MC,60 120,CET CEST,yes
+Europe/London,GB GG IM JE,0 60,GMT BST,yes
+Asia/Tbilisi,GE,240,,no
+America/Cayenne,GF,-180,,no
+Europe/Gibraltar,GI,60 120,CET CEST,yes
+America/Nuuk,GL,-120 -60,,yes
+America/Danmarkshavn,GL,0,GMT,no
+America/Scoresbysund,GL,-120 -60,,yes
+America/Thule,GL,-240 -180,AST ADT,yes
+Europe/Athens,GR,120 180,EET EEST,yes
+Atlantic/South_Georgia,GS,-120,,no
+America/Guatemala,GT,-360,CST,no
+Pacific/Guam,GU MP,600,,no
+Africa/Bissau,GW,0,GMT,no
+America/Guyana,GY,-240,,no
+Asia/Hong_Kong,HK,480,HKT,no
+America/Tegucigalpa,HN,-360,CST,no
+America/Port-au-Prince,HT,-300 -240,EST EDT,yes
+Europe/Budapest,HU,60 120,CET CEST,yes
+Asia/Jakarta,ID,420,WIB,no
+Asia/Pontianak,ID,420,WIB,no
+Asia/Makassar,ID,480,WITA,no
+Asia/Jayapura,ID,540,WIT,no
+Europe/Dublin,IE,0 60,GMT IST,yes
+Asia/Jerusalem,IL,120 180,IST IDT,yes
+Asia/Kolkata,IN,330,IST,no
+Indian/Chagos,IO,360,,no
+Asia/Baghdad,IQ,180,,no
+Asia/Tehran,IR,210,,no
+Europe/Rome,IT SM VA,60 120,CET CEST,yes
+America/Jamaica,JM,-300,EST,no
+Asia/Amman,JO,180,,no
+Asia/Tokyo,JP AU,540,JST,no
+Africa/Nairobi,KE DJ ER ET KM MG SO TZ UG YT,180,EAT,no
+Asia/Bishkek,KG,360,,no
+Pacific/Tarawa,KI MH TV UM WF,720,,no
+Pacific/Kanton,KI,780,,no
+Pacific/Kiritimati,KI,840,,no
+Asia/Pyongyang,KP,540,KST,no
+Asia/Seoul,KR,540,KST,no
+Asia/Almaty,KZ,300,,no
+Asia/Qyzylorda,KZ,300,,no
+Asia/Qostanay,KZ,300,,no
+Asia/Aqtobe,KZ,300,,no
+Asia/Aqtau,KZ,300,,no
+Asia/Atyrau,KZ,300,,no
+Asia/Oral,KZ,300,,no
+Asia/Beirut,LB,120 180,EET EEST,yes
+Asia/Colombo,LK,330,,no
+Africa/Monrovia,LR,0,GMT,no
+Europe/Vilnius,LT,120 180,EET EEST,yes
+Europe/Riga,LV,120 180,EET EEST,yes
+Africa/Tripoli,LY,120,EET,no
+Africa/Casablanca,MA,0,,no
+Europe/Chisinau,MD,120 180,EET EEST,yes
+Pacific/Kwajalein,MH,720,,no
+Asia/Yangon,MM CC,390,,no
+Asia/Ulaanbaatar,MN,480,,no
+Asia/Hovd,MN,420,,no
+Asia/Macau,MO,480,CST,no
+America/Martinique,MQ,-240,AST,no
+Europe/Malta,MT,60 120,CET CEST,yes
+Indian/Mauritius,MU,240,,no
+Indian/Maldives,MV TF,300,,no
+America/Mexico_City,MX,-360,CST,no
+America/Cancun,MX,-300,EST,no
+America/Merida,MX,-360,CST,no
+America/Monterrey,MX,-360,CST,no
+America/Matamoros,MX,-360 -300,CST CDT,yes
+America/Chihuahua,MX,-360,CST,no
+America/Ciudad_Juarez,MX,-420 -360,MST MDT,yes
+America/Ojinaga,MX,-360 -300,CST CDT,yes
+America/Mazatlan,MX,-420,MST,no
+America/Bahia_Banderas,MX,-360,CST,no
+America/Hermosillo,MX,-420,MST,no
+America/Tijuana,MX,-480 -420,PST PDT,yes
+Asia/Kuching,MY BN,480,,no
+Africa/Maputo,MZ BI BW CD MW RW ZM ZW,120,CAT,no
+Africa/Windhoek,NA,120,CAT,no
+Pacific/Noumea,NC,660,,no
+Pacific/Norfolk,NF,720 660,,yes
+Africa/Lagos,NG AO BJ CD CF CG CM GA GQ NE,60,WAT,no
+America/Managua,NI,-360,CST,no
+Asia/Kathmandu,NP,345,,no
+Pacific/Nauru,NR,720,,no
+Pacific/Niue,NU,-660,,no
+Pacific/Auckland,NZ AQ,780 720,NZDT NZST,yes
+Pacific/Chatham,NZ,825 765,,yes
+America/Panama,PA CA KY,-300,EST,no
+America/Lima,PE,-300,,no
+Pacific/Tahiti,PF,-600,,no
+Pacific/Marquesas,PF,-570,,no
+Pacific/Gambier,PF,-540,,no
+Pacific/Port_Moresby,PG AQ FM,600,,no
+Pacific/Bougainville,PG,660,,no
+Asia/Manila,PH,480,PST,no
+Asia/Karachi,PK,300,PKT,no
+Europe/Warsaw,PL,60 120,CET CEST,yes
+America/Miquelon,PM,-180 -120,,yes
+Pacific/Pitcairn,PN,-480,,no
+America/Puerto_Rico,PR AG CA AI AW BL BQ CW DM GD GP KN LC MF MS SX TT VC VG VI,-240,AST,no
+Asia/Gaza,PS,120 180,EET EEST,yes
+Asia/Hebron,PS,120 180,EET EEST,yes
+Europe/Lisbon,PT,0 60,WET WEST,yes
+Atlantic/Madeira,PT,0 60,WET WEST,yes
+Atlantic/Azores,PT,-60 0,,yes
+Pacific/Palau,PW,540,,no
+America/Asuncion,PY,-180,,no
+Asia/Qatar,QA BH,180,,no
+Europe/Bucharest,RO,120 180,EET EEST,yes
+Europe/Belgrade,RS BA HR ME MK SI,60 120,CET CEST,yes
+Europe/Kaliningrad,RU,120,EET,no
+Europe/Moscow,RU,180,MSK,no
+Europe/Simferopol,RU UA,180,MSK,no
+Europe/Kirov,RU,180,MSK,no
+Europe/Volgograd,RU,180,MSK,no
+Europe/Astrakhan,RU,240,,no
+Europe/Saratov,RU,240,,no
+Europe/Ulyanovsk,RU,240,,no
+Europe/Samara,RU,240,,no
+Asia/Yekaterinburg,RU,300,,no
+Asia/Omsk,RU,360,,no
+Asia/Novosibirsk,RU,420,,no
+Asia/Barnaul,RU,420,,no
+Asia/Tomsk,RU,420,,no
+Asia/Novokuznetsk,RU,420,,no
+Asia/Krasnoyarsk,RU,420,,no
+Asia/Irkutsk,RU,480,,no
+Asia/Chita,RU,540,,no
+Asia/Yakutsk,RU,540,,no
+Asia/Khandyga,RU,540,,no
+Asia/Vladivostok,RU,600,,no
+Asia/Ust-Nera,RU,600,,no
+Asia/Magadan,RU,660,,no
+Asia/Sakhalin,RU,660,,no
+Asia/Srednekolymsk,RU,660,,no
+Asia/Kamchatka,RU,720,,no
+Asia/Anadyr,RU,720,,no
+Asia/Riyadh,SA AQ KW YE,180,,no
+Pacific/Guadalcanal,SB FM,660,,no
+Africa/Khartoum,SD,120,CAT,no
+Asia/Singapore,SG AQ MY,480,,no
+America/Paramaribo,SR,-180,,no
+Africa/Juba,SS,120,CAT,no
+Africa/Sao_Tome,ST,0,GMT,no
+America/El_Salvador,SV,-360,CST,no
+Asia/Damascus,SY,180,,no
+America/Grand_Turk,TC,-300 -240,EST EDT,yes
+Africa/Ndjamena,TD,60,WAT,no
+Asia/Bangkok,TH CX KH LA VN,420,,no
+Asia/Dushanbe,TJ,300,,no
+Pacific/Fakaofo,TK,780,,no
+Asia/Dili,TL,540,,no
+Asia/Ashgabat,TM,300,,no
+Africa/Tunis,TN,60,CET,no
+Pacific/Tongatapu,TO,780,,no
+Europe/Istanbul,TR,180,,no
+Asia/Taipei,TW,480,CST,no
+Europe/Kyiv,UA,120 180,EET EEST,yes
+America/New_York,US,-300 -240,EST EDT,yes
+America/Detroit,US,-300 -240,EST EDT,yes
+America/Kentucky/Louisville,US,-300 -240,EST EDT,yes
+America/Kentucky/Monticello,US,-300 -240,EST EDT,yes
+America/Indiana/Indianapolis,US,-300 -240,EST EDT,yes
+America/Indiana/Vincennes,US,-300 -240,EST EDT,yes
+America/Indiana/Winamac,US,-300 -240,EST EDT,yes
+America/Indiana/Marengo,US,-300 -240,EST EDT,yes
+America/Indiana/Petersburg,US,-300 -240,EST EDT,yes
+America/Indiana/Vevay,US,-300 -240,EST EDT,yes
+America/Chicago,US,-360 -300,CST CDT,yes
+America/Indiana/Tell_City,US,-360 -300,CST CDT,yes
+America/Indiana/Knox,US,-360 -300,CST CDT,yes
+America/Menominee,US,-360 -300,CST CDT,yes
+America/North_Dakota/Center,US,-360 -300,CST CDT,yes
+America/North_Dakota/New_Salem,US,-360 -300,CST CDT,yes
+America/North_Dakota/Beulah,US,-360 -300,CST CDT,yes
+America/Denver,US,-420 -360,MST MDT,yes
+America/Boise,US,-420 -360,MST MDT,yes
+America/Phoenix,US CA,-420,MST,no
+America/Los_Angeles,US,-480 -420,PST PDT,yes
+America/Anchorage,US,-540 -480,AKST AKDT,yes
+America/Juneau,US,-540 -480,AKST AKDT,yes
+America/Sitka,US,-540 -480,AKST AKDT,yes
+America/Metlakatla,US,-540 -480,AKST AKDT,yes
+America/Yakutat,US,-540 -480,AKST AKDT,yes
+America/Nome,US,-540 -480,AKST AKDT,yes
+America/Adak,US,-600 -540,HST HDT,yes
+Pacific/Honolulu,US,-600,HST,no
+America/Montevideo,UY,-180,,no
+Asia/Samarkand,UZ,300,,no
+Asia/Tashkent,UZ,300,,no
+America/Caracas,VE,-240,,no
+Asia/Ho_Chi_Minh,VN,420,,no
+Pacific/Efate,VU,660,,no
+Pacific/Apia,WS,780,,no
+Africa/Johannesburg,ZA LS SZ,120,SAST,no

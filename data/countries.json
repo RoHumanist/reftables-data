@@ -1,0 +1,8616 @@
+[
+ {
+  "a2": "AD",
+  "a3": "AND",
+  "num": "020",
+  "name": "Andorra",
+  "also": [],
+  "slug": "andorra",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "ca",
+    "base": "ca",
+    "name": "Catalan",
+    "status": "official"
+   }
+  ],
+  "calling": "376",
+  "tld": [
+   ".ad"
+  ],
+  "zones": [
+   "Europe/Andorra"
+  ]
+ },
+ {
+  "a2": "AE",
+  "a3": "ARE",
+  "num": "784",
+  "name": "United Arab Emirates",
+  "also": [],
+  "slug": "united-arab-emirates",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "AED"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "971",
+  "tld": [
+   ".ae"
+  ],
+  "zones": [
+   "Asia/Dubai"
+  ]
+ },
+ {
+  "a2": "AF",
+  "a3": "AFG",
+  "num": "004",
+  "name": "Afghanistan",
+  "also": [],
+  "slug": "afghanistan",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "AFN"
+  ],
+  "languages": [
+   {
+    "code": "fa",
+    "base": "fa",
+    "name": "Persian",
+    "status": "official"
+   },
+   {
+    "code": "ps",
+    "base": "ps",
+    "name": "Pashto",
+    "status": "official"
+   },
+   {
+    "code": "tk",
+    "base": "tk",
+    "name": "Turkmen",
+    "status": "official in a region"
+   },
+   {
+    "code": "uz-Arab",
+    "base": "uz",
+    "name": "Uzbek",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "93",
+  "tld": [
+   ".af"
+  ],
+  "zones": [
+   "Asia/Kabul"
+  ]
+ },
+ {
+  "a2": "AG",
+  "a3": "ATG",
+  "num": "028",
+  "name": "Antigua & Barbuda",
+  "also": [],
+  "slug": "antigua-and-barbuda",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".ag"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "AI",
+  "a3": "AIA",
+  "num": "660",
+  "name": "Anguilla",
+  "also": [],
+  "slug": "anguilla",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".ai"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "AL",
+  "a3": "ALB",
+  "num": "008",
+  "name": "Albania",
+  "also": [],
+  "slug": "albania",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "ALL"
+  ],
+  "languages": [
+   {
+    "code": "sq",
+    "base": "sq",
+    "name": "Albanian",
+    "status": "official"
+   }
+  ],
+  "calling": "355",
+  "tld": [
+   ".al"
+  ],
+  "zones": [
+   "Europe/Tirane"
+  ]
+ },
+ {
+  "a2": "AM",
+  "a3": "ARM",
+  "num": "051",
+  "name": "Armenia",
+  "also": [],
+  "slug": "armenia",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "AMD"
+  ],
+  "languages": [
+   {
+    "code": "hy",
+    "base": "hy",
+    "name": "Armenian",
+    "status": "official"
+   }
+  ],
+  "calling": "374",
+  "tld": [
+   ".am"
+  ],
+  "zones": [
+   "Asia/Yerevan"
+  ]
+ },
+ {
+  "a2": "AO",
+  "a3": "AGO",
+  "num": "024",
+  "name": "Angola",
+  "also": [],
+  "slug": "angola",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "AOA"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "244",
+  "tld": [
+   ".ao"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "AQ",
+  "a3": "ATA",
+  "num": "010",
+  "name": "Antarctica",
+  "also": [],
+  "slug": "antarctica",
+  "region": "",
+  "continent": "Antarctica",
+  "currencies": [],
+  "languages": [],
+  "calling": "",
+  "tld": [
+   ".aq"
+  ],
+  "zones": [
+   "Antarctica/Casey",
+   "Antarctica/Davis",
+   "Antarctica/Mawson",
+   "Antarctica/Palmer",
+   "Antarctica/Rothera",
+   "Antarctica/Troll",
+   "Antarctica/Vostok",
+   "Pacific/Auckland",
+   "Pacific/Port_Moresby",
+   "Asia/Riyadh",
+   "Asia/Singapore"
+  ]
+ },
+ {
+  "a2": "AR",
+  "a3": "ARG",
+  "num": "032",
+  "name": "Argentina",
+  "also": [],
+  "slug": "argentina",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "ARS"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "54",
+  "tld": [
+   ".ar"
+  ],
+  "zones": [
+   "America/Argentina/Buenos_Aires",
+   "America/Argentina/Cordoba",
+   "America/Argentina/Salta",
+   "America/Argentina/Jujuy",
+   "America/Argentina/Tucuman",
+   "America/Argentina/Catamarca",
+   "America/Argentina/La_Rioja",
+   "America/Argentina/San_Juan",
+   "America/Argentina/Mendoza",
+   "America/Argentina/San_Luis",
+   "America/Argentina/Rio_Gallegos",
+   "America/Argentina/Ushuaia"
+  ]
+ },
+ {
+  "a2": "AS",
+  "a3": "ASM",
+  "num": "016",
+  "name": "American Samoa",
+  "also": [],
+  "slug": "american-samoa",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   },
+   {
+    "code": "sm",
+    "base": "sm",
+    "name": "Samoan",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".as"
+  ],
+  "zones": [
+   "Pacific/Pago_Pago"
+  ]
+ },
+ {
+  "a2": "AT",
+  "a3": "AUT",
+  "num": "040",
+  "name": "Austria",
+  "also": [],
+  "slug": "austria",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official"
+   },
+   {
+    "code": "hr",
+    "base": "hr",
+    "name": "Croatian",
+    "status": "official in a region"
+   },
+   {
+    "code": "hu",
+    "base": "hu",
+    "name": "Hungarian",
+    "status": "official in a region"
+   },
+   {
+    "code": "sl",
+    "base": "sl",
+    "name": "Slovenian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "43",
+  "tld": [
+   ".at"
+  ],
+  "zones": [
+   "Europe/Vienna"
+  ]
+ },
+ {
+  "a2": "AU",
+  "a3": "AUS",
+  "num": "036",
+  "name": "Australia",
+  "also": [],
+  "slug": "australia",
+  "region": "Australasia",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "61",
+  "tld": [
+   ".au"
+  ],
+  "zones": [
+   "Australia/Lord_Howe",
+   "Antarctica/Macquarie",
+   "Australia/Hobart",
+   "Australia/Melbourne",
+   "Australia/Sydney",
+   "Australia/Broken_Hill",
+   "Australia/Brisbane",
+   "Australia/Lindeman",
+   "Australia/Adelaide",
+   "Australia/Darwin",
+   "Australia/Perth",
+   "Australia/Eucla",
+   "Asia/Tokyo"
+  ]
+ },
+ {
+  "a2": "AW",
+  "a3": "ABW",
+  "num": "533",
+  "name": "Aruba",
+  "also": [],
+  "slug": "aruba",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "AWG"
+  ],
+  "languages": [
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   },
+   {
+    "code": "pap",
+    "base": "pap",
+    "name": "Papiamento",
+    "status": "official"
+   }
+  ],
+  "calling": "297",
+  "tld": [
+   ".aw"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "AX",
+  "a3": "ALA",
+  "num": "248",
+  "name": "Åland Islands",
+  "also": [],
+  "slug": "aland-islands",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "sv",
+    "base": "sv",
+    "name": "Swedish",
+    "status": "official"
+   }
+  ],
+  "calling": "358",
+  "tld": [
+   ".ax"
+  ],
+  "zones": [
+   "Europe/Helsinki"
+  ]
+ },
+ {
+  "a2": "AZ",
+  "a3": "AZE",
+  "num": "031",
+  "name": "Azerbaijan",
+  "also": [],
+  "slug": "azerbaijan",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "AZN"
+  ],
+  "languages": [
+   {
+    "code": "az",
+    "base": "az",
+    "name": "Azerbaijani",
+    "status": "official"
+   },
+   {
+    "code": "az-Cyrl",
+    "base": "az",
+    "name": "Azerbaijani",
+    "status": "official"
+   }
+  ],
+  "calling": "994",
+  "tld": [
+   ".az"
+  ],
+  "zones": [
+   "Asia/Baku"
+  ]
+ },
+ {
+  "a2": "BA",
+  "a3": "BIH",
+  "num": "070",
+  "name": "Bosnia & Herzegovina",
+  "also": [
+   "Bosnia"
+  ],
+  "slug": "bosnia-and-herzegovina",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "BAM"
+  ],
+  "languages": [
+   {
+    "code": "bs",
+    "base": "bs",
+    "name": "Bosnian",
+    "status": "official"
+   },
+   {
+    "code": "bs-Cyrl",
+    "base": "bs",
+    "name": "Bosnian",
+    "status": "official"
+   },
+   {
+    "code": "hr",
+    "base": "hr",
+    "name": "Croatian",
+    "status": "official"
+   },
+   {
+    "code": "sr",
+    "base": "sr",
+    "name": "Serbian",
+    "status": "official"
+   },
+   {
+    "code": "sr-Latn",
+    "base": "sr",
+    "name": "Serbian",
+    "status": "official"
+   }
+  ],
+  "calling": "387",
+  "tld": [
+   ".ba"
+  ],
+  "zones": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "a2": "BB",
+  "a3": "BRB",
+  "num": "052",
+  "name": "Barbados",
+  "also": [],
+  "slug": "barbados",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "BBD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".bb"
+  ],
+  "zones": [
+   "America/Barbados"
+  ]
+ },
+ {
+  "a2": "BD",
+  "a3": "BGD",
+  "num": "050",
+  "name": "Bangladesh",
+  "also": [],
+  "slug": "bangladesh",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "BDT"
+  ],
+  "languages": [
+   {
+    "code": "bn",
+    "base": "bn",
+    "name": "Bangla",
+    "status": "official"
+   }
+  ],
+  "calling": "880",
+  "tld": [
+   ".bd"
+  ],
+  "zones": [
+   "Asia/Dhaka"
+  ]
+ },
+ {
+  "a2": "BE",
+  "a3": "BEL",
+  "num": "056",
+  "name": "Belgium",
+  "also": [],
+  "slug": "belgium",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   }
+  ],
+  "calling": "32",
+  "tld": [
+   ".be"
+  ],
+  "zones": [
+   "Europe/Brussels"
+  ]
+ },
+ {
+  "a2": "BF",
+  "a3": "BFA",
+  "num": "854",
+  "name": "Burkina Faso",
+  "also": [],
+  "slug": "burkina-faso",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "226",
+  "tld": [
+   ".bf"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "BG",
+  "a3": "BGR",
+  "num": "100",
+  "name": "Bulgaria",
+  "also": [],
+  "slug": "bulgaria",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "bg",
+    "base": "bg",
+    "name": "Bulgarian",
+    "status": "official"
+   }
+  ],
+  "calling": "359",
+  "tld": [
+   ".bg"
+  ],
+  "zones": [
+   "Europe/Sofia"
+  ]
+ },
+ {
+  "a2": "BH",
+  "a3": "BHR",
+  "num": "048",
+  "name": "Bahrain",
+  "also": [],
+  "slug": "bahrain",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "BHD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "973",
+  "tld": [
+   ".bh"
+  ],
+  "zones": [
+   "Asia/Qatar"
+  ]
+ },
+ {
+  "a2": "BI",
+  "a3": "BDI",
+  "num": "108",
+  "name": "Burundi",
+  "also": [],
+  "slug": "burundi",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "BIF"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "rn",
+    "base": "rn",
+    "name": "Rundi",
+    "status": "official"
+   }
+  ],
+  "calling": "257",
+  "tld": [
+   ".bi"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ },
+ {
+  "a2": "BJ",
+  "a3": "BEN",
+  "num": "204",
+  "name": "Benin",
+  "also": [],
+  "slug": "benin",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "229",
+  "tld": [
+   ".bj"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "BL",
+  "a3": "BLM",
+  "num": "652",
+  "name": "St. Barthélemy",
+  "also": [],
+  "slug": "st-barthelemy",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "590",
+  "tld": [],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "BM",
+  "a3": "BMU",
+  "num": "060",
+  "name": "Bermuda",
+  "also": [],
+  "slug": "bermuda",
+  "region": "Northern America",
+  "continent": "Americas",
+  "currencies": [
+   "BMD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".bm"
+  ],
+  "zones": [
+   "Atlantic/Bermuda"
+  ]
+ },
+ {
+  "a2": "BN",
+  "a3": "BRN",
+  "num": "096",
+  "name": "Brunei",
+  "also": [],
+  "slug": "brunei",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "BND"
+  ],
+  "languages": [
+   {
+    "code": "ms",
+    "base": "ms",
+    "name": "Malay",
+    "status": "official"
+   },
+   {
+    "code": "ms-Arab",
+    "base": "ms",
+    "name": "Malay",
+    "status": "official"
+   }
+  ],
+  "calling": "673",
+  "tld": [
+   ".bn"
+  ],
+  "zones": [
+   "Asia/Kuching"
+  ]
+ },
+ {
+  "a2": "BO",
+  "a3": "BOL",
+  "num": "068",
+  "name": "Bolivia",
+  "also": [],
+  "slug": "bolivia",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "BOB"
+  ],
+  "languages": [
+   {
+    "code": "ay",
+    "base": "ay",
+    "name": "Aymara",
+    "status": "official"
+   },
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "qu",
+    "base": "qu",
+    "name": "Quechua",
+    "status": "official"
+   }
+  ],
+  "calling": "591",
+  "tld": [
+   ".bo"
+  ],
+  "zones": [
+   "America/La_Paz"
+  ]
+ },
+ {
+  "a2": "BQ",
+  "a3": "BES",
+  "num": "535",
+  "name": "Caribbean Netherlands",
+  "also": [],
+  "slug": "caribbean-netherlands",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   }
+  ],
+  "calling": "599",
+  "tld": [],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "BR",
+  "a3": "BRA",
+  "num": "076",
+  "name": "Brazil",
+  "also": [],
+  "slug": "brazil",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "BRL"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   },
+   {
+    "code": "vec",
+    "base": "vec",
+    "name": "Venetian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "55",
+  "tld": [
+   ".br"
+  ],
+  "zones": [
+   "America/Noronha",
+   "America/Belem",
+   "America/Fortaleza",
+   "America/Recife",
+   "America/Araguaina",
+   "America/Maceio",
+   "America/Bahia",
+   "America/Sao_Paulo",
+   "America/Campo_Grande",
+   "America/Cuiaba",
+   "America/Santarem",
+   "America/Porto_Velho",
+   "America/Boa_Vista",
+   "America/Manaus",
+   "America/Eirunepe",
+   "America/Rio_Branco"
+  ]
+ },
+ {
+  "a2": "BS",
+  "a3": "BHS",
+  "num": "044",
+  "name": "Bahamas",
+  "also": [],
+  "slug": "bahamas",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "BSD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".bs"
+  ],
+  "zones": [
+   "America/Toronto"
+  ]
+ },
+ {
+  "a2": "BT",
+  "a3": "BTN",
+  "num": "064",
+  "name": "Bhutan",
+  "also": [],
+  "slug": "bhutan",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "BTN",
+   "INR"
+  ],
+  "languages": [
+   {
+    "code": "dz",
+    "base": "dz",
+    "name": "Dzongkha",
+    "status": "official"
+   }
+  ],
+  "calling": "975",
+  "tld": [
+   ".bt"
+  ],
+  "zones": [
+   "Asia/Thimphu"
+  ]
+ },
+ {
+  "a2": "BV",
+  "a3": "BVT",
+  "num": "074",
+  "name": "Bouvet Island",
+  "also": [],
+  "slug": "bouvet-island",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "NOK"
+  ],
+  "languages": [],
+  "calling": "",
+  "tld": [
+   ".bv"
+  ],
+  "zones": []
+ },
+ {
+  "a2": "BW",
+  "a3": "BWA",
+  "num": "072",
+  "name": "Botswana",
+  "also": [],
+  "slug": "botswana",
+  "region": "Southern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "BWP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "tn",
+    "base": "tn",
+    "name": "Tswana",
+    "status": "official"
+   }
+  ],
+  "calling": "267",
+  "tld": [
+   ".bw"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ },
+ {
+  "a2": "BY",
+  "a3": "BLR",
+  "num": "112",
+  "name": "Belarus",
+  "also": [],
+  "slug": "belarus",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "BYN"
+  ],
+  "languages": [
+   {
+    "code": "be",
+    "base": "be",
+    "name": "Belarusian",
+    "status": "official"
+   },
+   {
+    "code": "ru",
+    "base": "ru",
+    "name": "Russian",
+    "status": "official"
+   }
+  ],
+  "calling": "375",
+  "tld": [
+   ".by"
+  ],
+  "zones": [
+   "Europe/Minsk"
+  ]
+ },
+ {
+  "a2": "BZ",
+  "a3": "BLZ",
+  "num": "084",
+  "name": "Belize",
+  "also": [],
+  "slug": "belize",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "BZD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "501",
+  "tld": [
+   ".bz"
+  ],
+  "zones": [
+   "America/Belize"
+  ]
+ },
+ {
+  "a2": "CA",
+  "a3": "CAN",
+  "num": "124",
+  "name": "Canada",
+  "also": [],
+  "slug": "canada",
+  "region": "Northern America",
+  "continent": "Americas",
+  "currencies": [
+   "CAD"
+  ],
+  "languages": [
+   {
+    "code": "chp",
+    "base": "chp",
+    "name": "Chipewyan",
+    "status": "official in a region"
+   },
+   {
+    "code": "crk",
+    "base": "crk",
+    "name": "Plains Cree",
+    "status": "official in a region"
+   },
+   {
+    "code": "den",
+    "base": "den",
+    "name": "Slave",
+    "status": "official in a region"
+   },
+   {
+    "code": "dgr",
+    "base": "dgr",
+    "name": "Dogrib",
+    "status": "official in a region"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "gwi",
+    "base": "gwi",
+    "name": "Gwichʼin",
+    "status": "official in a region"
+   },
+   {
+    "code": "iu",
+    "base": "iu",
+    "name": "Inuktitut",
+    "status": "official in a region"
+   },
+   {
+    "code": "iu-Latn",
+    "base": "iu",
+    "name": "Inuktitut",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".ca"
+  ],
+  "zones": [
+   "America/St_Johns",
+   "America/Halifax",
+   "America/Glace_Bay",
+   "America/Moncton",
+   "America/Goose_Bay",
+   "America/Toronto",
+   "America/Iqaluit",
+   "America/Winnipeg",
+   "America/Resolute",
+   "America/Rankin_Inlet",
+   "America/Regina",
+   "America/Swift_Current",
+   "America/Edmonton",
+   "America/Cambridge_Bay",
+   "America/Inuvik",
+   "America/Vancouver",
+   "America/Dawson_Creek",
+   "America/Fort_Nelson",
+   "America/Whitehorse",
+   "America/Dawson",
+   "America/Panama",
+   "America/Puerto_Rico",
+   "America/Phoenix"
+  ]
+ },
+ {
+  "a2": "CC",
+  "a3": "CCK",
+  "num": "166",
+  "name": "Cocos (Keeling) Islands",
+  "also": [
+   "Cocos Islands"
+  ],
+  "slug": "cocos-keeling-islands",
+  "region": "Australasia",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "61",
+  "tld": [
+   ".cc"
+  ],
+  "zones": [
+   "Asia/Yangon"
+  ]
+ },
+ {
+  "a2": "CD",
+  "a3": "COD",
+  "num": "180",
+  "name": "Congo - Kinshasa",
+  "also": [
+   "Congo (DRC)"
+  ],
+  "slug": "congo-kinshasa",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "CDF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "kg",
+    "base": "kg",
+    "name": "Kongo",
+    "status": "official in a region"
+   },
+   {
+    "code": "ln",
+    "base": "ln",
+    "name": "Lingala",
+    "status": "official in a region"
+   },
+   {
+    "code": "lua",
+    "base": "lua",
+    "name": "Luba-Lulua",
+    "status": "official in a region"
+   },
+   {
+    "code": "sw",
+    "base": "sw",
+    "name": "Swahili",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "243",
+  "tld": [
+   ".cd"
+  ],
+  "zones": [
+   "Africa/Maputo",
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "CF",
+  "a3": "CAF",
+  "num": "140",
+  "name": "Central African Republic",
+  "also": [],
+  "slug": "central-african-republic",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XAF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "sg",
+    "base": "sg",
+    "name": "Sango",
+    "status": "official"
+   }
+  ],
+  "calling": "236",
+  "tld": [
+   ".cf"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "CG",
+  "a3": "COG",
+  "num": "178",
+  "name": "Congo - Brazzaville",
+  "also": [
+   "Congo (Republic)"
+  ],
+  "slug": "congo-brazzaville",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XAF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "242",
+  "tld": [
+   ".cg"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "CH",
+  "a3": "CHE",
+  "num": "756",
+  "name": "Switzerland",
+  "also": [],
+  "slug": "switzerland",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "CHF"
+  ],
+  "languages": [
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "gsw",
+    "base": "gsw",
+    "name": "Swiss German",
+    "status": "de facto official"
+   },
+   {
+    "code": "it",
+    "base": "it",
+    "name": "Italian",
+    "status": "official"
+   },
+   {
+    "code": "rm",
+    "base": "rm",
+    "name": "Romansh",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "41",
+  "tld": [
+   ".ch"
+  ],
+  "zones": [
+   "Europe/Zurich"
+  ]
+ },
+ {
+  "a2": "CI",
+  "a3": "CIV",
+  "num": "384",
+  "name": "Côte d'Ivoire",
+  "also": [
+   "Ivory Coast"
+  ],
+  "slug": "cote-divoire",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "225",
+  "tld": [
+   ".ci"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "CK",
+  "a3": "COK",
+  "num": "184",
+  "name": "Cook Islands",
+  "also": [],
+  "slug": "cook-islands",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "NZD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "682",
+  "tld": [
+   ".ck"
+  ],
+  "zones": [
+   "Pacific/Rarotonga"
+  ]
+ },
+ {
+  "a2": "CL",
+  "a3": "CHL",
+  "num": "152",
+  "name": "Chile",
+  "also": [],
+  "slug": "chile",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "CLP"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "56",
+  "tld": [
+   ".cl"
+  ],
+  "zones": [
+   "America/Santiago",
+   "America/Coyhaique",
+   "America/Punta_Arenas",
+   "Pacific/Easter"
+  ]
+ },
+ {
+  "a2": "CM",
+  "a3": "CMR",
+  "num": "120",
+  "name": "Cameroon",
+  "also": [],
+  "slug": "cameroon",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XAF"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "237",
+  "tld": [
+   ".cm"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "CN",
+  "a3": "CHN",
+  "num": "156",
+  "name": "China",
+  "also": [],
+  "slug": "china",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "CNY"
+  ],
+  "languages": [
+   {
+    "code": "bo",
+    "base": "bo",
+    "name": "Tibetan",
+    "status": "official in a region"
+   },
+   {
+    "code": "ko",
+    "base": "ko",
+    "name": "Korean",
+    "status": "official in a region"
+   },
+   {
+    "code": "mn-Mong",
+    "base": "mn",
+    "name": "Mongolian",
+    "status": "official in a region"
+   },
+   {
+    "code": "ug",
+    "base": "ug",
+    "name": "Uyghur",
+    "status": "official in a region"
+   },
+   {
+    "code": "za",
+    "base": "za",
+    "name": "Zhuang",
+    "status": "official in a region"
+   },
+   {
+    "code": "zh",
+    "base": "zh",
+    "name": "Chinese",
+    "status": "official"
+   }
+  ],
+  "calling": "86",
+  "tld": [
+   ".cn"
+  ],
+  "zones": [
+   "Asia/Shanghai",
+   "Asia/Urumqi"
+  ]
+ },
+ {
+  "a2": "CO",
+  "a3": "COL",
+  "num": "170",
+  "name": "Colombia",
+  "also": [],
+  "slug": "colombia",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "COP"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "57",
+  "tld": [
+   ".co"
+  ],
+  "zones": [
+   "America/Bogota"
+  ]
+ },
+ {
+  "a2": "CR",
+  "a3": "CRI",
+  "num": "188",
+  "name": "Costa Rica",
+  "also": [],
+  "slug": "costa-rica",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "CRC"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "506",
+  "tld": [
+   ".cr"
+  ],
+  "zones": [
+   "America/Costa_Rica"
+  ]
+ },
+ {
+  "a2": "CU",
+  "a3": "CUB",
+  "num": "192",
+  "name": "Cuba",
+  "also": [],
+  "slug": "cuba",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "CUP"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "53",
+  "tld": [
+   ".cu"
+  ],
+  "zones": [
+   "America/Havana"
+  ]
+ },
+ {
+  "a2": "CV",
+  "a3": "CPV",
+  "num": "132",
+  "name": "Cape Verde",
+  "also": [
+   "Cabo Verde"
+  ],
+  "slug": "cape-verde",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "CVE"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "238",
+  "tld": [
+   ".cv"
+  ],
+  "zones": [
+   "Atlantic/Cape_Verde"
+  ]
+ },
+ {
+  "a2": "CW",
+  "a3": "CUW",
+  "num": "531",
+  "name": "Curaçao",
+  "also": [],
+  "slug": "curacao",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCG"
+  ],
+  "languages": [
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   },
+   {
+    "code": "pap",
+    "base": "pap",
+    "name": "Papiamento",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "599",
+  "tld": [
+   ".cw"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "CX",
+  "a3": "CXR",
+  "num": "162",
+  "name": "Christmas Island",
+  "also": [],
+  "slug": "christmas-island",
+  "region": "Australasia",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "61",
+  "tld": [
+   ".cx"
+  ],
+  "zones": [
+   "Asia/Bangkok"
+  ]
+ },
+ {
+  "a2": "CY",
+  "a3": "CYP",
+  "num": "196",
+  "name": "Cyprus",
+  "also": [],
+  "slug": "cyprus",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "el",
+    "base": "el",
+    "name": "Greek",
+    "status": "official"
+   },
+   {
+    "code": "tr",
+    "base": "tr",
+    "name": "Turkish",
+    "status": "official"
+   }
+  ],
+  "calling": "357",
+  "tld": [
+   ".cy"
+  ],
+  "zones": [
+   "Asia/Nicosia",
+   "Asia/Famagusta"
+  ]
+ },
+ {
+  "a2": "CZ",
+  "a3": "CZE",
+  "num": "203",
+  "name": "Czechia",
+  "also": [
+   "Czech Republic"
+  ],
+  "slug": "czechia",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "CZK"
+  ],
+  "languages": [
+   {
+    "code": "cs",
+    "base": "cs",
+    "name": "Czech",
+    "status": "official"
+   }
+  ],
+  "calling": "420",
+  "tld": [
+   ".cz"
+  ],
+  "zones": [
+   "Europe/Prague"
+  ]
+ },
+ {
+  "a2": "DE",
+  "a3": "DEU",
+  "num": "276",
+  "name": "Germany",
+  "also": [],
+  "slug": "germany",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official"
+   },
+   {
+    "code": "frr",
+    "base": "frr",
+    "name": "Northern Frisian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "49",
+  "tld": [
+   ".de"
+  ],
+  "zones": [
+   "Europe/Zurich",
+   "Europe/Berlin"
+  ]
+ },
+ {
+  "a2": "DJ",
+  "a3": "DJI",
+  "num": "262",
+  "name": "Djibouti",
+  "also": [],
+  "slug": "djibouti",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "DJF"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "253",
+  "tld": [
+   ".dj"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "DK",
+  "a3": "DNK",
+  "num": "208",
+  "name": "Denmark",
+  "also": [],
+  "slug": "denmark",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "DKK"
+  ],
+  "languages": [
+   {
+    "code": "da",
+    "base": "da",
+    "name": "Danish",
+    "status": "official"
+   },
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official in a region"
+   },
+   {
+    "code": "kl",
+    "base": "kl",
+    "name": "Kalaallisut",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "45",
+  "tld": [
+   ".dk"
+  ],
+  "zones": [
+   "Europe/Berlin"
+  ]
+ },
+ {
+  "a2": "DM",
+  "a3": "DMA",
+  "num": "212",
+  "name": "Dominica",
+  "also": [],
+  "slug": "dominica",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".dm"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "DO",
+  "a3": "DOM",
+  "num": "214",
+  "name": "Dominican Republic",
+  "also": [],
+  "slug": "dominican-republic",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "DOP"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".do"
+  ],
+  "zones": [
+   "America/Santo_Domingo"
+  ]
+ },
+ {
+  "a2": "DZ",
+  "a3": "DZA",
+  "num": "012",
+  "name": "Algeria",
+  "also": [],
+  "slug": "algeria",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "DZD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "213",
+  "tld": [
+   ".dz"
+  ],
+  "zones": [
+   "Africa/Algiers"
+  ]
+ },
+ {
+  "a2": "EC",
+  "a3": "ECU",
+  "num": "218",
+  "name": "Ecuador",
+  "also": [],
+  "slug": "ecuador",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "qu",
+    "base": "qu",
+    "name": "Quechua",
+    "status": "official"
+   }
+  ],
+  "calling": "593",
+  "tld": [
+   ".ec"
+  ],
+  "zones": [
+   "America/Guayaquil",
+   "Pacific/Galapagos"
+  ]
+ },
+ {
+  "a2": "EE",
+  "a3": "EST",
+  "num": "233",
+  "name": "Estonia",
+  "also": [],
+  "slug": "estonia",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "et",
+    "base": "et",
+    "name": "Estonian",
+    "status": "official"
+   }
+  ],
+  "calling": "372",
+  "tld": [
+   ".ee"
+  ],
+  "zones": [
+   "Europe/Tallinn"
+  ]
+ },
+ {
+  "a2": "EG",
+  "a3": "EGY",
+  "num": "818",
+  "name": "Egypt",
+  "also": [],
+  "slug": "egypt",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "EGP"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "20",
+  "tld": [
+   ".eg"
+  ],
+  "zones": [
+   "Africa/Cairo"
+  ]
+ },
+ {
+  "a2": "EH",
+  "a3": "ESH",
+  "num": "732",
+  "name": "Western Sahara",
+  "also": [],
+  "slug": "western-sahara",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MAD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "212",
+  "tld": [],
+  "zones": [
+   "Africa/El_Aaiun"
+  ]
+ },
+ {
+  "a2": "ER",
+  "a3": "ERI",
+  "num": "232",
+  "name": "Eritrea",
+  "also": [],
+  "slug": "eritrea",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "ERN"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ti",
+    "base": "ti",
+    "name": "Tigrinya",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "291",
+  "tld": [
+   ".er"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "ES",
+  "a3": "ESP",
+  "num": "724",
+  "name": "Spain",
+  "also": [],
+  "slug": "spain",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "ast",
+    "base": "ast",
+    "name": "Asturian",
+    "status": "official in a region"
+   },
+   {
+    "code": "ca",
+    "base": "ca",
+    "name": "Catalan",
+    "status": "official in a region"
+   },
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "eu",
+    "base": "eu",
+    "name": "Basque",
+    "status": "official in a region"
+   },
+   {
+    "code": "gl",
+    "base": "gl",
+    "name": "Galician",
+    "status": "official in a region"
+   },
+   {
+    "code": "oc",
+    "base": "oc",
+    "name": "Occitan",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "34",
+  "tld": [
+   ".es"
+  ],
+  "zones": [
+   "Europe/Madrid",
+   "Africa/Ceuta",
+   "Atlantic/Canary"
+  ]
+ },
+ {
+  "a2": "ET",
+  "a3": "ETH",
+  "num": "231",
+  "name": "Ethiopia",
+  "also": [],
+  "slug": "ethiopia",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "ETB"
+  ],
+  "languages": [
+   {
+    "code": "am",
+    "base": "am",
+    "name": "Amharic",
+    "status": "official"
+   }
+  ],
+  "calling": "251",
+  "tld": [
+   ".et"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "FI",
+  "a3": "FIN",
+  "num": "246",
+  "name": "Finland",
+  "also": [],
+  "slug": "finland",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fi",
+    "base": "fi",
+    "name": "Finnish",
+    "status": "official"
+   },
+   {
+    "code": "sms",
+    "base": "sms",
+    "name": "Skolt Sami",
+    "status": "official in a region"
+   },
+   {
+    "code": "sv",
+    "base": "sv",
+    "name": "Swedish",
+    "status": "official"
+   }
+  ],
+  "calling": "358",
+  "tld": [
+   ".fi"
+  ],
+  "zones": [
+   "Europe/Helsinki"
+  ]
+ },
+ {
+  "a2": "FJ",
+  "a3": "FJI",
+  "num": "242",
+  "name": "Fiji",
+  "also": [],
+  "slug": "fiji",
+  "region": "Melanesia",
+  "continent": "Oceania",
+  "currencies": [
+   "FJD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fj",
+    "base": "fj",
+    "name": "Fijian",
+    "status": "official"
+   },
+   {
+    "code": "hif",
+    "base": "hif",
+    "name": "Fiji Hindi",
+    "status": "official"
+   }
+  ],
+  "calling": "679",
+  "tld": [
+   ".fj"
+  ],
+  "zones": [
+   "Pacific/Fiji"
+  ]
+ },
+ {
+  "a2": "FK",
+  "a3": "FLK",
+  "num": "238",
+  "name": "Falkland Islands",
+  "also": [
+   "Falkland Islands (Islas Malvinas)"
+  ],
+  "slug": "falkland-islands",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "FKP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "500",
+  "tld": [
+   ".fk"
+  ],
+  "zones": [
+   "Atlantic/Stanley"
+  ]
+ },
+ {
+  "a2": "FM",
+  "a3": "FSM",
+  "num": "583",
+  "name": "Micronesia",
+  "also": [],
+  "slug": "micronesia",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "691",
+  "tld": [
+   ".fm"
+  ],
+  "zones": [
+   "Pacific/Kosrae",
+   "Pacific/Port_Moresby",
+   "Pacific/Guadalcanal"
+  ]
+ },
+ {
+  "a2": "FO",
+  "a3": "FRO",
+  "num": "234",
+  "name": "Faroe Islands",
+  "also": [],
+  "slug": "faroe-islands",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "DKK"
+  ],
+  "languages": [
+   {
+    "code": "fo",
+    "base": "fo",
+    "name": "Faroese",
+    "status": "official"
+   }
+  ],
+  "calling": "298",
+  "tld": [
+   ".fo"
+  ],
+  "zones": [
+   "Atlantic/Faroe"
+  ]
+ },
+ {
+  "a2": "FR",
+  "a3": "FRA",
+  "num": "250",
+  "name": "France",
+  "also": [],
+  "slug": "france",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "33",
+  "tld": [
+   ".fr"
+  ],
+  "zones": [
+   "Europe/Paris"
+  ]
+ },
+ {
+  "a2": "GA",
+  "a3": "GAB",
+  "num": "266",
+  "name": "Gabon",
+  "also": [],
+  "slug": "gabon",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XAF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "241",
+  "tld": [
+   ".ga"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "GB",
+  "a3": "GBR",
+  "num": "826",
+  "name": "United Kingdom",
+  "also": [],
+  "slug": "united-kingdom",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "GBP"
+  ],
+  "languages": [
+   {
+    "code": "cy",
+    "base": "cy",
+    "name": "Welsh",
+    "status": "official in a region"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ga",
+    "base": "ga",
+    "name": "Irish",
+    "status": "official in a region"
+   },
+   {
+    "code": "gd",
+    "base": "gd",
+    "name": "Scottish Gaelic",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "44",
+  "tld": [
+   ".gb",
+   ".uk"
+  ],
+  "zones": [
+   "Europe/London"
+  ]
+ },
+ {
+  "a2": "GD",
+  "a3": "GRD",
+  "num": "308",
+  "name": "Grenada",
+  "also": [],
+  "slug": "grenada",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".gd"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "GE",
+  "a3": "GEO",
+  "num": "268",
+  "name": "Georgia",
+  "also": [],
+  "slug": "georgia",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "GEL"
+  ],
+  "languages": [
+   {
+    "code": "ab",
+    "base": "ab",
+    "name": "Abkhazian",
+    "status": "official in a region"
+   },
+   {
+    "code": "ka",
+    "base": "ka",
+    "name": "Georgian",
+    "status": "official"
+   },
+   {
+    "code": "os",
+    "base": "os",
+    "name": "Ossetic",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "995",
+  "tld": [
+   ".ge"
+  ],
+  "zones": [
+   "Asia/Tbilisi"
+  ]
+ },
+ {
+  "a2": "GF",
+  "a3": "GUF",
+  "num": "254",
+  "name": "French Guiana",
+  "also": [],
+  "slug": "french-guiana",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "594",
+  "tld": [
+   ".gf"
+  ],
+  "zones": [
+   "America/Cayenne"
+  ]
+ },
+ {
+  "a2": "GG",
+  "a3": "GGY",
+  "num": "831",
+  "name": "Guernsey",
+  "also": [],
+  "slug": "guernsey",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "GBP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "44",
+  "tld": [
+   ".gg"
+  ],
+  "zones": [
+   "Europe/London"
+  ]
+ },
+ {
+  "a2": "GH",
+  "a3": "GHA",
+  "num": "288",
+  "name": "Ghana",
+  "also": [],
+  "slug": "ghana",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "GHS"
+  ],
+  "languages": [
+   {
+    "code": "ak",
+    "base": "ak",
+    "name": "Akan",
+    "status": "official in a region"
+   },
+   {
+    "code": "ee",
+    "base": "ee",
+    "name": "Ewe",
+    "status": "official in a region"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "gaa",
+    "base": "gaa",
+    "name": "Ga",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "233",
+  "tld": [
+   ".gh"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "GI",
+  "a3": "GIB",
+  "num": "292",
+  "name": "Gibraltar",
+  "also": [],
+  "slug": "gibraltar",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "GIP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "350",
+  "tld": [
+   ".gi"
+  ],
+  "zones": [
+   "Europe/Gibraltar"
+  ]
+ },
+ {
+  "a2": "GL",
+  "a3": "GRL",
+  "num": "304",
+  "name": "Greenland",
+  "also": [],
+  "slug": "greenland",
+  "region": "Northern America",
+  "continent": "Americas",
+  "currencies": [
+   "DKK"
+  ],
+  "languages": [
+   {
+    "code": "kl",
+    "base": "kl",
+    "name": "Kalaallisut",
+    "status": "official"
+   }
+  ],
+  "calling": "299",
+  "tld": [
+   ".gl"
+  ],
+  "zones": [
+   "America/Nuuk",
+   "America/Danmarkshavn",
+   "America/Scoresbysund",
+   "America/Thule"
+  ]
+ },
+ {
+  "a2": "GM",
+  "a3": "GMB",
+  "num": "270",
+  "name": "Gambia",
+  "also": [],
+  "slug": "gambia",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "GMD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "220",
+  "tld": [
+   ".gm"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "GN",
+  "a3": "GIN",
+  "num": "324",
+  "name": "Guinea",
+  "also": [],
+  "slug": "guinea",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "GNF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "224",
+  "tld": [
+   ".gn"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "GP",
+  "a3": "GLP",
+  "num": "312",
+  "name": "Guadeloupe",
+  "also": [],
+  "slug": "guadeloupe",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "590",
+  "tld": [
+   ".gp"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "GQ",
+  "a3": "GNQ",
+  "num": "226",
+  "name": "Equatorial Guinea",
+  "also": [],
+  "slug": "equatorial-guinea",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XAF"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "240",
+  "tld": [
+   ".gq"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "GR",
+  "a3": "GRC",
+  "num": "300",
+  "name": "Greece",
+  "also": [],
+  "slug": "greece",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "el",
+    "base": "el",
+    "name": "Greek",
+    "status": "official"
+   }
+  ],
+  "calling": "30",
+  "tld": [
+   ".gr"
+  ],
+  "zones": [
+   "Europe/Athens"
+  ]
+ },
+ {
+  "a2": "GS",
+  "a3": "SGS",
+  "num": "239",
+  "name": "South Georgia & South Sandwich Islands",
+  "also": [],
+  "slug": "south-georgia-and-south-sandwich-islands",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "GBP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "",
+  "tld": [
+   ".gs"
+  ],
+  "zones": [
+   "Atlantic/South_Georgia"
+  ]
+ },
+ {
+  "a2": "GT",
+  "a3": "GTM",
+  "num": "320",
+  "name": "Guatemala",
+  "also": [],
+  "slug": "guatemala",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "GTQ"
+  ],
+  "languages": [
+   {
+    "code": "caa",
+    "base": "caa",
+    "name": "caa",
+    "status": "official in a region"
+   },
+   {
+    "code": "cak",
+    "base": "cak",
+    "name": "cak",
+    "status": "official in a region"
+   },
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "ixl",
+    "base": "ixl",
+    "name": "ixl",
+    "status": "official in a region"
+   },
+   {
+    "code": "quc",
+    "base": "quc",
+    "name": "Kʼicheʼ",
+    "status": "official in a region"
+   },
+   {
+    "code": "quv",
+    "base": "quv",
+    "name": "quv",
+    "status": "official in a region"
+   },
+   {
+    "code": "usp",
+    "base": "usp",
+    "name": "usp",
+    "status": "official in a region"
+   },
+   {
+    "code": "xin",
+    "base": "xin",
+    "name": "xin",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "502",
+  "tld": [
+   ".gt"
+  ],
+  "zones": [
+   "America/Guatemala"
+  ]
+ },
+ {
+  "a2": "GU",
+  "a3": "GUM",
+  "num": "316",
+  "name": "Guam",
+  "also": [],
+  "slug": "guam",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "ch",
+    "base": "ch",
+    "name": "Chamorro",
+    "status": "official"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".gu"
+  ],
+  "zones": [
+   "Pacific/Guam"
+  ]
+ },
+ {
+  "a2": "GW",
+  "a3": "GNB",
+  "num": "624",
+  "name": "Guinea-Bissau",
+  "also": [],
+  "slug": "guinea-bissau",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "245",
+  "tld": [
+   ".gw"
+  ],
+  "zones": [
+   "Africa/Bissau"
+  ]
+ },
+ {
+  "a2": "GY",
+  "a3": "GUY",
+  "num": "328",
+  "name": "Guyana",
+  "also": [],
+  "slug": "guyana",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "GYD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "592",
+  "tld": [
+   ".gy"
+  ],
+  "zones": [
+   "America/Guyana"
+  ]
+ },
+ {
+  "a2": "HK",
+  "a3": "HKG",
+  "num": "344",
+  "name": "Hong Kong",
+  "also": [],
+  "slug": "hong-kong",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "HKD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "zh-Hant",
+    "base": "zh",
+    "name": "Traditional Chinese",
+    "status": "official"
+   }
+  ],
+  "calling": "852",
+  "tld": [
+   ".hk"
+  ],
+  "zones": [
+   "Asia/Hong_Kong"
+  ]
+ },
+ {
+  "a2": "HM",
+  "a3": "HMD",
+  "num": "334",
+  "name": "Heard Island & McDonald Islands",
+  "also": [
+   "Heard & McDonald Islands"
+  ],
+  "slug": "heard-island-and-mcdonald-islands",
+  "region": "Australasia",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [],
+  "calling": "",
+  "tld": [
+   ".hm"
+  ],
+  "zones": []
+ },
+ {
+  "a2": "HN",
+  "a3": "HND",
+  "num": "340",
+  "name": "Honduras",
+  "also": [],
+  "slug": "honduras",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "HNL"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "504",
+  "tld": [
+   ".hn"
+  ],
+  "zones": [
+   "America/Tegucigalpa"
+  ]
+ },
+ {
+  "a2": "HR",
+  "a3": "HRV",
+  "num": "191",
+  "name": "Croatia",
+  "also": [],
+  "slug": "croatia",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "hr",
+    "base": "hr",
+    "name": "Croatian",
+    "status": "official"
+   },
+   {
+    "code": "it",
+    "base": "it",
+    "name": "Italian",
+    "status": "official in a region"
+   },
+   {
+    "code": "vec",
+    "base": "vec",
+    "name": "Venetian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "385",
+  "tld": [
+   ".hr"
+  ],
+  "zones": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "a2": "HT",
+  "a3": "HTI",
+  "num": "332",
+  "name": "Haiti",
+  "also": [],
+  "slug": "haiti",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "HTG",
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "ht",
+    "base": "ht",
+    "name": "Haitian Creole",
+    "status": "official"
+   }
+  ],
+  "calling": "509",
+  "tld": [
+   ".ht"
+  ],
+  "zones": [
+   "America/Port-au-Prince"
+  ]
+ },
+ {
+  "a2": "HU",
+  "a3": "HUN",
+  "num": "348",
+  "name": "Hungary",
+  "also": [],
+  "slug": "hungary",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "HUF"
+  ],
+  "languages": [
+   {
+    "code": "hu",
+    "base": "hu",
+    "name": "Hungarian",
+    "status": "official"
+   }
+  ],
+  "calling": "36",
+  "tld": [
+   ".hu"
+  ],
+  "zones": [
+   "Europe/Budapest"
+  ]
+ },
+ {
+  "a2": "ID",
+  "a3": "IDN",
+  "num": "360",
+  "name": "Indonesia",
+  "also": [],
+  "slug": "indonesia",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "IDR"
+  ],
+  "languages": [
+   {
+    "code": "id",
+    "base": "id",
+    "name": "Indonesian",
+    "status": "official"
+   }
+  ],
+  "calling": "62",
+  "tld": [
+   ".id"
+  ],
+  "zones": [
+   "Asia/Jakarta",
+   "Asia/Pontianak",
+   "Asia/Makassar",
+   "Asia/Jayapura"
+  ]
+ },
+ {
+  "a2": "IE",
+  "a3": "IRL",
+  "num": "372",
+  "name": "Ireland",
+  "also": [],
+  "slug": "ireland",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ga",
+    "base": "ga",
+    "name": "Irish",
+    "status": "official"
+   }
+  ],
+  "calling": "353",
+  "tld": [
+   ".ie"
+  ],
+  "zones": [
+   "Europe/Dublin"
+  ]
+ },
+ {
+  "a2": "IL",
+  "a3": "ISR",
+  "num": "376",
+  "name": "Israel",
+  "also": [],
+  "slug": "israel",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "ILS"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "he",
+    "base": "he",
+    "name": "Hebrew",
+    "status": "official"
+   }
+  ],
+  "calling": "972",
+  "tld": [
+   ".il"
+  ],
+  "zones": [
+   "Asia/Jerusalem"
+  ]
+ },
+ {
+  "a2": "IM",
+  "a3": "IMN",
+  "num": "833",
+  "name": "Isle of Man",
+  "also": [],
+  "slug": "isle-of-man",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "GBP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "gv",
+    "base": "gv",
+    "name": "Manx",
+    "status": "official"
+   }
+  ],
+  "calling": "44",
+  "tld": [
+   ".im"
+  ],
+  "zones": [
+   "Europe/London"
+  ]
+ },
+ {
+  "a2": "IN",
+  "a3": "IND",
+  "num": "356",
+  "name": "India",
+  "also": [],
+  "slug": "india",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "INR"
+  ],
+  "languages": [
+   {
+    "code": "as",
+    "base": "as",
+    "name": "Assamese",
+    "status": "official in a region"
+   },
+   {
+    "code": "bn",
+    "base": "bn",
+    "name": "Bangla",
+    "status": "official in a region"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "gu",
+    "base": "gu",
+    "name": "Gujarati",
+    "status": "official in a region"
+   },
+   {
+    "code": "hi",
+    "base": "hi",
+    "name": "Hindi",
+    "status": "official"
+   },
+   {
+    "code": "kha",
+    "base": "kha",
+    "name": "Khasi",
+    "status": "official in a region"
+   },
+   {
+    "code": "kn",
+    "base": "kn",
+    "name": "Kannada",
+    "status": "official in a region"
+   },
+   {
+    "code": "kok",
+    "base": "kok",
+    "name": "Konkani",
+    "status": "official in a region"
+   },
+   {
+    "code": "ks",
+    "base": "ks",
+    "name": "Kashmiri",
+    "status": "official in a region"
+   },
+   {
+    "code": "mai",
+    "base": "mai",
+    "name": "Maithili",
+    "status": "official in a region"
+   },
+   {
+    "code": "ml",
+    "base": "ml",
+    "name": "Malayalam",
+    "status": "official in a region"
+   },
+   {
+    "code": "mr",
+    "base": "mr",
+    "name": "Marathi",
+    "status": "official in a region"
+   },
+   {
+    "code": "ne",
+    "base": "ne",
+    "name": "Nepali",
+    "status": "official in a region"
+   },
+   {
+    "code": "or",
+    "base": "or",
+    "name": "Odia",
+    "status": "official in a region"
+   },
+   {
+    "code": "pa",
+    "base": "pa",
+    "name": "Punjabi",
+    "status": "official in a region"
+   },
+   {
+    "code": "sa",
+    "base": "sa",
+    "name": "Sanskrit",
+    "status": "official in a region"
+   },
+   {
+    "code": "sat",
+    "base": "sat",
+    "name": "Santali",
+    "status": "official in a region"
+   },
+   {
+    "code": "sd",
+    "base": "sd",
+    "name": "Sindhi",
+    "status": "official in a region"
+   },
+   {
+    "code": "sd-Deva",
+    "base": "sd",
+    "name": "Sindhi",
+    "status": "official in a region"
+   },
+   {
+    "code": "ta",
+    "base": "ta",
+    "name": "Tamil",
+    "status": "official in a region"
+   },
+   {
+    "code": "te",
+    "base": "te",
+    "name": "Telugu",
+    "status": "official in a region"
+   },
+   {
+    "code": "ur",
+    "base": "ur",
+    "name": "Urdu",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "91",
+  "tld": [
+   ".in"
+  ],
+  "zones": [
+   "Asia/Kolkata"
+  ]
+ },
+ {
+  "a2": "IO",
+  "a3": "IOT",
+  "num": "086",
+  "name": "British Indian Ocean Territory",
+  "also": [],
+  "slug": "british-indian-ocean-territory",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "246",
+  "tld": [
+   ".io"
+  ],
+  "zones": [
+   "Indian/Chagos"
+  ]
+ },
+ {
+  "a2": "IQ",
+  "a3": "IRQ",
+  "num": "368",
+  "name": "Iraq",
+  "also": [],
+  "slug": "iraq",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "IQD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "az-Arab",
+    "base": "az",
+    "name": "Azerbaijani",
+    "status": "official in a region"
+   },
+   {
+    "code": "ckb",
+    "base": "ckb",
+    "name": "Central Kurdish",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "964",
+  "tld": [
+   ".iq"
+  ],
+  "zones": [
+   "Asia/Baghdad"
+  ]
+ },
+ {
+  "a2": "IR",
+  "a3": "IRN",
+  "num": "364",
+  "name": "Iran",
+  "also": [],
+  "slug": "iran",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "IRR"
+  ],
+  "languages": [
+   {
+    "code": "fa",
+    "base": "fa",
+    "name": "Persian",
+    "status": "official"
+   }
+  ],
+  "calling": "98",
+  "tld": [
+   ".ir"
+  ],
+  "zones": [
+   "Asia/Tehran"
+  ]
+ },
+ {
+  "a2": "IS",
+  "a3": "ISL",
+  "num": "352",
+  "name": "Iceland",
+  "also": [],
+  "slug": "iceland",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "ISK"
+  ],
+  "languages": [
+   {
+    "code": "is",
+    "base": "is",
+    "name": "Icelandic",
+    "status": "official"
+   }
+  ],
+  "calling": "354",
+  "tld": [
+   ".is"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "IT",
+  "a3": "ITA",
+  "num": "380",
+  "name": "Italy",
+  "also": [],
+  "slug": "italy",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official in a region"
+   },
+   {
+    "code": "it",
+    "base": "it",
+    "name": "Italian",
+    "status": "official"
+   },
+   {
+    "code": "vec",
+    "base": "vec",
+    "name": "Venetian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "39",
+  "tld": [
+   ".it"
+  ],
+  "zones": [
+   "Europe/Rome"
+  ]
+ },
+ {
+  "a2": "JE",
+  "a3": "JEY",
+  "num": "832",
+  "name": "Jersey",
+  "also": [],
+  "slug": "jersey",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "GBP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "44",
+  "tld": [
+   ".je"
+  ],
+  "zones": [
+   "Europe/London"
+  ]
+ },
+ {
+  "a2": "JM",
+  "a3": "JAM",
+  "num": "388",
+  "name": "Jamaica",
+  "also": [],
+  "slug": "jamaica",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "JMD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".jm"
+  ],
+  "zones": [
+   "America/Jamaica"
+  ]
+ },
+ {
+  "a2": "JO",
+  "a3": "JOR",
+  "num": "400",
+  "name": "Jordan",
+  "also": [],
+  "slug": "jordan",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "JOD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "962",
+  "tld": [
+   ".jo"
+  ],
+  "zones": [
+   "Asia/Amman"
+  ]
+ },
+ {
+  "a2": "JP",
+  "a3": "JPN",
+  "num": "392",
+  "name": "Japan",
+  "also": [],
+  "slug": "japan",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "JPY"
+  ],
+  "languages": [
+   {
+    "code": "ja",
+    "base": "ja",
+    "name": "Japanese",
+    "status": "official"
+   }
+  ],
+  "calling": "81",
+  "tld": [
+   ".jp"
+  ],
+  "zones": [
+   "Asia/Tokyo"
+  ]
+ },
+ {
+  "a2": "KE",
+  "a3": "KEN",
+  "num": "404",
+  "name": "Kenya",
+  "also": [],
+  "slug": "kenya",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "KES"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "sw",
+    "base": "sw",
+    "name": "Swahili",
+    "status": "official"
+   }
+  ],
+  "calling": "254",
+  "tld": [
+   ".ke"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "KG",
+  "a3": "KGZ",
+  "num": "417",
+  "name": "Kyrgyzstan",
+  "also": [],
+  "slug": "kyrgyzstan",
+  "region": "Central Asia",
+  "continent": "Asia",
+  "currencies": [
+   "KGS"
+  ],
+  "languages": [
+   {
+    "code": "ky",
+    "base": "ky",
+    "name": "Kyrgyz",
+    "status": "official"
+   },
+   {
+    "code": "ru",
+    "base": "ru",
+    "name": "Russian",
+    "status": "official"
+   }
+  ],
+  "calling": "996",
+  "tld": [
+   ".kg"
+  ],
+  "zones": [
+   "Asia/Bishkek"
+  ]
+ },
+ {
+  "a2": "KH",
+  "a3": "KHM",
+  "num": "116",
+  "name": "Cambodia",
+  "also": [],
+  "slug": "cambodia",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "KHR"
+  ],
+  "languages": [
+   {
+    "code": "km",
+    "base": "km",
+    "name": "Khmer",
+    "status": "official"
+   }
+  ],
+  "calling": "855",
+  "tld": [
+   ".kh"
+  ],
+  "zones": [
+   "Asia/Bangkok"
+  ]
+ },
+ {
+  "a2": "KI",
+  "a3": "KIR",
+  "num": "296",
+  "name": "Kiribati",
+  "also": [],
+  "slug": "kiribati",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "gil",
+    "base": "gil",
+    "name": "Gilbertese",
+    "status": "official"
+   }
+  ],
+  "calling": "686",
+  "tld": [
+   ".ki"
+  ],
+  "zones": [
+   "Pacific/Tarawa",
+   "Pacific/Kanton",
+   "Pacific/Kiritimati"
+  ]
+ },
+ {
+  "a2": "KM",
+  "a3": "COM",
+  "num": "174",
+  "name": "Comoros",
+  "also": [],
+  "slug": "comoros",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "KMF"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "wni",
+    "base": "wni",
+    "name": "wni",
+    "status": "official"
+   },
+   {
+    "code": "zdj",
+    "base": "zdj",
+    "name": "zdj",
+    "status": "official"
+   }
+  ],
+  "calling": "269",
+  "tld": [
+   ".km"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "KN",
+  "a3": "KNA",
+  "num": "659",
+  "name": "St. Kitts & Nevis",
+  "also": [],
+  "slug": "st-kitts-and-nevis",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".kn"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "KP",
+  "a3": "PRK",
+  "num": "408",
+  "name": "North Korea",
+  "also": [],
+  "slug": "north-korea",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "KPW"
+  ],
+  "languages": [
+   {
+    "code": "ko",
+    "base": "ko",
+    "name": "Korean",
+    "status": "official"
+   }
+  ],
+  "calling": "850",
+  "tld": [
+   ".kp"
+  ],
+  "zones": [
+   "Asia/Pyongyang"
+  ]
+ },
+ {
+  "a2": "KR",
+  "a3": "KOR",
+  "num": "410",
+  "name": "South Korea",
+  "also": [],
+  "slug": "south-korea",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "KRW"
+  ],
+  "languages": [
+   {
+    "code": "ko",
+    "base": "ko",
+    "name": "Korean",
+    "status": "official"
+   }
+  ],
+  "calling": "82",
+  "tld": [
+   ".kr"
+  ],
+  "zones": [
+   "Asia/Seoul"
+  ]
+ },
+ {
+  "a2": "KW",
+  "a3": "KWT",
+  "num": "414",
+  "name": "Kuwait",
+  "also": [],
+  "slug": "kuwait",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "KWD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "965",
+  "tld": [
+   ".kw"
+  ],
+  "zones": [
+   "Asia/Riyadh"
+  ]
+ },
+ {
+  "a2": "KY",
+  "a3": "CYM",
+  "num": "136",
+  "name": "Cayman Islands",
+  "also": [],
+  "slug": "cayman-islands",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "KYD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".ky"
+  ],
+  "zones": [
+   "America/Panama"
+  ]
+ },
+ {
+  "a2": "KZ",
+  "a3": "KAZ",
+  "num": "398",
+  "name": "Kazakhstan",
+  "also": [],
+  "slug": "kazakhstan",
+  "region": "Central Asia",
+  "continent": "Asia",
+  "currencies": [
+   "KZT"
+  ],
+  "languages": [
+   {
+    "code": "kk",
+    "base": "kk",
+    "name": "Kazakh",
+    "status": "official"
+   },
+   {
+    "code": "ru",
+    "base": "ru",
+    "name": "Russian",
+    "status": "official"
+   }
+  ],
+  "calling": "7",
+  "tld": [
+   ".kz"
+  ],
+  "zones": [
+   "Asia/Almaty",
+   "Asia/Qyzylorda",
+   "Asia/Qostanay",
+   "Asia/Aqtobe",
+   "Asia/Aqtau",
+   "Asia/Atyrau",
+   "Asia/Oral"
+  ]
+ },
+ {
+  "a2": "LA",
+  "a3": "LAO",
+  "num": "418",
+  "name": "Laos",
+  "also": [],
+  "slug": "laos",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "LAK"
+  ],
+  "languages": [
+   {
+    "code": "lo",
+    "base": "lo",
+    "name": "Lao",
+    "status": "official"
+   }
+  ],
+  "calling": "856",
+  "tld": [
+   ".la"
+  ],
+  "zones": [
+   "Asia/Bangkok"
+  ]
+ },
+ {
+  "a2": "LB",
+  "a3": "LBN",
+  "num": "422",
+  "name": "Lebanon",
+  "also": [],
+  "slug": "lebanon",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "LBP"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "961",
+  "tld": [
+   ".lb"
+  ],
+  "zones": [
+   "Asia/Beirut"
+  ]
+ },
+ {
+  "a2": "LC",
+  "a3": "LCA",
+  "num": "662",
+  "name": "St. Lucia",
+  "also": [],
+  "slug": "st-lucia",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".lc"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "LI",
+  "a3": "LIE",
+  "num": "438",
+  "name": "Liechtenstein",
+  "also": [],
+  "slug": "liechtenstein",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "CHF"
+  ],
+  "languages": [
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official"
+   },
+   {
+    "code": "gsw",
+    "base": "gsw",
+    "name": "Swiss German",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "423",
+  "tld": [
+   ".li"
+  ],
+  "zones": [
+   "Europe/Zurich"
+  ]
+ },
+ {
+  "a2": "LK",
+  "a3": "LKA",
+  "num": "144",
+  "name": "Sri Lanka",
+  "also": [],
+  "slug": "sri-lanka",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "LKR"
+  ],
+  "languages": [
+   {
+    "code": "si",
+    "base": "si",
+    "name": "Sinhala",
+    "status": "official"
+   },
+   {
+    "code": "ta",
+    "base": "ta",
+    "name": "Tamil",
+    "status": "official"
+   }
+  ],
+  "calling": "94",
+  "tld": [
+   ".lk"
+  ],
+  "zones": [
+   "Asia/Colombo"
+  ]
+ },
+ {
+  "a2": "LR",
+  "a3": "LBR",
+  "num": "430",
+  "name": "Liberia",
+  "also": [],
+  "slug": "liberia",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "LRD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "231",
+  "tld": [
+   ".lr"
+  ],
+  "zones": [
+   "Africa/Monrovia"
+  ]
+ },
+ {
+  "a2": "LS",
+  "a3": "LSO",
+  "num": "426",
+  "name": "Lesotho",
+  "also": [],
+  "slug": "lesotho",
+  "region": "Southern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "ZAR",
+   "LSL"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "st",
+    "base": "st",
+    "name": "Southern Sotho",
+    "status": "official"
+   }
+  ],
+  "calling": "266",
+  "tld": [
+   ".ls"
+  ],
+  "zones": [
+   "Africa/Johannesburg"
+  ]
+ },
+ {
+  "a2": "LT",
+  "a3": "LTU",
+  "num": "440",
+  "name": "Lithuania",
+  "also": [],
+  "slug": "lithuania",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "lt",
+    "base": "lt",
+    "name": "Lithuanian",
+    "status": "official"
+   }
+  ],
+  "calling": "370",
+  "tld": [
+   ".lt"
+  ],
+  "zones": [
+   "Europe/Vilnius"
+  ]
+ },
+ {
+  "a2": "LU",
+  "a3": "LUX",
+  "num": "442",
+  "name": "Luxembourg",
+  "also": [],
+  "slug": "luxembourg",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "lb",
+    "base": "lb",
+    "name": "Luxembourgish",
+    "status": "official"
+   }
+  ],
+  "calling": "352",
+  "tld": [
+   ".lu"
+  ],
+  "zones": [
+   "Europe/Brussels"
+  ]
+ },
+ {
+  "a2": "LV",
+  "a3": "LVA",
+  "num": "428",
+  "name": "Latvia",
+  "also": [],
+  "slug": "latvia",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "lv",
+    "base": "lv",
+    "name": "Latvian",
+    "status": "official"
+   }
+  ],
+  "calling": "371",
+  "tld": [
+   ".lv"
+  ],
+  "zones": [
+   "Europe/Riga"
+  ]
+ },
+ {
+  "a2": "LY",
+  "a3": "LBY",
+  "num": "434",
+  "name": "Libya",
+  "also": [],
+  "slug": "libya",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "LYD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "218",
+  "tld": [
+   ".ly"
+  ],
+  "zones": [
+   "Africa/Tripoli"
+  ]
+ },
+ {
+  "a2": "MA",
+  "a3": "MAR",
+  "num": "504",
+  "name": "Morocco",
+  "also": [],
+  "slug": "morocco",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MAD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "de facto official"
+   },
+   {
+    "code": "tzm",
+    "base": "tzm",
+    "name": "Central Atlas Tamazight",
+    "status": "official"
+   }
+  ],
+  "calling": "212",
+  "tld": [
+   ".ma"
+  ],
+  "zones": [
+   "Africa/Casablanca"
+  ]
+ },
+ {
+  "a2": "MC",
+  "a3": "MCO",
+  "num": "492",
+  "name": "Monaco",
+  "also": [],
+  "slug": "monaco",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "377",
+  "tld": [
+   ".mc"
+  ],
+  "zones": [
+   "Europe/Paris"
+  ]
+ },
+ {
+  "a2": "MD",
+  "a3": "MDA",
+  "num": "498",
+  "name": "Moldova",
+  "also": [],
+  "slug": "moldova",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "MDL"
+  ],
+  "languages": [
+   {
+    "code": "ro",
+    "base": "ro",
+    "name": "Romanian",
+    "status": "official"
+   }
+  ],
+  "calling": "373",
+  "tld": [
+   ".md"
+  ],
+  "zones": [
+   "Europe/Chisinau"
+  ]
+ },
+ {
+  "a2": "ME",
+  "a3": "MNE",
+  "num": "499",
+  "name": "Montenegro",
+  "also": [],
+  "slug": "montenegro",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "sr-Latn",
+    "base": "sr",
+    "name": "Serbian",
+    "status": "official"
+   }
+  ],
+  "calling": "382",
+  "tld": [
+   ".me"
+  ],
+  "zones": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "a2": "MF",
+  "a3": "MAF",
+  "num": "663",
+  "name": "St. Martin",
+  "also": [],
+  "slug": "st-martin",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "590",
+  "tld": [],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "MG",
+  "a3": "MDG",
+  "num": "450",
+  "name": "Madagascar",
+  "also": [],
+  "slug": "madagascar",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MGA"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "mg",
+    "base": "mg",
+    "name": "Malagasy",
+    "status": "official"
+   }
+  ],
+  "calling": "261",
+  "tld": [
+   ".mg"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "MH",
+  "a3": "MHL",
+  "num": "584",
+  "name": "Marshall Islands",
+  "also": [],
+  "slug": "marshall-islands",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "mh",
+    "base": "mh",
+    "name": "Marshallese",
+    "status": "official"
+   }
+  ],
+  "calling": "692",
+  "tld": [
+   ".mh"
+  ],
+  "zones": [
+   "Pacific/Tarawa",
+   "Pacific/Kwajalein"
+  ]
+ },
+ {
+  "a2": "MK",
+  "a3": "MKD",
+  "num": "807",
+  "name": "North Macedonia",
+  "also": [],
+  "slug": "north-macedonia",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "MKD"
+  ],
+  "languages": [
+   {
+    "code": "mk",
+    "base": "mk",
+    "name": "Macedonian",
+    "status": "official"
+   },
+   {
+    "code": "sq",
+    "base": "sq",
+    "name": "Albanian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "389",
+  "tld": [
+   ".mk"
+  ],
+  "zones": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "a2": "ML",
+  "a3": "MLI",
+  "num": "466",
+  "name": "Mali",
+  "also": [],
+  "slug": "mali",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "223",
+  "tld": [
+   ".ml"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "MM",
+  "a3": "MMR",
+  "num": "104",
+  "name": "Myanmar (Burma)",
+  "also": [
+   "Myanmar"
+  ],
+  "slug": "myanmar-burma",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "MMK"
+  ],
+  "languages": [
+   {
+    "code": "my",
+    "base": "my",
+    "name": "Burmese",
+    "status": "official"
+   }
+  ],
+  "calling": "95",
+  "tld": [
+   ".mm"
+  ],
+  "zones": [
+   "Asia/Yangon"
+  ]
+ },
+ {
+  "a2": "MN",
+  "a3": "MNG",
+  "num": "496",
+  "name": "Mongolia",
+  "also": [],
+  "slug": "mongolia",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "MNT"
+  ],
+  "languages": [
+   {
+    "code": "mn",
+    "base": "mn",
+    "name": "Mongolian",
+    "status": "official"
+   }
+  ],
+  "calling": "976",
+  "tld": [
+   ".mn"
+  ],
+  "zones": [
+   "Asia/Ulaanbaatar",
+   "Asia/Hovd"
+  ]
+ },
+ {
+  "a2": "MO",
+  "a3": "MAC",
+  "num": "446",
+  "name": "Macao",
+  "also": [],
+  "slug": "macao",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "MOP"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   },
+   {
+    "code": "yue",
+    "base": "yue",
+    "name": "Cantonese",
+    "status": "de facto official"
+   },
+   {
+    "code": "zh-Hant",
+    "base": "zh",
+    "name": "Traditional Chinese",
+    "status": "official"
+   }
+  ],
+  "calling": "853",
+  "tld": [
+   ".mo"
+  ],
+  "zones": [
+   "Asia/Macau"
+  ]
+ },
+ {
+  "a2": "MP",
+  "a3": "MNP",
+  "num": "580",
+  "name": "Northern Mariana Islands",
+  "also": [],
+  "slug": "northern-mariana-islands",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".mp"
+  ],
+  "zones": [
+   "Pacific/Guam"
+  ]
+ },
+ {
+  "a2": "MQ",
+  "a3": "MTQ",
+  "num": "474",
+  "name": "Martinique",
+  "also": [],
+  "slug": "martinique",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "596",
+  "tld": [
+   ".mq"
+  ],
+  "zones": [
+   "America/Martinique"
+  ]
+ },
+ {
+  "a2": "MR",
+  "a3": "MRT",
+  "num": "478",
+  "name": "Mauritania",
+  "also": [],
+  "slug": "mauritania",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MRU"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "222",
+  "tld": [
+   ".mr"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "MS",
+  "a3": "MSR",
+  "num": "500",
+  "name": "Montserrat",
+  "also": [],
+  "slug": "montserrat",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".ms"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "MT",
+  "a3": "MLT",
+  "num": "470",
+  "name": "Malta",
+  "also": [],
+  "slug": "malta",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "mt",
+    "base": "mt",
+    "name": "Maltese",
+    "status": "official"
+   }
+  ],
+  "calling": "356",
+  "tld": [
+   ".mt"
+  ],
+  "zones": [
+   "Europe/Malta"
+  ]
+ },
+ {
+  "a2": "MU",
+  "a3": "MUS",
+  "num": "480",
+  "name": "Mauritius",
+  "also": [],
+  "slug": "mauritius",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MUR"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "230",
+  "tld": [
+   ".mu"
+  ],
+  "zones": [
+   "Indian/Mauritius"
+  ]
+ },
+ {
+  "a2": "MV",
+  "a3": "MDV",
+  "num": "462",
+  "name": "Maldives",
+  "also": [],
+  "slug": "maldives",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "MVR"
+  ],
+  "languages": [
+   {
+    "code": "dv",
+    "base": "dv",
+    "name": "Divehi",
+    "status": "official"
+   }
+  ],
+  "calling": "960",
+  "tld": [
+   ".mv"
+  ],
+  "zones": [
+   "Indian/Maldives"
+  ]
+ },
+ {
+  "a2": "MW",
+  "a3": "MWI",
+  "num": "454",
+  "name": "Malawi",
+  "also": [],
+  "slug": "malawi",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MWK"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ny",
+    "base": "ny",
+    "name": "Nyanja",
+    "status": "official"
+   }
+  ],
+  "calling": "265",
+  "tld": [
+   ".mw"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ },
+ {
+  "a2": "MX",
+  "a3": "MEX",
+  "num": "484",
+  "name": "Mexico",
+  "also": [],
+  "slug": "mexico",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "MXN"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "52",
+  "tld": [
+   ".mx"
+  ],
+  "zones": [
+   "America/Mexico_City",
+   "America/Cancun",
+   "America/Merida",
+   "America/Monterrey",
+   "America/Matamoros",
+   "America/Chihuahua",
+   "America/Ciudad_Juarez",
+   "America/Ojinaga",
+   "America/Mazatlan",
+   "America/Bahia_Banderas",
+   "America/Hermosillo",
+   "America/Tijuana"
+  ]
+ },
+ {
+  "a2": "MY",
+  "a3": "MYS",
+  "num": "458",
+  "name": "Malaysia",
+  "also": [],
+  "slug": "malaysia",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "MYR"
+  ],
+  "languages": [
+   {
+    "code": "ms",
+    "base": "ms",
+    "name": "Malay",
+    "status": "official"
+   }
+  ],
+  "calling": "60",
+  "tld": [
+   ".my"
+  ],
+  "zones": [
+   "Asia/Kuching",
+   "Asia/Singapore"
+  ]
+ },
+ {
+  "a2": "MZ",
+  "a3": "MOZ",
+  "num": "508",
+  "name": "Mozambique",
+  "also": [],
+  "slug": "mozambique",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "MZN"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "258",
+  "tld": [
+   ".mz"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ },
+ {
+  "a2": "NA",
+  "a3": "NAM",
+  "num": "516",
+  "name": "Namibia",
+  "also": [],
+  "slug": "namibia",
+  "region": "Southern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "NAD",
+   "ZAR"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "264",
+  "tld": [
+   ".na"
+  ],
+  "zones": [
+   "Africa/Windhoek"
+  ]
+ },
+ {
+  "a2": "NC",
+  "a3": "NCL",
+  "num": "540",
+  "name": "New Caledonia",
+  "also": [],
+  "slug": "new-caledonia",
+  "region": "Melanesia",
+  "continent": "Oceania",
+  "currencies": [
+   "XPF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "687",
+  "tld": [
+   ".nc"
+  ],
+  "zones": [
+   "Pacific/Noumea"
+  ]
+ },
+ {
+  "a2": "NE",
+  "a3": "NER",
+  "num": "562",
+  "name": "Niger",
+  "also": [],
+  "slug": "niger",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "227",
+  "tld": [
+   ".ne"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "NF",
+  "a3": "NFK",
+  "num": "574",
+  "name": "Norfolk Island",
+  "also": [],
+  "slug": "norfolk-island",
+  "region": "Australasia",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "672",
+  "tld": [
+   ".nf"
+  ],
+  "zones": [
+   "Pacific/Norfolk"
+  ]
+ },
+ {
+  "a2": "NG",
+  "a3": "NGA",
+  "num": "566",
+  "name": "Nigeria",
+  "also": [],
+  "slug": "nigeria",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "NGN"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "yo",
+    "base": "yo",
+    "name": "Yoruba",
+    "status": "official"
+   }
+  ],
+  "calling": "234",
+  "tld": [
+   ".ng"
+  ],
+  "zones": [
+   "Africa/Lagos"
+  ]
+ },
+ {
+  "a2": "NI",
+  "a3": "NIC",
+  "num": "558",
+  "name": "Nicaragua",
+  "also": [],
+  "slug": "nicaragua",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "NIO"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "505",
+  "tld": [
+   ".ni"
+  ],
+  "zones": [
+   "America/Managua"
+  ]
+ },
+ {
+  "a2": "NL",
+  "a3": "NLD",
+  "num": "528",
+  "name": "Netherlands",
+  "also": [],
+  "slug": "netherlands",
+  "region": "Western Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fy",
+    "base": "fy",
+    "name": "Western Frisian",
+    "status": "official in a region"
+   },
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   }
+  ],
+  "calling": "31",
+  "tld": [
+   ".nl"
+  ],
+  "zones": [
+   "Europe/Brussels"
+  ]
+ },
+ {
+  "a2": "NO",
+  "a3": "NOR",
+  "num": "578",
+  "name": "Norway",
+  "also": [],
+  "slug": "norway",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "NOK"
+  ],
+  "languages": [
+   {
+    "code": "nb",
+    "base": "nb",
+    "name": "Norwegian Bokmål",
+    "status": "official"
+   },
+   {
+    "code": "nn",
+    "base": "nn",
+    "name": "Norwegian Nynorsk",
+    "status": "official"
+   },
+   {
+    "code": "no",
+    "base": "no",
+    "name": "Norwegian",
+    "status": "official"
+   },
+   {
+    "code": "se",
+    "base": "se",
+    "name": "Northern Sami",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "47",
+  "tld": [
+   ".no"
+  ],
+  "zones": [
+   "Europe/Berlin"
+  ]
+ },
+ {
+  "a2": "NP",
+  "a3": "NPL",
+  "num": "524",
+  "name": "Nepal",
+  "also": [],
+  "slug": "nepal",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "NPR"
+  ],
+  "languages": [
+   {
+    "code": "ne",
+    "base": "ne",
+    "name": "Nepali",
+    "status": "official"
+   }
+  ],
+  "calling": "977",
+  "tld": [
+   ".np"
+  ],
+  "zones": [
+   "Asia/Kathmandu"
+  ]
+ },
+ {
+  "a2": "NR",
+  "a3": "NRU",
+  "num": "520",
+  "name": "Nauru",
+  "also": [
+   "Naoero"
+  ],
+  "slug": "nauru",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "na",
+    "base": "na",
+    "name": "Nauru",
+    "status": "official"
+   }
+  ],
+  "calling": "674",
+  "tld": [
+   ".nr"
+  ],
+  "zones": [
+   "Pacific/Nauru"
+  ]
+ },
+ {
+  "a2": "NU",
+  "a3": "NIU",
+  "num": "570",
+  "name": "Niue",
+  "also": [],
+  "slug": "niue",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "NZD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "niu",
+    "base": "niu",
+    "name": "Niuean",
+    "status": "official"
+   }
+  ],
+  "calling": "683",
+  "tld": [
+   ".nu"
+  ],
+  "zones": [
+   "Pacific/Niue"
+  ]
+ },
+ {
+  "a2": "NZ",
+  "a3": "NZL",
+  "num": "554",
+  "name": "New Zealand",
+  "also": [
+   "Aotearoa New Zealand"
+  ],
+  "slug": "new-zealand",
+  "region": "Australasia",
+  "continent": "Oceania",
+  "currencies": [
+   "NZD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   },
+   {
+    "code": "mi",
+    "base": "mi",
+    "name": "Māori",
+    "status": "official"
+   }
+  ],
+  "calling": "64",
+  "tld": [
+   ".nz"
+  ],
+  "zones": [
+   "Pacific/Auckland",
+   "Pacific/Chatham"
+  ]
+ },
+ {
+  "a2": "OM",
+  "a3": "OMN",
+  "num": "512",
+  "name": "Oman",
+  "also": [],
+  "slug": "oman",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "OMR"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "968",
+  "tld": [
+   ".om"
+  ],
+  "zones": [
+   "Asia/Dubai"
+  ]
+ },
+ {
+  "a2": "PA",
+  "a3": "PAN",
+  "num": "591",
+  "name": "Panama",
+  "also": [],
+  "slug": "panama",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "PAB",
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "507",
+  "tld": [
+   ".pa"
+  ],
+  "zones": [
+   "America/Panama"
+  ]
+ },
+ {
+  "a2": "PE",
+  "a3": "PER",
+  "num": "604",
+  "name": "Peru",
+  "also": [],
+  "slug": "peru",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "PEN"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "qu",
+    "base": "qu",
+    "name": "Quechua",
+    "status": "official"
+   }
+  ],
+  "calling": "51",
+  "tld": [
+   ".pe"
+  ],
+  "zones": [
+   "America/Lima"
+  ]
+ },
+ {
+  "a2": "PF",
+  "a3": "PYF",
+  "num": "258",
+  "name": "French Polynesia",
+  "also": [],
+  "slug": "french-polynesia",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "XPF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "ty",
+    "base": "ty",
+    "name": "Tahitian",
+    "status": "official"
+   }
+  ],
+  "calling": "689",
+  "tld": [
+   ".pf"
+  ],
+  "zones": [
+   "Pacific/Tahiti",
+   "Pacific/Marquesas",
+   "Pacific/Gambier"
+  ]
+ },
+ {
+  "a2": "PG",
+  "a3": "PNG",
+  "num": "598",
+  "name": "Papua New Guinea",
+  "also": [],
+  "slug": "papua-new-guinea",
+  "region": "Melanesia",
+  "continent": "Oceania",
+  "currencies": [
+   "PGK"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ho",
+    "base": "ho",
+    "name": "Hiri Motu",
+    "status": "official"
+   },
+   {
+    "code": "tpi",
+    "base": "tpi",
+    "name": "Tok Pisin",
+    "status": "official"
+   }
+  ],
+  "calling": "675",
+  "tld": [
+   ".pg"
+  ],
+  "zones": [
+   "Pacific/Port_Moresby",
+   "Pacific/Bougainville"
+  ]
+ },
+ {
+  "a2": "PH",
+  "a3": "PHL",
+  "num": "608",
+  "name": "Philippines",
+  "also": [],
+  "slug": "philippines",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "PHP"
+  ],
+  "languages": [
+   {
+    "code": "ceb",
+    "base": "ceb",
+    "name": "Cebuano",
+    "status": "official in a region"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fil",
+    "base": "fil",
+    "name": "Filipino",
+    "status": "official"
+   },
+   {
+    "code": "hil",
+    "base": "hil",
+    "name": "Hiligaynon",
+    "status": "official in a region"
+   },
+   {
+    "code": "ilo",
+    "base": "ilo",
+    "name": "Iloko",
+    "status": "official in a region"
+   },
+   {
+    "code": "mdh",
+    "base": "mdh",
+    "name": "mdh",
+    "status": "official in a region"
+   },
+   {
+    "code": "pag",
+    "base": "pag",
+    "name": "Pangasinan",
+    "status": "official in a region"
+   },
+   {
+    "code": "tsg",
+    "base": "tsg",
+    "name": "tsg",
+    "status": "official in a region"
+   },
+   {
+    "code": "war",
+    "base": "war",
+    "name": "Waray",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "63",
+  "tld": [
+   ".ph"
+  ],
+  "zones": [
+   "Asia/Manila"
+  ]
+ },
+ {
+  "a2": "PK",
+  "a3": "PAK",
+  "num": "586",
+  "name": "Pakistan",
+  "also": [],
+  "slug": "pakistan",
+  "region": "Southern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "PKR"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ur",
+    "base": "ur",
+    "name": "Urdu",
+    "status": "official"
+   }
+  ],
+  "calling": "92",
+  "tld": [
+   ".pk"
+  ],
+  "zones": [
+   "Asia/Karachi"
+  ]
+ },
+ {
+  "a2": "PL",
+  "a3": "POL",
+  "num": "616",
+  "name": "Poland",
+  "also": [],
+  "slug": "poland",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "PLN"
+  ],
+  "languages": [
+   {
+    "code": "csb",
+    "base": "csb",
+    "name": "Kashubian",
+    "status": "official in a region"
+   },
+   {
+    "code": "de",
+    "base": "de",
+    "name": "German",
+    "status": "official in a region"
+   },
+   {
+    "code": "lt",
+    "base": "lt",
+    "name": "Lithuanian",
+    "status": "official in a region"
+   },
+   {
+    "code": "pl",
+    "base": "pl",
+    "name": "Polish",
+    "status": "official"
+   }
+  ],
+  "calling": "48",
+  "tld": [
+   ".pl"
+  ],
+  "zones": [
+   "Europe/Warsaw"
+  ]
+ },
+ {
+  "a2": "PM",
+  "a3": "SPM",
+  "num": "666",
+  "name": "St. Pierre & Miquelon",
+  "also": [],
+  "slug": "st-pierre-and-miquelon",
+  "region": "Northern America",
+  "continent": "Americas",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "508",
+  "tld": [
+   ".pm"
+  ],
+  "zones": [
+   "America/Miquelon"
+  ]
+ },
+ {
+  "a2": "PN",
+  "a3": "PCN",
+  "num": "612",
+  "name": "Pitcairn Islands",
+  "also": [
+   "Pitcairn"
+  ],
+  "slug": "pitcairn-islands",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "NZD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "",
+  "tld": [
+   ".pn"
+  ],
+  "zones": [
+   "Pacific/Pitcairn"
+  ]
+ },
+ {
+  "a2": "PR",
+  "a3": "PRI",
+  "num": "630",
+  "name": "Puerto Rico",
+  "also": [],
+  "slug": "puerto-rico",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   },
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".pr"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "PS",
+  "a3": "PSE",
+  "num": "275",
+  "name": "Palestinian Territories",
+  "also": [
+   "Palestine"
+  ],
+  "slug": "palestinian-territories",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "ILS",
+   "JOD"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "970",
+  "tld": [
+   ".ps"
+  ],
+  "zones": [
+   "Asia/Gaza",
+   "Asia/Hebron"
+  ]
+ },
+ {
+  "a2": "PT",
+  "a3": "PRT",
+  "num": "620",
+  "name": "Portugal",
+  "also": [],
+  "slug": "portugal",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "351",
+  "tld": [
+   ".pt"
+  ],
+  "zones": [
+   "Europe/Lisbon",
+   "Atlantic/Madeira",
+   "Atlantic/Azores"
+  ]
+ },
+ {
+  "a2": "PW",
+  "a3": "PLW",
+  "num": "585",
+  "name": "Palau",
+  "also": [],
+  "slug": "palau",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "pau",
+    "base": "pau",
+    "name": "Palauan",
+    "status": "official"
+   }
+  ],
+  "calling": "680",
+  "tld": [
+   ".pw"
+  ],
+  "zones": [
+   "Pacific/Palau"
+  ]
+ },
+ {
+  "a2": "PY",
+  "a3": "PRY",
+  "num": "600",
+  "name": "Paraguay",
+  "also": [],
+  "slug": "paraguay",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "PYG"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   },
+   {
+    "code": "gn",
+    "base": "gn",
+    "name": "Guarani",
+    "status": "official"
+   }
+  ],
+  "calling": "595",
+  "tld": [
+   ".py"
+  ],
+  "zones": [
+   "America/Asuncion"
+  ]
+ },
+ {
+  "a2": "QA",
+  "a3": "QAT",
+  "num": "634",
+  "name": "Qatar",
+  "also": [],
+  "slug": "qatar",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "QAR"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "974",
+  "tld": [
+   ".qa"
+  ],
+  "zones": [
+   "Asia/Qatar"
+  ]
+ },
+ {
+  "a2": "RE",
+  "a3": "REU",
+  "num": "638",
+  "name": "Réunion",
+  "also": [],
+  "slug": "reunion",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "262",
+  "tld": [
+   ".re"
+  ],
+  "zones": [
+   "Asia/Dubai"
+  ]
+ },
+ {
+  "a2": "RO",
+  "a3": "ROU",
+  "num": "642",
+  "name": "Romania",
+  "also": [],
+  "slug": "romania",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "RON"
+  ],
+  "languages": [
+   {
+    "code": "ro",
+    "base": "ro",
+    "name": "Romanian",
+    "status": "official"
+   }
+  ],
+  "calling": "40",
+  "tld": [
+   ".ro"
+  ],
+  "zones": [
+   "Europe/Bucharest"
+  ]
+ },
+ {
+  "a2": "RS",
+  "a3": "SRB",
+  "num": "688",
+  "name": "Serbia",
+  "also": [],
+  "slug": "serbia",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "RSD"
+  ],
+  "languages": [
+   {
+    "code": "hr",
+    "base": "hr",
+    "name": "Croatian",
+    "status": "official in a region"
+   },
+   {
+    "code": "hu",
+    "base": "hu",
+    "name": "Hungarian",
+    "status": "official in a region"
+   },
+   {
+    "code": "ro",
+    "base": "ro",
+    "name": "Romanian",
+    "status": "official in a region"
+   },
+   {
+    "code": "sk",
+    "base": "sk",
+    "name": "Slovak",
+    "status": "official in a region"
+   },
+   {
+    "code": "sr",
+    "base": "sr",
+    "name": "Serbian",
+    "status": "official"
+   },
+   {
+    "code": "sr-Latn",
+    "base": "sr",
+    "name": "Serbian",
+    "status": "official"
+   },
+   {
+    "code": "uk",
+    "base": "uk",
+    "name": "Ukrainian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "381",
+  "tld": [
+   ".rs"
+  ],
+  "zones": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "a2": "RU",
+  "a3": "RUS",
+  "num": "643",
+  "name": "Russia",
+  "also": [],
+  "slug": "russia",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "RUB"
+  ],
+  "languages": [
+   {
+    "code": "ady",
+    "base": "ady",
+    "name": "Adyghe",
+    "status": "official in a region"
+   },
+   {
+    "code": "av",
+    "base": "av",
+    "name": "Avaric",
+    "status": "official in a region"
+   },
+   {
+    "code": "az-Cyrl",
+    "base": "az",
+    "name": "Azerbaijani",
+    "status": "official in a region"
+   },
+   {
+    "code": "ba",
+    "base": "ba",
+    "name": "Bashkir",
+    "status": "official in a region"
+   },
+   {
+    "code": "bua",
+    "base": "bua",
+    "name": "Buriat",
+    "status": "official in a region"
+   },
+   {
+    "code": "ce",
+    "base": "ce",
+    "name": "Chechen",
+    "status": "official in a region"
+   },
+   {
+    "code": "inh",
+    "base": "inh",
+    "name": "Ingush",
+    "status": "official in a region"
+   },
+   {
+    "code": "kbd",
+    "base": "kbd",
+    "name": "Kabardian",
+    "status": "official in a region"
+   },
+   {
+    "code": "koi",
+    "base": "koi",
+    "name": "Komi-Permyak",
+    "status": "official in a region"
+   },
+   {
+    "code": "krc",
+    "base": "krc",
+    "name": "Karachay-Balkar",
+    "status": "official in a region"
+   },
+   {
+    "code": "kum",
+    "base": "kum",
+    "name": "Kumyk",
+    "status": "official in a region"
+   },
+   {
+    "code": "kv",
+    "base": "kv",
+    "name": "Komi",
+    "status": "official in a region"
+   },
+   {
+    "code": "lbe",
+    "base": "lbe",
+    "name": "lbe",
+    "status": "official in a region"
+   },
+   {
+    "code": "lez",
+    "base": "lez",
+    "name": "Lezghian",
+    "status": "official in a region"
+   },
+   {
+    "code": "mdf",
+    "base": "mdf",
+    "name": "Moksha",
+    "status": "official in a region"
+   },
+   {
+    "code": "myv",
+    "base": "myv",
+    "name": "Erzya",
+    "status": "official in a region"
+   },
+   {
+    "code": "ru",
+    "base": "ru",
+    "name": "Russian",
+    "status": "official"
+   },
+   {
+    "code": "sah",
+    "base": "sah",
+    "name": "Yakut",
+    "status": "official in a region"
+   },
+   {
+    "code": "tt",
+    "base": "tt",
+    "name": "Tatar",
+    "status": "official in a region"
+   },
+   {
+    "code": "tyv",
+    "base": "tyv",
+    "name": "Tuvinian",
+    "status": "official in a region"
+   },
+   {
+    "code": "udm",
+    "base": "udm",
+    "name": "Udmurt",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "7",
+  "tld": [
+   ".ru"
+  ],
+  "zones": [
+   "Europe/Kaliningrad",
+   "Europe/Moscow",
+   "Europe/Simferopol",
+   "Europe/Kirov",
+   "Europe/Volgograd",
+   "Europe/Astrakhan",
+   "Europe/Saratov",
+   "Europe/Ulyanovsk",
+   "Europe/Samara",
+   "Asia/Yekaterinburg",
+   "Asia/Omsk",
+   "Asia/Novosibirsk",
+   "Asia/Barnaul",
+   "Asia/Tomsk",
+   "Asia/Novokuznetsk",
+   "Asia/Krasnoyarsk",
+   "Asia/Irkutsk",
+   "Asia/Chita",
+   "Asia/Yakutsk",
+   "Asia/Khandyga",
+   "Asia/Vladivostok",
+   "Asia/Ust-Nera",
+   "Asia/Magadan",
+   "Asia/Sakhalin",
+   "Asia/Srednekolymsk",
+   "Asia/Kamchatka",
+   "Asia/Anadyr"
+  ]
+ },
+ {
+  "a2": "RW",
+  "a3": "RWA",
+  "num": "646",
+  "name": "Rwanda",
+  "also": [],
+  "slug": "rwanda",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "RWF"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "rw",
+    "base": "rw",
+    "name": "Kinyarwanda",
+    "status": "official"
+   }
+  ],
+  "calling": "250",
+  "tld": [
+   ".rw"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ },
+ {
+  "a2": "SA",
+  "a3": "SAU",
+  "num": "682",
+  "name": "Saudi Arabia",
+  "also": [],
+  "slug": "saudi-arabia",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "SAR"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "966",
+  "tld": [
+   ".sa"
+  ],
+  "zones": [
+   "Asia/Riyadh"
+  ]
+ },
+ {
+  "a2": "SB",
+  "a3": "SLB",
+  "num": "090",
+  "name": "Solomon Islands",
+  "also": [],
+  "slug": "solomon-islands",
+  "region": "Melanesia",
+  "continent": "Oceania",
+  "currencies": [
+   "SBD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "677",
+  "tld": [
+   ".sb"
+  ],
+  "zones": [
+   "Pacific/Guadalcanal"
+  ]
+ },
+ {
+  "a2": "SC",
+  "a3": "SYC",
+  "num": "690",
+  "name": "Seychelles",
+  "also": [],
+  "slug": "seychelles",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SCR"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "248",
+  "tld": [
+   ".sc"
+  ],
+  "zones": [
+   "Asia/Dubai"
+  ]
+ },
+ {
+  "a2": "SD",
+  "a3": "SDN",
+  "num": "729",
+  "name": "Sudan",
+  "also": [],
+  "slug": "sudan",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SDG"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "249",
+  "tld": [
+   ".sd"
+  ],
+  "zones": [
+   "Africa/Khartoum"
+  ]
+ },
+ {
+  "a2": "SE",
+  "a3": "SWE",
+  "num": "752",
+  "name": "Sweden",
+  "also": [],
+  "slug": "sweden",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "SEK"
+  ],
+  "languages": [
+   {
+    "code": "fi",
+    "base": "fi",
+    "name": "Finnish",
+    "status": "official in a region"
+   },
+   {
+    "code": "sv",
+    "base": "sv",
+    "name": "Swedish",
+    "status": "official"
+   }
+  ],
+  "calling": "46",
+  "tld": [
+   ".se"
+  ],
+  "zones": [
+   "Europe/Berlin"
+  ]
+ },
+ {
+  "a2": "SG",
+  "a3": "SGP",
+  "num": "702",
+  "name": "Singapore",
+  "also": [],
+  "slug": "singapore",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "SGD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ms",
+    "base": "ms",
+    "name": "Malay",
+    "status": "official"
+   },
+   {
+    "code": "ta",
+    "base": "ta",
+    "name": "Tamil",
+    "status": "official"
+   },
+   {
+    "code": "zh",
+    "base": "zh",
+    "name": "Chinese",
+    "status": "official"
+   }
+  ],
+  "calling": "65",
+  "tld": [
+   ".sg"
+  ],
+  "zones": [
+   "Asia/Singapore"
+  ]
+ },
+ {
+  "a2": "SH",
+  "a3": "SHN",
+  "num": "654",
+  "name": "St. Helena, Ascension & Tristan da Cunha",
+  "also": [
+   "St. Helena"
+  ],
+  "slug": "st-helena-ascension-and-tristan-da-cunha",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SHP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "290",
+  "tld": [
+   ".sh"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "SI",
+  "a3": "SVN",
+  "num": "705",
+  "name": "Slovenia",
+  "also": [],
+  "slug": "slovenia",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "sl",
+    "base": "sl",
+    "name": "Slovenian",
+    "status": "official"
+   },
+   {
+    "code": "vec",
+    "base": "vec",
+    "name": "Venetian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "386",
+  "tld": [
+   ".si"
+  ],
+  "zones": [
+   "Europe/Belgrade"
+  ]
+ },
+ {
+  "a2": "SJ",
+  "a3": "SJM",
+  "num": "744",
+  "name": "Svalbard & Jan Mayen",
+  "also": [],
+  "slug": "svalbard-and-jan-mayen",
+  "region": "Northern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "NOK"
+  ],
+  "languages": [
+   {
+    "code": "nb",
+    "base": "nb",
+    "name": "Norwegian Bokmål",
+    "status": "official"
+   }
+  ],
+  "calling": "47",
+  "tld": [
+   ".sj"
+  ],
+  "zones": [
+   "Europe/Berlin"
+  ]
+ },
+ {
+  "a2": "SK",
+  "a3": "SVK",
+  "num": "703",
+  "name": "Slovakia",
+  "also": [],
+  "slug": "slovakia",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "sk",
+    "base": "sk",
+    "name": "Slovak",
+    "status": "official"
+   }
+  ],
+  "calling": "421",
+  "tld": [
+   ".sk"
+  ],
+  "zones": [
+   "Europe/Prague"
+  ]
+ },
+ {
+  "a2": "SL",
+  "a3": "SLE",
+  "num": "694",
+  "name": "Sierra Leone",
+  "also": [],
+  "slug": "sierra-leone",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SLE"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "232",
+  "tld": [
+   ".sl"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "SM",
+  "a3": "SMR",
+  "num": "674",
+  "name": "San Marino",
+  "also": [],
+  "slug": "san-marino",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "it",
+    "base": "it",
+    "name": "Italian",
+    "status": "official"
+   }
+  ],
+  "calling": "378",
+  "tld": [
+   ".sm"
+  ],
+  "zones": [
+   "Europe/Rome"
+  ]
+ },
+ {
+  "a2": "SN",
+  "a3": "SEN",
+  "num": "686",
+  "name": "Senegal",
+  "also": [],
+  "slug": "senegal",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "bjt",
+    "base": "bjt",
+    "name": "bjt",
+    "status": "official in a region"
+   },
+   {
+    "code": "bsc",
+    "base": "bsc",
+    "name": "bsc",
+    "status": "official in a region"
+   },
+   {
+    "code": "dyo",
+    "base": "dyo",
+    "name": "Jola-Fonyi",
+    "status": "official in a region"
+   },
+   {
+    "code": "ff",
+    "base": "ff",
+    "name": "Fula",
+    "status": "official in a region"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   },
+   {
+    "code": "knf",
+    "base": "knf",
+    "name": "knf",
+    "status": "official in a region"
+   },
+   {
+    "code": "mey-Latn",
+    "base": "mey",
+    "name": "mey-Latn",
+    "status": "official in a region"
+   },
+   {
+    "code": "mfv",
+    "base": "mfv",
+    "name": "mfv",
+    "status": "official in a region"
+   },
+   {
+    "code": "sav",
+    "base": "sav",
+    "name": "sav",
+    "status": "official in a region"
+   },
+   {
+    "code": "snf",
+    "base": "snf",
+    "name": "snf",
+    "status": "official in a region"
+   },
+   {
+    "code": "srr",
+    "base": "srr",
+    "name": "Serer",
+    "status": "official in a region"
+   },
+   {
+    "code": "tnr",
+    "base": "tnr",
+    "name": "tnr",
+    "status": "official in a region"
+   },
+   {
+    "code": "wo",
+    "base": "wo",
+    "name": "Wolof",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "221",
+  "tld": [
+   ".sn"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "SO",
+  "a3": "SOM",
+  "num": "706",
+  "name": "Somalia",
+  "also": [],
+  "slug": "somalia",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SOS"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "so",
+    "base": "so",
+    "name": "Somali",
+    "status": "official"
+   }
+  ],
+  "calling": "252",
+  "tld": [
+   ".so"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "SR",
+  "a3": "SUR",
+  "num": "740",
+  "name": "Suriname",
+  "also": [],
+  "slug": "suriname",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "SRD"
+  ],
+  "languages": [
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   }
+  ],
+  "calling": "597",
+  "tld": [
+   ".sr"
+  ],
+  "zones": [
+   "America/Paramaribo"
+  ]
+ },
+ {
+  "a2": "SS",
+  "a3": "SSD",
+  "num": "728",
+  "name": "South Sudan",
+  "also": [],
+  "slug": "south-sudan",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SSP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "211",
+  "tld": [
+   ".ss"
+  ],
+  "zones": [
+   "Africa/Juba"
+  ]
+ },
+ {
+  "a2": "ST",
+  "a3": "STP",
+  "num": "678",
+  "name": "São Tomé & Príncipe",
+  "also": [],
+  "slug": "sao-tome-and-principe",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "STN"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   }
+  ],
+  "calling": "239",
+  "tld": [
+   ".st"
+  ],
+  "zones": [
+   "Africa/Sao_Tome"
+  ]
+ },
+ {
+  "a2": "SV",
+  "a3": "SLV",
+  "num": "222",
+  "name": "El Salvador",
+  "also": [],
+  "slug": "el-salvador",
+  "region": "Central America",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "503",
+  "tld": [
+   ".sv"
+  ],
+  "zones": [
+   "America/El_Salvador"
+  ]
+ },
+ {
+  "a2": "SX",
+  "a3": "SXM",
+  "num": "534",
+  "name": "Sint Maarten",
+  "also": [],
+  "slug": "sint-maarten",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCG"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "nl",
+    "base": "nl",
+    "name": "Dutch",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".sx"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "SY",
+  "a3": "SYR",
+  "num": "760",
+  "name": "Syria",
+  "also": [],
+  "slug": "syria",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "SYP"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "963",
+  "tld": [
+   ".sy"
+  ],
+  "zones": [
+   "Asia/Damascus"
+  ]
+ },
+ {
+  "a2": "SZ",
+  "a3": "SWZ",
+  "num": "748",
+  "name": "Eswatini",
+  "also": [
+   "Swaziland"
+  ],
+  "slug": "eswatini",
+  "region": "Southern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "SZL"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "ss",
+    "base": "ss",
+    "name": "Swati",
+    "status": "official"
+   }
+  ],
+  "calling": "268",
+  "tld": [
+   ".sz"
+  ],
+  "zones": [
+   "Africa/Johannesburg"
+  ]
+ },
+ {
+  "a2": "TC",
+  "a3": "TCA",
+  "num": "796",
+  "name": "Turks & Caicos Islands",
+  "also": [],
+  "slug": "turks-and-caicos-islands",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".tc"
+  ],
+  "zones": [
+   "America/Grand_Turk"
+  ]
+ },
+ {
+  "a2": "TD",
+  "a3": "TCD",
+  "num": "148",
+  "name": "Chad",
+  "also": [],
+  "slug": "chad",
+  "region": "Middle Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XAF"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "235",
+  "tld": [
+   ".td"
+  ],
+  "zones": [
+   "Africa/Ndjamena"
+  ]
+ },
+ {
+  "a2": "TF",
+  "a3": "ATF",
+  "num": "260",
+  "name": "French Southern and Antarctic Lands",
+  "also": [
+   "French Southern Territories"
+  ],
+  "slug": "french-southern-and-antarctic-lands",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [],
+  "calling": "",
+  "tld": [
+   ".tf"
+  ],
+  "zones": [
+   "Asia/Dubai",
+   "Indian/Maldives"
+  ]
+ },
+ {
+  "a2": "TG",
+  "a3": "TGO",
+  "num": "768",
+  "name": "Togo",
+  "also": [],
+  "slug": "togo",
+  "region": "Western Africa",
+  "continent": "Africa",
+  "currencies": [
+   "XOF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "228",
+  "tld": [
+   ".tg"
+  ],
+  "zones": [
+   "Africa/Abidjan"
+  ]
+ },
+ {
+  "a2": "TH",
+  "a3": "THA",
+  "num": "764",
+  "name": "Thailand",
+  "also": [],
+  "slug": "thailand",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "THB"
+  ],
+  "languages": [
+   {
+    "code": "th",
+    "base": "th",
+    "name": "Thai",
+    "status": "official"
+   }
+  ],
+  "calling": "66",
+  "tld": [
+   ".th"
+  ],
+  "zones": [
+   "Asia/Bangkok"
+  ]
+ },
+ {
+  "a2": "TJ",
+  "a3": "TJK",
+  "num": "762",
+  "name": "Tajikistan",
+  "also": [],
+  "slug": "tajikistan",
+  "region": "Central Asia",
+  "continent": "Asia",
+  "currencies": [
+   "TJS"
+  ],
+  "languages": [
+   {
+    "code": "tg",
+    "base": "tg",
+    "name": "Tajik",
+    "status": "official"
+   }
+  ],
+  "calling": "992",
+  "tld": [
+   ".tj"
+  ],
+  "zones": [
+   "Asia/Dushanbe"
+  ]
+ },
+ {
+  "a2": "TK",
+  "a3": "TKL",
+  "num": "772",
+  "name": "Tokelau",
+  "also": [],
+  "slug": "tokelau",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "NZD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "tkl",
+    "base": "tkl",
+    "name": "Tokelauan",
+    "status": "official"
+   }
+  ],
+  "calling": "690",
+  "tld": [
+   ".tk"
+  ],
+  "zones": [
+   "Pacific/Fakaofo"
+  ]
+ },
+ {
+  "a2": "TL",
+  "a3": "TLS",
+  "num": "626",
+  "name": "Timor-Leste",
+  "also": [
+   "East Timor"
+  ],
+  "slug": "timor-leste",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "pt",
+    "base": "pt",
+    "name": "Portuguese",
+    "status": "official"
+   },
+   {
+    "code": "tet",
+    "base": "tet",
+    "name": "Tetum",
+    "status": "official"
+   }
+  ],
+  "calling": "670",
+  "tld": [
+   ".tl"
+  ],
+  "zones": [
+   "Asia/Dili"
+  ]
+ },
+ {
+  "a2": "TM",
+  "a3": "TKM",
+  "num": "795",
+  "name": "Turkmenistan",
+  "also": [],
+  "slug": "turkmenistan",
+  "region": "Central Asia",
+  "continent": "Asia",
+  "currencies": [
+   "TMT"
+  ],
+  "languages": [
+   {
+    "code": "tk",
+    "base": "tk",
+    "name": "Turkmen",
+    "status": "official"
+   }
+  ],
+  "calling": "993",
+  "tld": [
+   ".tm"
+  ],
+  "zones": [
+   "Asia/Ashgabat"
+  ]
+ },
+ {
+  "a2": "TN",
+  "a3": "TUN",
+  "num": "788",
+  "name": "Tunisia",
+  "also": [],
+  "slug": "tunisia",
+  "region": "Northern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "TND"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "216",
+  "tld": [
+   ".tn"
+  ],
+  "zones": [
+   "Africa/Tunis"
+  ]
+ },
+ {
+  "a2": "TO",
+  "a3": "TON",
+  "num": "776",
+  "name": "Tonga",
+  "also": [],
+  "slug": "tonga",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "TOP"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "to",
+    "base": "to",
+    "name": "Tongan",
+    "status": "official"
+   }
+  ],
+  "calling": "676",
+  "tld": [
+   ".to"
+  ],
+  "zones": [
+   "Pacific/Tongatapu"
+  ]
+ },
+ {
+  "a2": "TR",
+  "a3": "TUR",
+  "num": "792",
+  "name": "Türkiye",
+  "also": [
+   "Turkey"
+  ],
+  "slug": "turkiye",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "TRY"
+  ],
+  "languages": [
+   {
+    "code": "tr",
+    "base": "tr",
+    "name": "Turkish",
+    "status": "official"
+   }
+  ],
+  "calling": "90",
+  "tld": [
+   ".tr"
+  ],
+  "zones": [
+   "Europe/Istanbul"
+  ]
+ },
+ {
+  "a2": "TT",
+  "a3": "TTO",
+  "num": "780",
+  "name": "Trinidad & Tobago",
+  "also": [],
+  "slug": "trinidad-and-tobago",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "TTD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".tt"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "TV",
+  "a3": "TUV",
+  "num": "798",
+  "name": "Tuvalu",
+  "also": [],
+  "slug": "tuvalu",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "AUD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "tvl",
+    "base": "tvl",
+    "name": "Tuvalu",
+    "status": "official"
+   }
+  ],
+  "calling": "688",
+  "tld": [
+   ".tv"
+  ],
+  "zones": [
+   "Pacific/Tarawa"
+  ]
+ },
+ {
+  "a2": "TW",
+  "a3": "TWN",
+  "num": "158",
+  "name": "Taiwan",
+  "also": [],
+  "slug": "taiwan",
+  "region": "Eastern Asia",
+  "continent": "Asia",
+  "currencies": [
+   "TWD"
+  ],
+  "languages": [
+   {
+    "code": "hak-Hant",
+    "base": "hak",
+    "name": "Hakka Chinese",
+    "status": "official"
+   },
+   {
+    "code": "nan-Hant",
+    "base": "nan",
+    "name": "Min Nan Chinese",
+    "status": "official"
+   },
+   {
+    "code": "zh-Hant",
+    "base": "zh",
+    "name": "Traditional Chinese",
+    "status": "official"
+   }
+  ],
+  "calling": "886",
+  "tld": [
+   ".tw"
+  ],
+  "zones": [
+   "Asia/Taipei"
+  ]
+ },
+ {
+  "a2": "TZ",
+  "a3": "TZA",
+  "num": "834",
+  "name": "Tanzania",
+  "also": [],
+  "slug": "tanzania",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "TZS"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "sw",
+    "base": "sw",
+    "name": "Swahili",
+    "status": "official"
+   }
+  ],
+  "calling": "255",
+  "tld": [
+   ".tz"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "UA",
+  "a3": "UKR",
+  "num": "804",
+  "name": "Ukraine",
+  "also": [],
+  "slug": "ukraine",
+  "region": "Eastern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "UAH"
+  ],
+  "languages": [
+   {
+    "code": "ru",
+    "base": "ru",
+    "name": "Russian",
+    "status": "de facto official"
+   },
+   {
+    "code": "uk",
+    "base": "uk",
+    "name": "Ukrainian",
+    "status": "official"
+   }
+  ],
+  "calling": "380",
+  "tld": [
+   ".ua"
+  ],
+  "zones": [
+   "Europe/Simferopol",
+   "Europe/Kyiv"
+  ]
+ },
+ {
+  "a2": "UG",
+  "a3": "UGA",
+  "num": "800",
+  "name": "Uganda",
+  "also": [],
+  "slug": "uganda",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "UGX"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "sw",
+    "base": "sw",
+    "name": "Swahili",
+    "status": "official"
+   }
+  ],
+  "calling": "256",
+  "tld": [
+   ".ug"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "UM",
+  "a3": "UMI",
+  "num": "581",
+  "name": "U.S. Outlying Islands",
+  "also": [],
+  "slug": "u-s-outlying-islands",
+  "region": "Micronesian Region",
+  "continent": "Oceania",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "",
+  "tld": [],
+  "zones": [
+   "Pacific/Pago_Pago",
+   "Pacific/Tarawa"
+  ]
+ },
+ {
+  "a2": "US",
+  "a3": "USA",
+  "num": "840",
+  "name": "United States",
+  "also": [],
+  "slug": "united-states",
+  "region": "Northern America",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   },
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official in a region"
+   },
+   {
+    "code": "haw",
+    "base": "haw",
+    "name": "Hawaiian",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".us"
+  ],
+  "zones": [
+   "America/New_York",
+   "America/Detroit",
+   "America/Kentucky/Louisville",
+   "America/Kentucky/Monticello",
+   "America/Indiana/Indianapolis",
+   "America/Indiana/Vincennes",
+   "America/Indiana/Winamac",
+   "America/Indiana/Marengo",
+   "America/Indiana/Petersburg",
+   "America/Indiana/Vevay",
+   "America/Chicago",
+   "America/Indiana/Tell_City",
+   "America/Indiana/Knox",
+   "America/Menominee",
+   "America/North_Dakota/Center",
+   "America/North_Dakota/New_Salem",
+   "America/North_Dakota/Beulah",
+   "America/Denver",
+   "America/Boise",
+   "America/Phoenix",
+   "America/Los_Angeles",
+   "America/Anchorage",
+   "America/Juneau",
+   "America/Sitka",
+   "America/Metlakatla",
+   "America/Yakutat",
+   "America/Nome",
+   "America/Adak",
+   "Pacific/Honolulu"
+  ]
+ },
+ {
+  "a2": "UY",
+  "a3": "URY",
+  "num": "858",
+  "name": "Uruguay",
+  "also": [],
+  "slug": "uruguay",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "UYU"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "598",
+  "tld": [
+   ".uy"
+  ],
+  "zones": [
+   "America/Montevideo"
+  ]
+ },
+ {
+  "a2": "UZ",
+  "a3": "UZB",
+  "num": "860",
+  "name": "Uzbekistan",
+  "also": [],
+  "slug": "uzbekistan",
+  "region": "Central Asia",
+  "continent": "Asia",
+  "currencies": [
+   "UZS"
+  ],
+  "languages": [
+   {
+    "code": "uz",
+    "base": "uz",
+    "name": "Uzbek",
+    "status": "official"
+   },
+   {
+    "code": "uz-Cyrl",
+    "base": "uz",
+    "name": "Uzbek",
+    "status": "official"
+   }
+  ],
+  "calling": "998",
+  "tld": [
+   ".uz"
+  ],
+  "zones": [
+   "Asia/Samarkand",
+   "Asia/Tashkent"
+  ]
+ },
+ {
+  "a2": "VA",
+  "a3": "VAT",
+  "num": "336",
+  "name": "Vatican City",
+  "also": [],
+  "slug": "vatican-city",
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "it",
+    "base": "it",
+    "name": "Italian",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "39",
+  "tld": [
+   ".va"
+  ],
+  "zones": [
+   "Europe/Rome"
+  ]
+ },
+ {
+  "a2": "VC",
+  "a3": "VCT",
+  "num": "670",
+  "name": "St. Vincent & Grenadines",
+  "also": [],
+  "slug": "st-vincent-and-grenadines",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "XCD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".vc"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "VE",
+  "a3": "VEN",
+  "num": "862",
+  "name": "Venezuela",
+  "also": [],
+  "slug": "venezuela",
+  "region": "South America",
+  "continent": "Americas",
+  "currencies": [
+   "VES"
+  ],
+  "languages": [
+   {
+    "code": "es",
+    "base": "es",
+    "name": "Spanish",
+    "status": "official"
+   }
+  ],
+  "calling": "58",
+  "tld": [
+   ".ve"
+  ],
+  "zones": [
+   "America/Caracas"
+  ]
+ },
+ {
+  "a2": "VG",
+  "a3": "VGB",
+  "num": "092",
+  "name": "British Virgin Islands",
+  "also": [],
+  "slug": "british-virgin-islands",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".vg"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "VI",
+  "a3": "VIR",
+  "num": "850",
+  "name": "U.S. Virgin Islands",
+  "also": [],
+  "slug": "u-s-virgin-islands",
+  "region": "Caribbean",
+  "continent": "Americas",
+  "currencies": [
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "de facto official"
+   }
+  ],
+  "calling": "1",
+  "tld": [
+   ".vi"
+  ],
+  "zones": [
+   "America/Puerto_Rico"
+  ]
+ },
+ {
+  "a2": "VN",
+  "a3": "VNM",
+  "num": "704",
+  "name": "Vietnam",
+  "also": [],
+  "slug": "vietnam",
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "currencies": [
+   "VND"
+  ],
+  "languages": [
+   {
+    "code": "vi",
+    "base": "vi",
+    "name": "Vietnamese",
+    "status": "official"
+   }
+  ],
+  "calling": "84",
+  "tld": [
+   ".vn"
+  ],
+  "zones": [
+   "Asia/Bangkok",
+   "Asia/Ho_Chi_Minh"
+  ]
+ },
+ {
+  "a2": "VU",
+  "a3": "VUT",
+  "num": "548",
+  "name": "Vanuatu",
+  "also": [],
+  "slug": "vanuatu",
+  "region": "Melanesia",
+  "continent": "Oceania",
+  "currencies": [
+   "VUV"
+  ],
+  "languages": [
+   {
+    "code": "bi",
+    "base": "bi",
+    "name": "Bislama",
+    "status": "official"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "678",
+  "tld": [
+   ".vu"
+  ],
+  "zones": [
+   "Pacific/Efate"
+  ]
+ },
+ {
+  "a2": "WF",
+  "a3": "WLF",
+  "num": "876",
+  "name": "Wallis & Futuna",
+  "also": [],
+  "slug": "wallis-and-futuna",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "XPF"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "681",
+  "tld": [
+   ".wf"
+  ],
+  "zones": [
+   "Pacific/Tarawa"
+  ]
+ },
+ {
+  "a2": "WS",
+  "a3": "WSM",
+  "num": "882",
+  "name": "Samoa",
+  "also": [],
+  "slug": "samoa",
+  "region": "Polynesia",
+  "continent": "Oceania",
+  "currencies": [
+   "WST"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "sm",
+    "base": "sm",
+    "name": "Samoan",
+    "status": "official"
+   }
+  ],
+  "calling": "685",
+  "tld": [
+   ".ws"
+  ],
+  "zones": [
+   "Pacific/Apia"
+  ]
+ },
+ {
+  "a2": "YE",
+  "a3": "YEM",
+  "num": "887",
+  "name": "Yemen",
+  "also": [],
+  "slug": "yemen",
+  "region": "Western Asia",
+  "continent": "Asia",
+  "currencies": [
+   "YER"
+  ],
+  "languages": [
+   {
+    "code": "ar",
+    "base": "ar",
+    "name": "Arabic",
+    "status": "official"
+   }
+  ],
+  "calling": "967",
+  "tld": [
+   ".ye"
+  ],
+  "zones": [
+   "Asia/Riyadh"
+  ]
+ },
+ {
+  "a2": "YT",
+  "a3": "MYT",
+  "num": "175",
+  "name": "Mayotte",
+  "also": [],
+  "slug": "mayotte",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "EUR"
+  ],
+  "languages": [
+   {
+    "code": "fr",
+    "base": "fr",
+    "name": "French",
+    "status": "official"
+   }
+  ],
+  "calling": "262",
+  "tld": [
+   ".yt"
+  ],
+  "zones": [
+   "Africa/Nairobi"
+  ]
+ },
+ {
+  "a2": "ZA",
+  "a3": "ZAF",
+  "num": "710",
+  "name": "South Africa",
+  "also": [],
+  "slug": "south-africa",
+  "region": "Southern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "ZAR"
+  ],
+  "languages": [
+   {
+    "code": "af",
+    "base": "af",
+    "name": "Afrikaans",
+    "status": "official in a region"
+   },
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "nr",
+    "base": "nr",
+    "name": "South Ndebele",
+    "status": "official in a region"
+   },
+   {
+    "code": "nso",
+    "base": "nso",
+    "name": "Northern Sotho",
+    "status": "official in a region"
+   },
+   {
+    "code": "ss",
+    "base": "ss",
+    "name": "Swati",
+    "status": "official in a region"
+   },
+   {
+    "code": "st",
+    "base": "st",
+    "name": "Southern Sotho",
+    "status": "official in a region"
+   },
+   {
+    "code": "tn",
+    "base": "tn",
+    "name": "Tswana",
+    "status": "official in a region"
+   },
+   {
+    "code": "ts",
+    "base": "ts",
+    "name": "Tsonga",
+    "status": "official in a region"
+   },
+   {
+    "code": "ve",
+    "base": "ve",
+    "name": "Venda",
+    "status": "official in a region"
+   },
+   {
+    "code": "xh",
+    "base": "xh",
+    "name": "Xhosa",
+    "status": "official in a region"
+   },
+   {
+    "code": "zu",
+    "base": "zu",
+    "name": "Zulu",
+    "status": "official in a region"
+   }
+  ],
+  "calling": "27",
+  "tld": [
+   ".za"
+  ],
+  "zones": [
+   "Africa/Johannesburg"
+  ]
+ },
+ {
+  "a2": "ZM",
+  "a3": "ZMB",
+  "num": "894",
+  "name": "Zambia",
+  "also": [],
+  "slug": "zambia",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "ZMW"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   }
+  ],
+  "calling": "260",
+  "tld": [
+   ".zm"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ },
+ {
+  "a2": "ZW",
+  "a3": "ZWE",
+  "num": "716",
+  "name": "Zimbabwe",
+  "also": [],
+  "slug": "zimbabwe",
+  "region": "Eastern Africa",
+  "continent": "Africa",
+  "currencies": [
+   "ZWG",
+   "USD"
+  ],
+  "languages": [
+   {
+    "code": "en",
+    "base": "en",
+    "name": "English",
+    "status": "official"
+   },
+   {
+    "code": "nd",
+    "base": "nd",
+    "name": "North Ndebele",
+    "status": "official"
+   },
+   {
+    "code": "sn",
+    "base": "sn",
+    "name": "Shona",
+    "status": "official"
+   }
+  ],
+  "calling": "263",
+  "tld": [
+   ".zw"
+  ],
+  "zones": [
+   "Africa/Maputo"
+  ]
+ }
+]

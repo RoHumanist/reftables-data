@@ -1,0 +1,149 @@
+name,title,hex,red,green,blue,hsl,oklch,url
+aliceblue,Alice Blue,#F0F8FF,240,248,255,"hsl(208, 100%, 97.1%)",oklch(97.51% 0.0127 244.25),https://reftables.vercel.app/colors/aliceblue/
+antiquewhite,Antique White,#FAEBD7,250,235,215,"hsl(34, 77.8%, 91.2%)",oklch(94.67% 0.0311 75.22),https://reftables.vercel.app/colors/antiquewhite/
+aqua,Aqua,#00FFFF,0,255,255,"hsl(180, 100%, 50%)",oklch(90.54% 0.1546 194.77),https://reftables.vercel.app/colors/aqua/
+aquamarine,Aquamarine,#7FFFD4,127,255,212,"hsl(160, 100%, 74.9%)",oklch(91.5% 0.1304 168.99),https://reftables.vercel.app/colors/aquamarine/
+azure,Azure,#F0FFFF,240,255,255,"hsl(180, 100%, 97.1%)",oklch(98.9% 0.0157 196.9),https://reftables.vercel.app/colors/azure/
+beige,Beige,#F5F5DC,245,245,220,"hsl(60, 55.6%, 91.2%)",oklch(96.36% 0.0328 107),https://reftables.vercel.app/colors/beige/
+bisque,Bisque,#FFE4C4,255,228,196,"hsl(33, 100%, 88.4%)",oklch(93.29% 0.0514 71.85),https://reftables.vercel.app/colors/bisque/
+black,Black,#000000,0,0,0,"hsl(0, 0%, 0%)",oklch(0% 0 0),https://reftables.vercel.app/colors/black/
+blanchedalmond,Blanched Almond,#FFEBCD,255,235,205,"hsl(36, 100%, 90.2%)",oklch(94.84% 0.0449 78.06),https://reftables.vercel.app/colors/blanchedalmond/
+blue,Blue,#0000FF,0,0,255,"hsl(240, 100%, 50%)",oklch(45.2% 0.3132 264.05),https://reftables.vercel.app/colors/blue/
+blueviolet,Blue Violet,#8A2BE2,138,43,226,"hsl(271, 75.9%, 52.7%)",oklch(53.38% 0.2503 301.37),https://reftables.vercel.app/colors/blueviolet/
+brown,Brown,#A52A2A,165,42,42,"hsl(0, 59.4%, 40.6%)",oklch(48.06% 0.1597 25.56),https://reftables.vercel.app/colors/brown/
+burlywood,Burlywood,#DEB887,222,184,135,"hsl(34, 56.9%, 70%)",oklch(80.45% 0.0779 73.42),https://reftables.vercel.app/colors/burlywood/
+cadetblue,Cadet Blue,#5F9EA0,95,158,160,"hsl(182, 25.5%, 50%)",oklch(65.77% 0.065 198.3),https://reftables.vercel.app/colors/cadetblue/
+chartreuse,Chartreuse,#7FFF00,127,255,0,"hsl(90, 100%, 50%)",oklch(89.03% 0.2648 136.01),https://reftables.vercel.app/colors/chartreuse/
+chocolate,Chocolate,#D2691E,210,105,30,"hsl(25, 75%, 47.1%)",oklch(63.44% 0.155 50.27),https://reftables.vercel.app/colors/chocolate/
+coral,Coral,#FF7F50,255,127,80,"hsl(16, 100%, 65.7%)",oklch(73.51% 0.168 40.25),https://reftables.vercel.app/colors/coral/
+cornflowerblue,Cornflower Blue,#6495ED,100,149,237,"hsl(219, 79.2%, 66.1%)",oklch(67.46% 0.1414 261.34),https://reftables.vercel.app/colors/cornflowerblue/
+cornsilk,Cornsilk,#FFF8DC,255,248,220,"hsl(48, 100%, 93.1%)",oklch(97.73% 0.0373 95.44),https://reftables.vercel.app/colors/cornsilk/
+crimson,Crimson,#DC143C,220,20,60,"hsl(348, 83.3%, 47.1%)",oklch(57.12% 0.2219 20.09),https://reftables.vercel.app/colors/crimson/
+cyan,Cyan,#00FFFF,0,255,255,"hsl(180, 100%, 50%)",oklch(90.54% 0.1546 194.77),https://reftables.vercel.app/colors/cyan/
+darkblue,Dark Blue,#00008B,0,0,139,"hsl(240, 100%, 27.3%)",oklch(28.78% 0.1994 264.05),https://reftables.vercel.app/colors/darkblue/
+darkcyan,Dark Cyan,#008B8B,0,139,139,"hsl(180, 100%, 27.3%)",oklch(57.65% 0.0984 194.77),https://reftables.vercel.app/colors/darkcyan/
+darkgoldenrod,Dark Goldenrod,#B8860B,184,134,11,"hsl(43, 88.7%, 38.2%)",oklch(65.21% 0.1322 81.57),https://reftables.vercel.app/colors/darkgoldenrod/
+darkgray,Dark Gray,#A9A9A9,169,169,169,"hsl(0, 0%, 66.3%)",oklch(73.48% 0 0),https://reftables.vercel.app/colors/darkgray/
+darkgreen,Dark Green,#006400,0,100,0,"hsl(120, 100%, 19.6%)",oklch(43.6% 0.1484 142.5),https://reftables.vercel.app/colors/darkgreen/
+darkgrey,Dark Grey,#A9A9A9,169,169,169,"hsl(0, 0%, 66.3%)",oklch(73.48% 0 0),https://reftables.vercel.app/colors/darkgrey/
+darkkhaki,Dark Khaki,#BDB76B,189,183,107,"hsl(56, 38.3%, 58%)",oklch(76.75% 0.098 104.51),https://reftables.vercel.app/colors/darkkhaki/
+darkmagenta,Dark Magenta,#8B008B,139,0,139,"hsl(300, 100%, 27.3%)",oklch(44.68% 0.2053 328.36),https://reftables.vercel.app/colors/darkmagenta/
+darkolivegreen,Dark Olive Green,#556B2F,85,107,47,"hsl(82, 39%, 30.2%)",oklch(49.55% 0.0896 126.19),https://reftables.vercel.app/colors/darkolivegreen/
+darkorange,Dark Orange,#FF8C00,255,140,0,"hsl(33, 100%, 50%)",oklch(75.05% 0.1791 58.28),https://reftables.vercel.app/colors/darkorange/
+darkorchid,Dark Orchid,#9932CC,153,50,204,"hsl(280, 60.6%, 49.8%)",oklch(54.11% 0.2272 311.51),https://reftables.vercel.app/colors/darkorchid/
+darkred,Dark Red,#8B0000,139,0,0,"hsl(0, 100%, 27.3%)",oklch(39.99% 0.1641 29.23),https://reftables.vercel.app/colors/darkred/
+darksalmon,Dark Salmon,#E9967A,233,150,122,"hsl(15, 71.6%, 69.6%)",oklch(75.07% 0.1082 39.39),https://reftables.vercel.app/colors/darksalmon/
+darkseagreen,Dark Sea Green,#8FBC8F,143,188,143,"hsl(120, 25.1%, 64.9%)",oklch(75.09% 0.0797 144.73),https://reftables.vercel.app/colors/darkseagreen/
+darkslateblue,Dark Slate Blue,#483D8B,72,61,139,"hsl(248, 39%, 39.2%)",oklch(41.43% 0.1248 286.04),https://reftables.vercel.app/colors/darkslateblue/
+darkslategray,Dark Slate Gray,#2F4F4F,47,79,79,"hsl(180, 25.4%, 24.7%)",oklch(40.3% 0.0377 195.76),https://reftables.vercel.app/colors/darkslategray/
+darkslategrey,Dark Slate Grey,#2F4F4F,47,79,79,"hsl(180, 25.4%, 24.7%)",oklch(40.3% 0.0377 195.76),https://reftables.vercel.app/colors/darkslategrey/
+darkturquoise,Dark Turquoise,#00CED1,0,206,209,"hsl(181, 100%, 41%)",oklch(77.19% 0.1314 196.64),https://reftables.vercel.app/colors/darkturquoise/
+darkviolet,Dark Violet,#9400D3,148,0,211,"hsl(282, 100%, 41.4%)",oklch(51.49% 0.2607 309.81),https://reftables.vercel.app/colors/darkviolet/
+deeppink,Deep Pink,#FF1493,255,20,147,"hsl(328, 100%, 53.9%)",oklch(65.49% 0.2613 356.94),https://reftables.vercel.app/colors/deeppink/
+deepskyblue,Deep Sky Blue,#00BFFF,0,191,255,"hsl(195, 100%, 50%)",oklch(75.54% 0.1534 231.64),https://reftables.vercel.app/colors/deepskyblue/
+dimgray,Dim Gray,#696969,105,105,105,"hsl(0, 0%, 41.2%)",oklch(52.08% 0 0),https://reftables.vercel.app/colors/dimgray/
+dimgrey,Dim Grey,#696969,105,105,105,"hsl(0, 0%, 41.2%)",oklch(52.08% 0 0),https://reftables.vercel.app/colors/dimgrey/
+dodgerblue,Dodger Blue,#1E90FF,30,144,255,"hsl(210, 100%, 55.9%)",oklch(65.2% 0.1901 253.21),https://reftables.vercel.app/colors/dodgerblue/
+firebrick,Firebrick,#B22222,178,34,34,"hsl(0, 67.9%, 41.6%)",oklch(49.68% 0.1797 26.81),https://reftables.vercel.app/colors/firebrick/
+floralwhite,Floral White,#FFFAF0,255,250,240,"hsl(40, 100%, 97.1%)",oklch(98.62% 0.0142 84.58),https://reftables.vercel.app/colors/floralwhite/
+forestgreen,Forest Green,#228B22,34,139,34,"hsl(120, 60.7%, 33.9%)",oklch(55.78% 0.1688 142.89),https://reftables.vercel.app/colors/forestgreen/
+fuchsia,Fuchsia,#FF00FF,255,0,255,"hsl(300, 100%, 50%)",oklch(70.17% 0.3225 328.36),https://reftables.vercel.app/colors/fuchsia/
+gainsboro,Gainsboro,#DCDCDC,220,220,220,"hsl(0, 0%, 86.3%)",oklch(89.45% 0 0),https://reftables.vercel.app/colors/gainsboro/
+ghostwhite,Ghost White,#F8F8FF,248,248,255,"hsl(240, 100%, 98.6%)",oklch(98.11% 0.0093 286.23),https://reftables.vercel.app/colors/ghostwhite/
+gold,Gold,#FFD700,255,215,0,"hsl(51, 100%, 50%)",oklch(88.68% 0.1822 95.33),https://reftables.vercel.app/colors/gold/
+goldenrod,Goldenrod,#DAA520,218,165,32,"hsl(43, 74.4%, 49%)",oklch(75.16% 0.1469 83.99),https://reftables.vercel.app/colors/goldenrod/
+gray,Gray,#808080,128,128,128,"hsl(0, 0%, 50.2%)",oklch(59.99% 0 0),https://reftables.vercel.app/colors/gray/
+green,Green,#008000,0,128,0,"hsl(120, 100%, 25.1%)",oklch(51.98% 0.1769 142.5),https://reftables.vercel.app/colors/green/
+greenyellow,Green Yellow,#ADFF2F,173,255,47,"hsl(84, 100%, 59.2%)",oklch(91.3% 0.2335 130.02),https://reftables.vercel.app/colors/greenyellow/
+grey,Grey,#808080,128,128,128,"hsl(0, 0%, 50.2%)",oklch(59.99% 0 0),https://reftables.vercel.app/colors/grey/
+honeydew,Honeydew,#F0FFF0,240,255,240,"hsl(120, 100%, 97.1%)",oklch(98.48% 0.0252 145.38),https://reftables.vercel.app/colors/honeydew/
+hotpink,Hot Pink,#FF69B4,255,105,180,"hsl(330, 100%, 70.6%)",oklch(72.83% 0.1971 351.99),https://reftables.vercel.app/colors/hotpink/
+indianred,Indian Red,#CD5C5C,205,92,92,"hsl(0, 53.1%, 58.2%)",oklch(61.54% 0.1442 22.23),https://reftables.vercel.app/colors/indianred/
+indigo,Indigo,#4B0082,75,0,130,"hsl(275, 100%, 25.5%)",oklch(33.9% 0.1793 301.68),https://reftables.vercel.app/colors/indigo/
+ivory,Ivory,#FFFFF0,255,255,240,"hsl(60, 100%, 97.1%)",oklch(99.6% 0.0196 106.75),https://reftables.vercel.app/colors/ivory/
+khaki,Khaki,#F0E68C,240,230,140,"hsl(54, 76.9%, 74.5%)",oklch(91.35% 0.1119 102.83),https://reftables.vercel.app/colors/khaki/
+lavender,Lavender,#E6E6FA,230,230,250,"hsl(240, 66.7%, 94.1%)",oklch(93.09% 0.0269 285.86),https://reftables.vercel.app/colors/lavender/
+lavenderblush,Lavender Blush,#FFF0F5,255,240,245,"hsl(340, 100%, 97.1%)",oklch(96.83% 0.0174 355.1),https://reftables.vercel.app/colors/lavenderblush/
+lawngreen,Lawn Green,#7CFC00,124,252,0,"hsl(90, 100%, 49.4%)",oklch(88.18% 0.2631 136.17),https://reftables.vercel.app/colors/lawngreen/
+lemonchiffon,Lemon Chiffon,#FFFACD,255,250,205,"hsl(54, 100%, 90.2%)",oklch(97.78% 0.0582 102.16),https://reftables.vercel.app/colors/lemonchiffon/
+lightblue,Light Blue,#ADD8E6,173,216,230,"hsl(195, 53.3%, 79%)",oklch(85.62% 0.0489 219.65),https://reftables.vercel.app/colors/lightblue/
+lightcoral,Light Coral,#F08080,240,128,128,"hsl(0, 78.9%, 72.2%)",oklch(72.46% 0.1377 21.03),https://reftables.vercel.app/colors/lightcoral/
+lightcyan,Light Cyan,#E0FFFF,224,255,255,"hsl(180, 100%, 93.9%)",oklch(97.79% 0.032 196.64),https://reftables.vercel.app/colors/lightcyan/
+lightgoldenrodyellow,Light Goldenrod Yellow,#FAFAD2,250,250,210,"hsl(60, 80%, 90.2%)",oklch(97.5% 0.0518 107.32),https://reftables.vercel.app/colors/lightgoldenrodyellow/
+lightgray,Light Gray,#D3D3D3,211,211,211,"hsl(0, 0%, 82.7%)",oklch(86.69% 0 0),https://reftables.vercel.app/colors/lightgray/
+lightgreen,Light Green,#90EE90,144,238,144,"hsl(120, 73.4%, 74.9%)",oklch(86.8% 0.1558 144.09),https://reftables.vercel.app/colors/lightgreen/
+lightgrey,Light Grey,#D3D3D3,211,211,211,"hsl(0, 0%, 82.7%)",oklch(86.69% 0 0),https://reftables.vercel.app/colors/lightgrey/
+lightpink,Light Pink,#FFB6C1,255,182,193,"hsl(351, 100%, 85.7%)",oklch(84.74% 0.0858 9.09),https://reftables.vercel.app/colors/lightpink/
+lightsalmon,Light Salmon,#FFA07A,255,160,122,"hsl(17, 100%, 73.9%)",oklch(79.38% 0.1248 42.42),https://reftables.vercel.app/colors/lightsalmon/
+lightseagreen,Light Sea Green,#20B2AA,32,178,170,"hsl(177, 69.5%, 41.2%)",oklch(69.12% 0.1142 188.96),https://reftables.vercel.app/colors/lightseagreen/
+lightskyblue,Light Sky Blue,#87CEFA,135,206,250,"hsl(203, 92%, 75.5%)",oklch(82.06% 0.0945 236.75),https://reftables.vercel.app/colors/lightskyblue/
+lightslategray,Light Slate Gray,#778899,119,136,153,"hsl(210, 14.3%, 53.3%)",oklch(61.9% 0.0325 248.35),https://reftables.vercel.app/colors/lightslategray/
+lightslategrey,Light Slate Grey,#778899,119,136,153,"hsl(210, 14.3%, 53.3%)",oklch(61.9% 0.0325 248.35),https://reftables.vercel.app/colors/lightslategrey/
+lightsteelblue,Light Steel Blue,#B0C4DE,176,196,222,"hsl(214, 41.1%, 78%)",oklch(81.36% 0.0428 255.03),https://reftables.vercel.app/colors/lightsteelblue/
+lightyellow,Light Yellow,#FFFFE0,255,255,224,"hsl(60, 100%, 93.9%)",oklch(99.2% 0.0402 107.11),https://reftables.vercel.app/colors/lightyellow/
+lime,Lime,#00FF00,0,255,0,"hsl(120, 100%, 50%)",oklch(86.64% 0.2948 142.5),https://reftables.vercel.app/colors/lime/
+limegreen,Lime Green,#32CD32,50,205,50,"hsl(120, 60.8%, 50%)",oklch(74.19% 0.2286 142.83),https://reftables.vercel.app/colors/limegreen/
+linen,Linen,#FAF0E6,250,240,230,"hsl(30, 66.7%, 94.1%)",oklch(96.02% 0.0171 67.62),https://reftables.vercel.app/colors/linen/
+magenta,Magenta,#FF00FF,255,0,255,"hsl(300, 100%, 50%)",oklch(70.17% 0.3225 328.36),https://reftables.vercel.app/colors/magenta/
+maroon,Maroon,#800000,128,0,0,"hsl(0, 100%, 25.1%)",oklch(37.67% 0.1546 29.23),https://reftables.vercel.app/colors/maroon/
+mediumaquamarine,Medium Aquamarine,#66CDAA,102,205,170,"hsl(160, 50.7%, 60.2%)",oklch(77.67% 0.1098 168.82),https://reftables.vercel.app/colors/mediumaquamarine/
+mediumblue,Medium Blue,#0000CD,0,0,205,"hsl(240, 100%, 40.2%)",oklch(38.35% 0.2657 264.05),https://reftables.vercel.app/colors/mediumblue/
+mediumorchid,Medium Orchid,#BA55D3,186,85,211,"hsl(288, 58.9%, 58%)",oklch(62.56% 0.2024 319.23),https://reftables.vercel.app/colors/mediumorchid/
+mediumpurple,Medium Purple,#9370DB,147,112,219,"hsl(260, 59.8%, 64.9%)",oklch(62.69% 0.158 296.67),https://reftables.vercel.app/colors/mediumpurple/
+mediumseagreen,Medium Sea Green,#3CB371,60,179,113,"hsl(147, 49.8%, 46.9%)",oklch(68.4% 0.144 155),https://reftables.vercel.app/colors/mediumseagreen/
+mediumslateblue,Medium Slate Blue,#7B68EE,123,104,238,"hsl(249, 79.8%, 67.1%)",oklch(60.45% 0.1939 285.5),https://reftables.vercel.app/colors/mediumslateblue/
+mediumspringgreen,Medium Spring Green,#00FA9A,0,250,154,"hsl(157, 100%, 49%)",oklch(86.68% 0.2067 156.9),https://reftables.vercel.app/colors/mediumspringgreen/
+mediumturquoise,Medium Turquoise,#48D1CC,72,209,204,"hsl(178, 59.8%, 55.1%)",oklch(78.68% 0.1162 191.56),https://reftables.vercel.app/colors/mediumturquoise/
+mediumvioletred,Medium Violet Red,#C71585,199,21,133,"hsl(322, 80.9%, 43.1%)",oklch(55.34% 0.2217 349.69),https://reftables.vercel.app/colors/mediumvioletred/
+midnightblue,Midnight Blue,#191970,25,25,112,"hsl(240, 63.5%, 26.9%)",oklch(28.81% 0.1436 272.76),https://reftables.vercel.app/colors/midnightblue/
+mintcream,Mint Cream,#F5FFFA,245,255,250,"hsl(150, 100%, 98%)",oklch(99.12% 0.0124 164.81),https://reftables.vercel.app/colors/mintcream/
+mistyrose,Misty Rose,#FFE4E1,255,228,225,"hsl(6, 100%, 94.1%)",oklch(94% 0.0301 25.28),https://reftables.vercel.app/colors/mistyrose/
+moccasin,Moccasin,#FFE4B5,255,228,181,"hsl(38, 100%, 85.5%)",oklch(92.96% 0.0675 81.38),https://reftables.vercel.app/colors/moccasin/
+navajowhite,Navajo White,#FFDEAD,255,222,173,"hsl(36, 100%, 83.9%)",oklch(91.64% 0.073 77.44),https://reftables.vercel.app/colors/navajowhite/
+navy,Navy,#000080,0,0,128,"hsl(240, 100%, 25.1%)",oklch(27.11% 0.1879 264.05),https://reftables.vercel.app/colors/navy/
+oldlace,Old Lace,#FDF5E6,253,245,230,"hsl(39, 85.2%, 94.7%)",oklch(97.23% 0.0216 83.26),https://reftables.vercel.app/colors/oldlace/
+olive,Olive,#808000,128,128,0,"hsl(60, 100%, 25.1%)",oklch(58.07% 0.1266 109.77),https://reftables.vercel.app/colors/olive/
+olivedrab,Olive Drab,#6B8E23,107,142,35,"hsl(80, 60.5%, 34.7%)",oklch(59.95% 0.1374 126.32),https://reftables.vercel.app/colors/olivedrab/
+orange,Orange,#FFA500,255,165,0,"hsl(39, 100%, 50%)",oklch(79.27% 0.171 70.67),https://reftables.vercel.app/colors/orange/
+orangered,Orange Red,#FF4500,255,69,0,"hsl(16, 100%, 50%)",oklch(66.02% 0.2294 35.4),https://reftables.vercel.app/colors/orangered/
+orchid,Orchid,#DA70D6,218,112,214,"hsl(302, 58.9%, 64.7%)",oklch(70.21% 0.1813 328.71),https://reftables.vercel.app/colors/orchid/
+palegoldenrod,Pale Goldenrod,#EEE8AA,238,232,170,"hsl(55, 66.7%, 80%)",oklch(92.1% 0.0798 103.18),https://reftables.vercel.app/colors/palegoldenrod/
+palegreen,Pale Green,#98FB98,152,251,152,"hsl(120, 92.5%, 79%)",oklch(90.35% 0.1624 144.09),https://reftables.vercel.app/colors/palegreen/
+paleturquoise,Pale Turquoise,#AFEEEE,175,238,238,"hsl(180, 64.9%, 81%)",oklch(90.69% 0.0632 196.09),https://reftables.vercel.app/colors/paleturquoise/
+palevioletred,Pale Violet Red,#DB7093,219,112,147,"hsl(340, 59.8%, 64.9%)",oklch(67.79% 0.1382 0.68),https://reftables.vercel.app/colors/palevioletred/
+papayawhip,Papaya Whip,#FFEFD5,255,239,213,"hsl(37, 100%, 91.8%)",oklch(95.81% 0.0383 80.03),https://reftables.vercel.app/colors/papayawhip/
+peachpuff,Peach Puff,#FFDAB9,255,218,185,"hsl(28, 100%, 86.3%)",oklch(91.13% 0.06 63.7),https://reftables.vercel.app/colors/peachpuff/
+peru,Peru,#CD853F,205,133,63,"hsl(30, 58.7%, 52.5%)",oklch(67.82% 0.1227 62.18),https://reftables.vercel.app/colors/peru/
+pink,Pink,#FFC0CB,255,192,203,"hsl(350, 100%, 87.6%)",oklch(86.77% 0.0735 7.09),https://reftables.vercel.app/colors/pink/
+plum,Plum,#DDA0DD,221,160,221,"hsl(300, 47.3%, 74.7%)",oklch(78.33% 0.1078 326.54),https://reftables.vercel.app/colors/plum/
+powderblue,Powder Blue,#B0E0E6,176,224,230,"hsl(187, 51.9%, 79.6%)",oklch(87.51% 0.0502 205.73),https://reftables.vercel.app/colors/powderblue/
+purple,Purple,#800080,128,0,128,"hsl(300, 100%, 25.1%)",oklch(42.09% 0.1935 328.36),https://reftables.vercel.app/colors/purple/
+rebeccapurple,Rebecca Purple,#663399,102,51,153,"hsl(270, 50%, 40%)",oklch(44.03% 0.1603 303.37),https://reftables.vercel.app/colors/rebeccapurple/
+red,Red,#FF0000,255,0,0,"hsl(0, 100%, 50%)",oklch(62.8% 0.2577 29.23),https://reftables.vercel.app/colors/red/
+rosybrown,Rosy Brown,#BC8F8F,188,143,143,"hsl(0, 25.1%, 64.9%)",oklch(69.27% 0.0548 18.57),https://reftables.vercel.app/colors/rosybrown/
+royalblue,Royal Blue,#4169E1,65,105,225,"hsl(225, 72.7%, 56.9%)",oklch(55.98% 0.1882 266.4),https://reftables.vercel.app/colors/royalblue/
+saddlebrown,Saddle Brown,#8B4513,139,69,19,"hsl(25, 75.9%, 31%)",oklch(47.08% 0.1121 50.85),https://reftables.vercel.app/colors/saddlebrown/
+salmon,Salmon,#FA8072,250,128,114,"hsl(6, 93.2%, 71.4%)",oklch(73.5% 0.1515 28.06),https://reftables.vercel.app/colors/salmon/
+sandybrown,Sandy Brown,#F4A460,244,164,96,"hsl(28, 87.1%, 66.7%)",oklch(78.4% 0.1269 59.71),https://reftables.vercel.app/colors/sandybrown/
+seagreen,Sea Green,#2E8B57,46,139,87,"hsl(146, 50.3%, 36.3%)",oklch(56.85% 0.1187 154.95),https://reftables.vercel.app/colors/seagreen/
+seashell,Seashell,#FFF5EE,255,245,238,"hsl(25, 100%, 96.7%)",oklch(97.6% 0.0143 57.59),https://reftables.vercel.app/colors/seashell/
+sienna,Sienna,#A0522D,160,82,45,"hsl(19, 56.1%, 40.2%)",oklch(52.65% 0.1151 44.6),https://reftables.vercel.app/colors/sienna/
+silver,Silver,#C0C0C0,192,192,192,"hsl(0, 0%, 75.3%)",oklch(80.78% 0 0),https://reftables.vercel.app/colors/silver/
+skyblue,Sky Blue,#87CEEB,135,206,235,"hsl(197, 71.4%, 72.5%)",oklch(81.48% 0.0819 225.75),https://reftables.vercel.app/colors/skyblue/
+slateblue,Slate Blue,#6A5ACD,106,90,205,"hsl(248, 53.5%, 57.8%)",oklch(54.36% 0.1712 285.54),https://reftables.vercel.app/colors/slateblue/
+slategray,Slate Gray,#708090,112,128,144,"hsl(210, 12.6%, 50.2%)",oklch(59.25% 0.0309 248.35),https://reftables.vercel.app/colors/slategray/
+slategrey,Slate Grey,#708090,112,128,144,"hsl(210, 12.6%, 50.2%)",oklch(59.25% 0.0309 248.35),https://reftables.vercel.app/colors/slategrey/
+snow,Snow,#FFFAFA,255,250,250,"hsl(0, 100%, 99%)",oklch(98.89% 0.0053 17.25),https://reftables.vercel.app/colors/snow/
+springgreen,Spring Green,#00FF7F,0,255,127,"hsl(150, 100%, 50%)",oklch(87.49% 0.2353 151.02),https://reftables.vercel.app/colors/springgreen/
+steelblue,Steel Blue,#4682B4,70,130,180,"hsl(207, 44%, 49%)",oklch(58.8% 0.0993 245.74),https://reftables.vercel.app/colors/steelblue/
+tan,Tan,#D2B48C,210,180,140,"hsl(34, 43.7%, 68.6%)",oklch(78.62% 0.0638 74.62),https://reftables.vercel.app/colors/tan/
+teal,Teal,#008080,0,128,128,"hsl(180, 100%, 25.1%)",oklch(54.31% 0.0927 194.77),https://reftables.vercel.app/colors/teal/
+thistle,Thistle,#D8BFD8,216,191,216,"hsl(300, 24.3%, 79.8%)",oklch(83.33% 0.0439 325.96),https://reftables.vercel.app/colors/thistle/
+tomato,Tomato,#FF6347,255,99,71,"hsl(9, 100%, 63.9%)",oklch(69.62% 0.1955 32.32),https://reftables.vercel.app/colors/tomato/
+turquoise,Turquoise,#40E0D0,64,224,208,"hsl(174, 72.1%, 56.5%)",oklch(82.23% 0.1307 185.09),https://reftables.vercel.app/colors/turquoise/
+violet,Violet,#EE82EE,238,130,238,"hsl(300, 76.1%, 72.2%)",oklch(76.19% 0.1861 327.21),https://reftables.vercel.app/colors/violet/
+wheat,Wheat,#F5DEB3,245,222,179,"hsl(39, 76.7%, 83.1%)",oklch(90.88% 0.0615 83.03),https://reftables.vercel.app/colors/wheat/
+white,White,#FFFFFF,255,255,255,"hsl(0, 0%, 100%)",oklch(100% 0 0),https://reftables.vercel.app/colors/white/
+whitesmoke,White Smoke,#F5F5F5,245,245,245,"hsl(0, 0%, 96.1%)",oklch(97.02% 0 0),https://reftables.vercel.app/colors/whitesmoke/
+yellow,Yellow,#FFFF00,255,255,0,"hsl(60, 100%, 50%)",oklch(96.8% 0.211 109.77),https://reftables.vercel.app/colors/yellow/
+yellowgreen,Yellow Green,#9ACD32,154,205,50,"hsl(80, 60.8%, 50%)",oklch(78.49% 0.1837 126.64),https://reftables.vercel.app/colors/yellowgreen/

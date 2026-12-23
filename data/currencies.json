@@ -1,0 +1,1940 @@
+[
+ {
+  "code": "AED",
+  "num": "784",
+  "name": "United Arab Emirates Dirham",
+  "plural": "UAE dirhams",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "AE"
+  ]
+ },
+ {
+  "code": "AFN",
+  "num": "971",
+  "name": "Afghan Afghani",
+  "plural": "Afghan Afghanis",
+  "symbol": "",
+  "narrow": "؋",
+  "digits": 0,
+  "countries": [
+   "AF"
+  ]
+ },
+ {
+  "code": "ALL",
+  "num": "8",
+  "name": "Albanian Lek",
+  "plural": "Albanian lekë",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "AL"
+  ]
+ },
+ {
+  "code": "AMD",
+  "num": "51",
+  "name": "Armenian Dram",
+  "plural": "Armenian drams",
+  "symbol": "",
+  "narrow": "֏",
+  "digits": 2,
+  "countries": [
+   "AM"
+  ]
+ },
+ {
+  "code": "AOA",
+  "num": "973",
+  "name": "Angolan Kwanza",
+  "plural": "Angolan kwanzas",
+  "symbol": "",
+  "narrow": "Kz",
+  "digits": 2,
+  "countries": [
+   "AO"
+  ]
+ },
+ {
+  "code": "ARS",
+  "num": "32",
+  "name": "Argentine Peso",
+  "plural": "Argentine pesos",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "AR"
+  ]
+ },
+ {
+  "code": "AUD",
+  "num": "36",
+  "name": "Australian Dollar",
+  "plural": "Australian dollars",
+  "symbol": "A$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "AU",
+   "CC",
+   "CX",
+   "HM",
+   "KI",
+   "NF",
+   "NR",
+   "TV"
+  ]
+ },
+ {
+  "code": "AWG",
+  "num": "533",
+  "name": "Aruban Florin",
+  "plural": "Aruban florin",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "AW"
+  ]
+ },
+ {
+  "code": "AZN",
+  "num": "944",
+  "name": "Azerbaijani Manat",
+  "plural": "Azerbaijani manats",
+  "symbol": "",
+  "narrow": "₼",
+  "digits": 2,
+  "countries": [
+   "AZ"
+  ]
+ },
+ {
+  "code": "BAM",
+  "num": "977",
+  "name": "Bosnia-Herzegovina Convertible Mark",
+  "plural": "Bosnia-Herzegovina convertible marks",
+  "symbol": "",
+  "narrow": "KM",
+  "digits": 2,
+  "countries": [
+   "BA"
+  ]
+ },
+ {
+  "code": "BBD",
+  "num": "52",
+  "name": "Barbadian Dollar",
+  "plural": "Barbadian dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "BB"
+  ]
+ },
+ {
+  "code": "BDT",
+  "num": "50",
+  "name": "Bangladeshi Taka",
+  "plural": "Bangladeshi takas",
+  "symbol": "",
+  "narrow": "৳",
+  "digits": 2,
+  "countries": [
+   "BD"
+  ]
+ },
+ {
+  "code": "BHD",
+  "num": "48",
+  "name": "Bahraini Dinar",
+  "plural": "Bahraini dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 3,
+  "countries": [
+   "BH"
+  ]
+ },
+ {
+  "code": "BIF",
+  "num": "108",
+  "name": "Burundian Franc",
+  "plural": "Burundian francs",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "BI"
+  ]
+ },
+ {
+  "code": "BMD",
+  "num": "60",
+  "name": "Bermudan Dollar",
+  "plural": "Bermudan dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "BM"
+  ]
+ },
+ {
+  "code": "BND",
+  "num": "96",
+  "name": "Brunei Dollar",
+  "plural": "Brunei dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "BN"
+  ]
+ },
+ {
+  "code": "BOB",
+  "num": "68",
+  "name": "Bolivian Boliviano",
+  "plural": "Bolivian bolivianos",
+  "symbol": "",
+  "narrow": "Bs",
+  "digits": 2,
+  "countries": [
+   "BO"
+  ]
+ },
+ {
+  "code": "BRL",
+  "num": "986",
+  "name": "Brazilian Real",
+  "plural": "Brazilian reals",
+  "symbol": "R$",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "BR"
+  ]
+ },
+ {
+  "code": "BSD",
+  "num": "44",
+  "name": "Bahamian Dollar",
+  "plural": "Bahamian dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "BS"
+  ]
+ },
+ {
+  "code": "BTN",
+  "num": "64",
+  "name": "Bhutanese Ngultrum",
+  "plural": "Bhutanese ngultrums",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "BT"
+  ]
+ },
+ {
+  "code": "BWP",
+  "num": "72",
+  "name": "Botswanan Pula",
+  "plural": "Botswanan pulas",
+  "symbol": "",
+  "narrow": "P",
+  "digits": 2,
+  "countries": [
+   "BW"
+  ]
+ },
+ {
+  "code": "BYN",
+  "num": "",
+  "name": "Belarusian Ruble",
+  "plural": "Belarusian rubles",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "BY"
+  ]
+ },
+ {
+  "code": "BZD",
+  "num": "84",
+  "name": "Belize Dollar",
+  "plural": "Belize dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "BZ"
+  ]
+ },
+ {
+  "code": "CAD",
+  "num": "124",
+  "name": "Canadian Dollar",
+  "plural": "Canadian dollars",
+  "symbol": "CA$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "CA"
+  ]
+ },
+ {
+  "code": "CDF",
+  "num": "976",
+  "name": "Congolese Franc",
+  "plural": "Congolese francs",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "CD"
+  ]
+ },
+ {
+  "code": "CHF",
+  "num": "756",
+  "name": "Swiss Franc",
+  "plural": "Swiss francs",
+  "symbol": "",
+  "narrow": "Fr.",
+  "digits": 2,
+  "countries": [
+   "CH",
+   "LI"
+  ]
+ },
+ {
+  "code": "CLP",
+  "num": "152",
+  "name": "Chilean Peso",
+  "plural": "Chilean pesos",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 0,
+  "countries": [
+   "CL"
+  ]
+ },
+ {
+  "code": "CNY",
+  "num": "156",
+  "name": "Chinese Yuan",
+  "plural": "Chinese yuan",
+  "symbol": "CN¥",
+  "narrow": "¥",
+  "digits": 2,
+  "countries": [
+   "CN"
+  ]
+ },
+ {
+  "code": "COP",
+  "num": "170",
+  "name": "Colombian Peso",
+  "plural": "Colombian pesos",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 0,
+  "countries": [
+   "CO"
+  ]
+ },
+ {
+  "code": "CRC",
+  "num": "188",
+  "name": "Costa Rican Colón",
+  "plural": "Costa Rican colóns",
+  "symbol": "",
+  "narrow": "₡",
+  "digits": 2,
+  "countries": [
+   "CR"
+  ]
+ },
+ {
+  "code": "CUP",
+  "num": "192",
+  "name": "Cuban Peso",
+  "plural": "Cuban pesos",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "CU"
+  ]
+ },
+ {
+  "code": "CVE",
+  "num": "132",
+  "name": "Cape Verdean Escudo",
+  "plural": "Cape Verdean escudos",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "CV"
+  ]
+ },
+ {
+  "code": "CZK",
+  "num": "203",
+  "name": "Czech Koruna",
+  "plural": "Czech korunas",
+  "symbol": "",
+  "narrow": "Kč",
+  "digits": 2,
+  "countries": [
+   "CZ"
+  ]
+ },
+ {
+  "code": "DJF",
+  "num": "262",
+  "name": "Djiboutian Franc",
+  "plural": "Djiboutian francs",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "DJ"
+  ]
+ },
+ {
+  "code": "DKK",
+  "num": "208",
+  "name": "Danish Krone",
+  "plural": "Danish kroner",
+  "symbol": "",
+  "narrow": "kr",
+  "digits": 2,
+  "countries": [
+   "DK",
+   "FO",
+   "GL"
+  ]
+ },
+ {
+  "code": "DOP",
+  "num": "214",
+  "name": "Dominican Peso",
+  "plural": "Dominican pesos",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "DO"
+  ]
+ },
+ {
+  "code": "DZD",
+  "num": "12",
+  "name": "Algerian Dinar",
+  "plural": "Algerian dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "DZ"
+  ]
+ },
+ {
+  "code": "EGP",
+  "num": "818",
+  "name": "Egyptian Pound",
+  "plural": "Egyptian pounds",
+  "symbol": "",
+  "narrow": "E£",
+  "digits": 2,
+  "countries": [
+   "EG"
+  ]
+ },
+ {
+  "code": "ERN",
+  "num": "232",
+  "name": "Eritrean Nakfa",
+  "plural": "Eritrean nakfas",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "ER"
+  ]
+ },
+ {
+  "code": "ETB",
+  "num": "230",
+  "name": "Ethiopian Birr",
+  "plural": "Ethiopian birrs",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "ET"
+  ]
+ },
+ {
+  "code": "EUR",
+  "num": "978",
+  "name": "Euro",
+  "plural": "euros",
+  "symbol": "€",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "AD",
+   "AT",
+   "AX",
+   "BE",
+   "BG",
+   "BL",
+   "CY",
+   "DE",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GF",
+   "GP",
+   "GR",
+   "HR",
+   "IE",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MC",
+   "ME",
+   "MF",
+   "MQ",
+   "MT",
+   "NL",
+   "PM",
+   "PT",
+   "RE",
+   "SI",
+   "SK",
+   "SM",
+   "TF",
+   "VA",
+   "YT"
+  ]
+ },
+ {
+  "code": "FJD",
+  "num": "242",
+  "name": "Fijian Dollar",
+  "plural": "Fijian dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "FJ"
+  ]
+ },
+ {
+  "code": "FKP",
+  "num": "238",
+  "name": "Falkland Islands Pound",
+  "plural": "Falkland Islands pounds",
+  "symbol": "",
+  "narrow": "£",
+  "digits": 2,
+  "countries": [
+   "FK"
+  ]
+ },
+ {
+  "code": "GBP",
+  "num": "826",
+  "name": "British Pound",
+  "plural": "British pounds",
+  "symbol": "£",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "GB",
+   "GG",
+   "GS",
+   "IM",
+   "JE"
+  ]
+ },
+ {
+  "code": "GEL",
+  "num": "981",
+  "name": "Georgian Lari",
+  "plural": "Georgian laris",
+  "symbol": "",
+  "narrow": "₾",
+  "digits": 2,
+  "countries": [
+   "GE"
+  ]
+ },
+ {
+  "code": "GHS",
+  "num": "936",
+  "name": "Ghanaian Cedi",
+  "plural": "Ghanaian cedis",
+  "symbol": "",
+  "narrow": "GH₵",
+  "digits": 2,
+  "countries": [
+   "GH"
+  ]
+ },
+ {
+  "code": "GIP",
+  "num": "292",
+  "name": "Gibraltar Pound",
+  "plural": "Gibraltar pounds",
+  "symbol": "",
+  "narrow": "£",
+  "digits": 2,
+  "countries": [
+   "GI"
+  ]
+ },
+ {
+  "code": "GMD",
+  "num": "270",
+  "name": "Gambian Dalasi",
+  "plural": "Gambian dalasis",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "GM"
+  ]
+ },
+ {
+  "code": "GNF",
+  "num": "324",
+  "name": "Guinean Franc",
+  "plural": "Guinean francs",
+  "symbol": "",
+  "narrow": "FG",
+  "digits": 0,
+  "countries": [
+   "GN"
+  ]
+ },
+ {
+  "code": "GTQ",
+  "num": "320",
+  "name": "Guatemalan Quetzal",
+  "plural": "Guatemalan quetzals",
+  "symbol": "",
+  "narrow": "Q",
+  "digits": 2,
+  "countries": [
+   "GT"
+  ]
+ },
+ {
+  "code": "GYD",
+  "num": "328",
+  "name": "Guyanaese Dollar",
+  "plural": "Guyanaese dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "GY"
+  ]
+ },
+ {
+  "code": "HKD",
+  "num": "344",
+  "name": "Hong Kong Dollar",
+  "plural": "Hong Kong dollars",
+  "symbol": "HK$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "HK"
+  ]
+ },
+ {
+  "code": "HNL",
+  "num": "340",
+  "name": "Honduran Lempira",
+  "plural": "Honduran lempiras",
+  "symbol": "",
+  "narrow": "L",
+  "digits": 2,
+  "countries": [
+   "HN"
+  ]
+ },
+ {
+  "code": "HTG",
+  "num": "332",
+  "name": "Haitian Gourde",
+  "plural": "Haitian gourdes",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "HT"
+  ]
+ },
+ {
+  "code": "HUF",
+  "num": "348",
+  "name": "Hungarian Forint",
+  "plural": "Hungarian forints",
+  "symbol": "",
+  "narrow": "Ft",
+  "digits": 0,
+  "countries": [
+   "HU"
+  ]
+ },
+ {
+  "code": "IDR",
+  "num": "360",
+  "name": "Indonesian Rupiah",
+  "plural": "Indonesian rupiahs",
+  "symbol": "",
+  "narrow": "Rp",
+  "digits": 0,
+  "countries": [
+   "ID"
+  ]
+ },
+ {
+  "code": "ILS",
+  "num": "376",
+  "name": "Israeli New Shekel",
+  "plural": "Israeli new shekels",
+  "symbol": "₪",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "IL",
+   "PS"
+  ]
+ },
+ {
+  "code": "INR",
+  "num": "356",
+  "name": "Indian Rupee",
+  "plural": "Indian rupees",
+  "symbol": "₹",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "BT",
+   "IN"
+  ]
+ },
+ {
+  "code": "IQD",
+  "num": "368",
+  "name": "Iraqi Dinar",
+  "plural": "Iraqi dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "IQ"
+  ]
+ },
+ {
+  "code": "IRR",
+  "num": "364",
+  "name": "Iranian Rial",
+  "plural": "Iranian rials",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "IR"
+  ]
+ },
+ {
+  "code": "ISK",
+  "num": "352",
+  "name": "Icelandic Króna",
+  "plural": "Icelandic krónur",
+  "symbol": "",
+  "narrow": "kr",
+  "digits": 0,
+  "countries": [
+   "IS"
+  ]
+ },
+ {
+  "code": "JMD",
+  "num": "388",
+  "name": "Jamaican Dollar",
+  "plural": "Jamaican dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "JM"
+  ]
+ },
+ {
+  "code": "JOD",
+  "num": "400",
+  "name": "Jordanian Dinar",
+  "plural": "Jordanian dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 3,
+  "countries": [
+   "JO",
+   "PS"
+  ]
+ },
+ {
+  "code": "JPY",
+  "num": "392",
+  "name": "Japanese Yen",
+  "plural": "Japanese yen",
+  "symbol": "¥",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "JP"
+  ]
+ },
+ {
+  "code": "KES",
+  "num": "404",
+  "name": "Kenyan Shilling",
+  "plural": "Kenyan shillings",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "KE"
+  ]
+ },
+ {
+  "code": "KGS",
+  "num": "417",
+  "name": "Kyrgyz Som",
+  "plural": "Kyrgyz soms",
+  "symbol": "",
+  "narrow": "⃀",
+  "digits": 2,
+  "countries": [
+   "KG"
+  ]
+ },
+ {
+  "code": "KHR",
+  "num": "116",
+  "name": "Cambodian Riel",
+  "plural": "Cambodian riels",
+  "symbol": "",
+  "narrow": "៛",
+  "digits": 2,
+  "countries": [
+   "KH"
+  ]
+ },
+ {
+  "code": "KMF",
+  "num": "174",
+  "name": "Comorian Franc",
+  "plural": "Comorian francs",
+  "symbol": "",
+  "narrow": "CF",
+  "digits": 0,
+  "countries": [
+   "KM"
+  ]
+ },
+ {
+  "code": "KPW",
+  "num": "408",
+  "name": "North Korean Won",
+  "plural": "North Korean won",
+  "symbol": "",
+  "narrow": "₩",
+  "digits": 0,
+  "countries": [
+   "KP"
+  ]
+ },
+ {
+  "code": "KRW",
+  "num": "410",
+  "name": "South Korean Won",
+  "plural": "South Korean won",
+  "symbol": "₩",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "KR"
+  ]
+ },
+ {
+  "code": "KWD",
+  "num": "414",
+  "name": "Kuwaiti Dinar",
+  "plural": "Kuwaiti dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 3,
+  "countries": [
+   "KW"
+  ]
+ },
+ {
+  "code": "KYD",
+  "num": "136",
+  "name": "Cayman Islands Dollar",
+  "plural": "Cayman Islands dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "KY"
+  ]
+ },
+ {
+  "code": "KZT",
+  "num": "398",
+  "name": "Kazakhstani Tenge",
+  "plural": "Kazakhstani tenges",
+  "symbol": "",
+  "narrow": "₸",
+  "digits": 2,
+  "countries": [
+   "KZ"
+  ]
+ },
+ {
+  "code": "LAK",
+  "num": "418",
+  "name": "Laotian Kip",
+  "plural": "Laotian kips",
+  "symbol": "",
+  "narrow": "₭",
+  "digits": 0,
+  "countries": [
+   "LA"
+  ]
+ },
+ {
+  "code": "LBP",
+  "num": "422",
+  "name": "Lebanese Pound",
+  "plural": "Lebanese pounds",
+  "symbol": "",
+  "narrow": "L£",
+  "digits": 0,
+  "countries": [
+   "LB"
+  ]
+ },
+ {
+  "code": "LKR",
+  "num": "144",
+  "name": "Sri Lankan Rupee",
+  "plural": "Sri Lankan rupees",
+  "symbol": "",
+  "narrow": "Rs",
+  "digits": 2,
+  "countries": [
+   "LK"
+  ]
+ },
+ {
+  "code": "LRD",
+  "num": "430",
+  "name": "Liberian Dollar",
+  "plural": "Liberian dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "LR"
+  ]
+ },
+ {
+  "code": "LSL",
+  "num": "426",
+  "name": "Lesotho Loti",
+  "plural": "Lesotho lotis",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "LS"
+  ]
+ },
+ {
+  "code": "LYD",
+  "num": "434",
+  "name": "Libyan Dinar",
+  "plural": "Libyan dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 3,
+  "countries": [
+   "LY"
+  ]
+ },
+ {
+  "code": "MAD",
+  "num": "504",
+  "name": "Moroccan Dirham",
+  "plural": "Moroccan dirhams",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "EH",
+   "MA"
+  ]
+ },
+ {
+  "code": "MDL",
+  "num": "498",
+  "name": "Moldovan Leu",
+  "plural": "Moldovan lei",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MD"
+  ]
+ },
+ {
+  "code": "MGA",
+  "num": "969",
+  "name": "Malagasy Ariary",
+  "plural": "Malagasy ariaries",
+  "symbol": "",
+  "narrow": "Ar",
+  "digits": 0,
+  "countries": [
+   "MG"
+  ]
+ },
+ {
+  "code": "MKD",
+  "num": "807",
+  "name": "Macedonian Denar",
+  "plural": "Macedonian denari",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MK"
+  ]
+ },
+ {
+  "code": "MMK",
+  "num": "104",
+  "name": "Myanmar Kyat",
+  "plural": "Myanmar kyats",
+  "symbol": "",
+  "narrow": "K",
+  "digits": 0,
+  "countries": [
+   "MM"
+  ]
+ },
+ {
+  "code": "MNT",
+  "num": "496",
+  "name": "Mongolian Tugrik",
+  "plural": "Mongolian tugriks",
+  "symbol": "",
+  "narrow": "₮",
+  "digits": 2,
+  "countries": [
+   "MN"
+  ]
+ },
+ {
+  "code": "MOP",
+  "num": "446",
+  "name": "Macanese Pataca",
+  "plural": "Macanese patacas",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MO"
+  ]
+ },
+ {
+  "code": "MRU",
+  "num": "929",
+  "name": "Mauritanian Ouguiya",
+  "plural": "Mauritanian ouguiyas",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MR"
+  ]
+ },
+ {
+  "code": "MUR",
+  "num": "480",
+  "name": "Mauritian Rupee",
+  "plural": "Mauritian rupees",
+  "symbol": "",
+  "narrow": "Rs",
+  "digits": 2,
+  "countries": [
+   "MU"
+  ]
+ },
+ {
+  "code": "MVR",
+  "num": "462",
+  "name": "Maldivian Rufiyaa",
+  "plural": "Maldivian rufiyaas",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MV"
+  ]
+ },
+ {
+  "code": "MWK",
+  "num": "454",
+  "name": "Malawian Kwacha",
+  "plural": "Malawian kwachas",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MW"
+  ]
+ },
+ {
+  "code": "MXN",
+  "num": "484",
+  "name": "Mexican Peso",
+  "plural": "Mexican pesos",
+  "symbol": "MX$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "MX"
+  ]
+ },
+ {
+  "code": "MYR",
+  "num": "458",
+  "name": "Malaysian Ringgit",
+  "plural": "Malaysian ringgits",
+  "symbol": "",
+  "narrow": "RM",
+  "digits": 2,
+  "countries": [
+   "MY"
+  ]
+ },
+ {
+  "code": "MZN",
+  "num": "943",
+  "name": "Mozambican Metical",
+  "plural": "Mozambican meticals",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "MZ"
+  ]
+ },
+ {
+  "code": "NAD",
+  "num": "516",
+  "name": "Namibian Dollar",
+  "plural": "Namibian dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "NA"
+  ]
+ },
+ {
+  "code": "NGN",
+  "num": "566",
+  "name": "Nigerian Naira",
+  "plural": "Nigerian nairas",
+  "symbol": "",
+  "narrow": "₦",
+  "digits": 2,
+  "countries": [
+   "NG"
+  ]
+ },
+ {
+  "code": "NIO",
+  "num": "558",
+  "name": "Nicaraguan Córdoba",
+  "plural": "Nicaraguan córdobas",
+  "symbol": "",
+  "narrow": "C$",
+  "digits": 2,
+  "countries": [
+   "NI"
+  ]
+ },
+ {
+  "code": "NOK",
+  "num": "578",
+  "name": "Norwegian Krone",
+  "plural": "Norwegian kroner",
+  "symbol": "",
+  "narrow": "kr",
+  "digits": 2,
+  "countries": [
+   "BV",
+   "NO",
+   "SJ"
+  ]
+ },
+ {
+  "code": "NPR",
+  "num": "524",
+  "name": "Nepalese Rupee",
+  "plural": "Nepalese rupees",
+  "symbol": "",
+  "narrow": "Rs",
+  "digits": 2,
+  "countries": [
+   "NP"
+  ]
+ },
+ {
+  "code": "NZD",
+  "num": "554",
+  "name": "New Zealand Dollar",
+  "plural": "New Zealand dollars",
+  "symbol": "NZ$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "CK",
+   "NU",
+   "NZ",
+   "PN",
+   "TK"
+  ]
+ },
+ {
+  "code": "OMR",
+  "num": "512",
+  "name": "Omani Rial",
+  "plural": "Omani rials",
+  "symbol": "",
+  "narrow": "",
+  "digits": 3,
+  "countries": [
+   "OM"
+  ]
+ },
+ {
+  "code": "PAB",
+  "num": "590",
+  "name": "Panamanian Balboa",
+  "plural": "Panamanian balboas",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "PA"
+  ]
+ },
+ {
+  "code": "PEN",
+  "num": "604",
+  "name": "Peruvian Sol",
+  "plural": "Peruvian soles",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "PE"
+  ]
+ },
+ {
+  "code": "PGK",
+  "num": "598",
+  "name": "Papua New Guinean Kina",
+  "plural": "Papua New Guinean kina",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "PG"
+  ]
+ },
+ {
+  "code": "PHP",
+  "num": "608",
+  "name": "Philippine Peso",
+  "plural": "Philippine pesos",
+  "symbol": "₱",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "PH"
+  ]
+ },
+ {
+  "code": "PKR",
+  "num": "586",
+  "name": "Pakistani Rupee",
+  "plural": "Pakistani rupees",
+  "symbol": "",
+  "narrow": "Rs",
+  "digits": 2,
+  "countries": [
+   "PK"
+  ]
+ },
+ {
+  "code": "PLN",
+  "num": "985",
+  "name": "Polish Zloty",
+  "plural": "Polish zlotys",
+  "symbol": "",
+  "narrow": "zł",
+  "digits": 2,
+  "countries": [
+   "PL"
+  ]
+ },
+ {
+  "code": "PYG",
+  "num": "600",
+  "name": "Paraguayan Guarani",
+  "plural": "Paraguayan guaranis",
+  "symbol": "",
+  "narrow": "₲",
+  "digits": 0,
+  "countries": [
+   "PY"
+  ]
+ },
+ {
+  "code": "QAR",
+  "num": "634",
+  "name": "Qatari Riyal",
+  "plural": "Qatari riyals",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "QA"
+  ]
+ },
+ {
+  "code": "RON",
+  "num": "946",
+  "name": "Romanian Leu",
+  "plural": "Romanian lei",
+  "symbol": "",
+  "narrow": "lei",
+  "digits": 2,
+  "countries": [
+   "RO"
+  ]
+ },
+ {
+  "code": "RSD",
+  "num": "941",
+  "name": "Serbian Dinar",
+  "plural": "Serbian dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "RS"
+  ]
+ },
+ {
+  "code": "RUB",
+  "num": "643",
+  "name": "Russian Ruble",
+  "plural": "Russian rubles",
+  "symbol": "",
+  "narrow": "₽",
+  "digits": 2,
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "RWF",
+  "num": "646",
+  "name": "Rwandan Franc",
+  "plural": "Rwandan francs",
+  "symbol": "",
+  "narrow": "RF",
+  "digits": 0,
+  "countries": [
+   "RW"
+  ]
+ },
+ {
+  "code": "SAR",
+  "num": "682",
+  "name": "Saudi Riyal",
+  "plural": "Saudi riyals",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "SA"
+  ]
+ },
+ {
+  "code": "SBD",
+  "num": "90",
+  "name": "Solomon Islands Dollar",
+  "plural": "Solomon Islands dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "SB"
+  ]
+ },
+ {
+  "code": "SCR",
+  "num": "690",
+  "name": "Seychellois Rupee",
+  "plural": "Seychellois rupees",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "SC"
+  ]
+ },
+ {
+  "code": "SDG",
+  "num": "938",
+  "name": "Sudanese Pound",
+  "plural": "Sudanese pounds",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "SD"
+  ]
+ },
+ {
+  "code": "SEK",
+  "num": "752",
+  "name": "Swedish Krona",
+  "plural": "Swedish kronor",
+  "symbol": "",
+  "narrow": "kr",
+  "digits": 2,
+  "countries": [
+   "SE"
+  ]
+ },
+ {
+  "code": "SGD",
+  "num": "702",
+  "name": "Singapore Dollar",
+  "plural": "Singapore dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "SG"
+  ]
+ },
+ {
+  "code": "SHP",
+  "num": "654",
+  "name": "St. Helena Pound",
+  "plural": "St. Helena pounds",
+  "symbol": "",
+  "narrow": "£",
+  "digits": 2,
+  "countries": [
+   "SH"
+  ]
+ },
+ {
+  "code": "SLE",
+  "num": "",
+  "name": "Sierra Leonean Leone",
+  "plural": "Sierra Leonean leones",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "SL"
+  ]
+ },
+ {
+  "code": "SOS",
+  "num": "706",
+  "name": "Somali Shilling",
+  "plural": "Somali shillings",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "SO"
+  ]
+ },
+ {
+  "code": "SRD",
+  "num": "968",
+  "name": "Surinamese Dollar",
+  "plural": "Surinamese dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "SR"
+  ]
+ },
+ {
+  "code": "SSP",
+  "num": "728",
+  "name": "South Sudanese Pound",
+  "plural": "South Sudanese pounds",
+  "symbol": "",
+  "narrow": "£",
+  "digits": 2,
+  "countries": [
+   "SS"
+  ]
+ },
+ {
+  "code": "STN",
+  "num": "930",
+  "name": "São Tomé & Príncipe Dobra",
+  "plural": "São Tomé & Príncipe dobras",
+  "symbol": "",
+  "narrow": "Db",
+  "digits": 2,
+  "countries": [
+   "ST"
+  ]
+ },
+ {
+  "code": "SYP",
+  "num": "760",
+  "name": "Syrian Pound",
+  "plural": "Syrian pounds",
+  "symbol": "",
+  "narrow": "£",
+  "digits": 0,
+  "countries": [
+   "SY"
+  ]
+ },
+ {
+  "code": "SZL",
+  "num": "748",
+  "name": "Swazi Lilangeni",
+  "plural": "Swazi emalangeni",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "SZ"
+  ]
+ },
+ {
+  "code": "THB",
+  "num": "764",
+  "name": "Thai Baht",
+  "plural": "Thai baht",
+  "symbol": "",
+  "narrow": "฿",
+  "digits": 2,
+  "countries": [
+   "TH"
+  ]
+ },
+ {
+  "code": "TJS",
+  "num": "972",
+  "name": "Tajikistani Somoni",
+  "plural": "Tajikistani somonis",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "TJ"
+  ]
+ },
+ {
+  "code": "TMT",
+  "num": "934",
+  "name": "Turkmenistani Manat",
+  "plural": "Turkmenistani manat",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "TM"
+  ]
+ },
+ {
+  "code": "TND",
+  "num": "788",
+  "name": "Tunisian Dinar",
+  "plural": "Tunisian dinars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 3,
+  "countries": [
+   "TN"
+  ]
+ },
+ {
+  "code": "TOP",
+  "num": "776",
+  "name": "Tongan Paʻanga",
+  "plural": "Tongan paʻanga",
+  "symbol": "",
+  "narrow": "T$",
+  "digits": 2,
+  "countries": [
+   "TO"
+  ]
+ },
+ {
+  "code": "TRY",
+  "num": "949",
+  "name": "Turkish Lira",
+  "plural": "Turkish Lira",
+  "symbol": "",
+  "narrow": "₺",
+  "digits": 2,
+  "countries": [
+   "TR"
+  ]
+ },
+ {
+  "code": "TTD",
+  "num": "780",
+  "name": "Trinidad & Tobago Dollar",
+  "plural": "Trinidad & Tobago dollars",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "TT"
+  ]
+ },
+ {
+  "code": "TWD",
+  "num": "901",
+  "name": "New Taiwan Dollar",
+  "plural": "New Taiwan dollars",
+  "symbol": "NT$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "TW"
+  ]
+ },
+ {
+  "code": "TZS",
+  "num": "834",
+  "name": "Tanzanian Shilling",
+  "plural": "Tanzanian shillings",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "TZ"
+  ]
+ },
+ {
+  "code": "UAH",
+  "num": "980",
+  "name": "Ukrainian Hryvnia",
+  "plural": "Ukrainian hryvnias",
+  "symbol": "",
+  "narrow": "₴",
+  "digits": 2,
+  "countries": [
+   "UA"
+  ]
+ },
+ {
+  "code": "UGX",
+  "num": "800",
+  "name": "Ugandan Shilling",
+  "plural": "Ugandan shillings",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "UG"
+  ]
+ },
+ {
+  "code": "USD",
+  "num": "840",
+  "name": "US Dollar",
+  "plural": "US dollars",
+  "symbol": "$",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "AS",
+   "BQ",
+   "EC",
+   "FM",
+   "GU",
+   "HT",
+   "IO",
+   "MH",
+   "MP",
+   "PA",
+   "PR",
+   "PW",
+   "SV",
+   "TC",
+   "TL",
+   "UM",
+   "US",
+   "VG",
+   "VI",
+   "ZW"
+  ]
+ },
+ {
+  "code": "UYU",
+  "num": "858",
+  "name": "Uruguayan Peso",
+  "plural": "Uruguayan pesos",
+  "symbol": "",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "UY"
+  ]
+ },
+ {
+  "code": "UZS",
+  "num": "860",
+  "name": "Uzbekistani Som",
+  "plural": "Uzbekistani som",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "UZ"
+  ]
+ },
+ {
+  "code": "VES",
+  "num": "928",
+  "name": "Venezuelan Bolívar",
+  "plural": "Venezuelan bolívars",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "VE"
+  ]
+ },
+ {
+  "code": "VND",
+  "num": "704",
+  "name": "Vietnamese Dong",
+  "plural": "Vietnamese dong",
+  "symbol": "₫",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "VN"
+  ]
+ },
+ {
+  "code": "VUV",
+  "num": "548",
+  "name": "Vanuatu Vatu",
+  "plural": "Vanuatu vatus",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "VU"
+  ]
+ },
+ {
+  "code": "WST",
+  "num": "882",
+  "name": "Samoan Tala",
+  "plural": "Samoan tala",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "WS"
+  ]
+ },
+ {
+  "code": "XAF",
+  "num": "950",
+  "name": "Central African CFA Franc",
+  "plural": "Central African CFA francs",
+  "symbol": "FCFA",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "CF",
+   "CG",
+   "CM",
+   "GA",
+   "GQ",
+   "TD"
+  ]
+ },
+ {
+  "code": "XCD",
+  "num": "951",
+  "name": "East Caribbean Dollar",
+  "plural": "East Caribbean dollars",
+  "symbol": "EC$",
+  "narrow": "$",
+  "digits": 2,
+  "countries": [
+   "AG",
+   "AI",
+   "DM",
+   "GD",
+   "KN",
+   "LC",
+   "MS",
+   "VC"
+  ]
+ },
+ {
+  "code": "XCG",
+  "num": "",
+  "name": "Caribbean guilder",
+  "plural": "Caribbean guilders",
+  "symbol": "Cg.",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "CW",
+   "SX"
+  ]
+ },
+ {
+  "code": "XOF",
+  "num": "952",
+  "name": "West African CFA Franc",
+  "plural": "West African CFA francs",
+  "symbol": "F CFA",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "BF",
+   "BJ",
+   "CI",
+   "GW",
+   "ML",
+   "NE",
+   "SN",
+   "TG"
+  ]
+ },
+ {
+  "code": "XPF",
+  "num": "953",
+  "name": "CFP Franc",
+  "plural": "CFP francs",
+  "symbol": "CFPF",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "NC",
+   "PF",
+   "WF"
+  ]
+ },
+ {
+  "code": "YER",
+  "num": "886",
+  "name": "Yemeni Rial",
+  "plural": "Yemeni rials",
+  "symbol": "",
+  "narrow": "",
+  "digits": 0,
+  "countries": [
+   "YE"
+  ]
+ },
+ {
+  "code": "ZAR",
+  "num": "710",
+  "name": "South African Rand",
+  "plural": "South African rand",
+  "symbol": "",
+  "narrow": "R",
+  "digits": 2,
+  "countries": [
+   "LS",
+   "NA",
+   "ZA"
+  ]
+ },
+ {
+  "code": "ZMW",
+  "num": "967",
+  "name": "Zambian Kwacha",
+  "plural": "Zambian kwachas",
+  "symbol": "",
+  "narrow": "ZK",
+  "digits": 2,
+  "countries": [
+   "ZM"
+  ]
+ },
+ {
+  "code": "ZWG",
+  "num": "",
+  "name": "Zimbabwean Gold",
+  "plural": "Zimbabwean gold",
+  "symbol": "",
+  "narrow": "",
+  "digits": 2,
+  "countries": [
+   "ZW"
+  ]
+ }
+]

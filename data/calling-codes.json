@@ -1,0 +1,2801 @@
+[
+ {
+  "calling_code": "1",
+  "countries": [
+   {
+    "alpha2": "US",
+    "name": "United States",
+    "main": true,
+    "national_prefix": "1",
+    "international_access_code": "011"
+   },
+   {
+    "alpha2": "AS",
+    "name": "American Samoa",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "684"
+    ]
+   },
+   {
+    "alpha2": "AI",
+    "name": "Anguilla",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "264"
+    ]
+   },
+   {
+    "alpha2": "AG",
+    "name": "Antigua & Barbuda",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "268"
+    ]
+   },
+   {
+    "alpha2": "BS",
+    "name": "Bahamas",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "242"
+    ]
+   },
+   {
+    "alpha2": "BB",
+    "name": "Barbados",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "246"
+    ]
+   },
+   {
+    "alpha2": "BM",
+    "name": "Bermuda",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "441"
+    ]
+   },
+   {
+    "alpha2": "VG",
+    "name": "British Virgin Islands",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "284"
+    ]
+   },
+   {
+    "alpha2": "CA",
+    "name": "Canada",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011"
+   },
+   {
+    "alpha2": "KY",
+    "name": "Cayman Islands",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "345"
+    ]
+   },
+   {
+    "alpha2": "DM",
+    "name": "Dominica",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "767"
+    ]
+   },
+   {
+    "alpha2": "DO",
+    "name": "Dominican Republic",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "809",
+     "829",
+     "849"
+    ]
+   },
+   {
+    "alpha2": "GD",
+    "name": "Grenada",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "473"
+    ]
+   },
+   {
+    "alpha2": "GU",
+    "name": "Guam",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "671"
+    ]
+   },
+   {
+    "alpha2": "JM",
+    "name": "Jamaica",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "658",
+     "876"
+    ]
+   },
+   {
+    "alpha2": "MS",
+    "name": "Montserrat",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "664"
+    ]
+   },
+   {
+    "alpha2": "MP",
+    "name": "Northern Mariana Islands",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "670"
+    ]
+   },
+   {
+    "alpha2": "PR",
+    "name": "Puerto Rico",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "787",
+     "939"
+    ]
+   },
+   {
+    "alpha2": "SX",
+    "name": "Sint Maarten",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "721"
+    ]
+   },
+   {
+    "alpha2": "KN",
+    "name": "St. Kitts & Nevis",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "869"
+    ]
+   },
+   {
+    "alpha2": "LC",
+    "name": "St. Lucia",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "758"
+    ]
+   },
+   {
+    "alpha2": "VC",
+    "name": "St. Vincent & Grenadines",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "784"
+    ]
+   },
+   {
+    "alpha2": "TT",
+    "name": "Trinidad & Tobago",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "868"
+    ]
+   },
+   {
+    "alpha2": "TC",
+    "name": "Turks & Caicos Islands",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "649"
+    ]
+   },
+   {
+    "alpha2": "VI",
+    "name": "U.S. Virgin Islands",
+    "main": false,
+    "national_prefix": "1",
+    "international_access_code": "011",
+    "area_codes": [
+     "340"
+    ]
+   }
+  ]
+ },
+ {
+  "calling_code": "20",
+  "countries": [
+   {
+    "alpha2": "EG",
+    "name": "Egypt",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "211",
+  "countries": [
+   {
+    "alpha2": "SS",
+    "name": "South Sudan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "212",
+  "countries": [
+   {
+    "alpha2": "MA",
+    "name": "Morocco",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "EH",
+    "name": "Western Sahara",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "213",
+  "countries": [
+   {
+    "alpha2": "DZ",
+    "name": "Algeria",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "216",
+  "countries": [
+   {
+    "alpha2": "TN",
+    "name": "Tunisia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "218",
+  "countries": [
+   {
+    "alpha2": "LY",
+    "name": "Libya",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "220",
+  "countries": [
+   {
+    "alpha2": "GM",
+    "name": "Gambia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "221",
+  "countries": [
+   {
+    "alpha2": "SN",
+    "name": "Senegal",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "222",
+  "countries": [
+   {
+    "alpha2": "MR",
+    "name": "Mauritania",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "223",
+  "countries": [
+   {
+    "alpha2": "ML",
+    "name": "Mali",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "224",
+  "countries": [
+   {
+    "alpha2": "GN",
+    "name": "Guinea",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "225",
+  "countries": [
+   {
+    "alpha2": "CI",
+    "name": "Côte d'Ivoire",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "226",
+  "countries": [
+   {
+    "alpha2": "BF",
+    "name": "Burkina Faso",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "227",
+  "countries": [
+   {
+    "alpha2": "NE",
+    "name": "Niger",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "228",
+  "countries": [
+   {
+    "alpha2": "TG",
+    "name": "Togo",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "229",
+  "countries": [
+   {
+    "alpha2": "BJ",
+    "name": "Benin",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "230",
+  "countries": [
+   {
+    "alpha2": "MU",
+    "name": "Mauritius",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "020"
+   }
+  ]
+ },
+ {
+  "calling_code": "231",
+  "countries": [
+   {
+    "alpha2": "LR",
+    "name": "Liberia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "232",
+  "countries": [
+   {
+    "alpha2": "SL",
+    "name": "Sierra Leone",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "233",
+  "countries": [
+   {
+    "alpha2": "GH",
+    "name": "Ghana",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "234",
+  "countries": [
+   {
+    "alpha2": "NG",
+    "name": "Nigeria",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "009"
+   }
+  ]
+ },
+ {
+  "calling_code": "235",
+  "countries": [
+   {
+    "alpha2": "TD",
+    "name": "Chad",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "236",
+  "countries": [
+   {
+    "alpha2": "CF",
+    "name": "Central African Republic",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "237",
+  "countries": [
+   {
+    "alpha2": "CM",
+    "name": "Cameroon",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "238",
+  "countries": [
+   {
+    "alpha2": "CV",
+    "name": "Cape Verde",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "0"
+   }
+  ]
+ },
+ {
+  "calling_code": "239",
+  "countries": [
+   {
+    "alpha2": "ST",
+    "name": "São Tomé & Príncipe",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "240",
+  "countries": [
+   {
+    "alpha2": "GQ",
+    "name": "Equatorial Guinea",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "241",
+  "countries": [
+   {
+    "alpha2": "GA",
+    "name": "Gabon",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "242",
+  "countries": [
+   {
+    "alpha2": "CG",
+    "name": "Congo - Brazzaville",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "243",
+  "countries": [
+   {
+    "alpha2": "CD",
+    "name": "Congo - Kinshasa",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "244",
+  "countries": [
+   {
+    "alpha2": "AO",
+    "name": "Angola",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "245",
+  "countries": [
+   {
+    "alpha2": "GW",
+    "name": "Guinea-Bissau",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "246",
+  "countries": [
+   {
+    "alpha2": "IO",
+    "name": "British Indian Ocean Territory",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "248",
+  "countries": [
+   {
+    "alpha2": "SC",
+    "name": "Seychelles",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "249",
+  "countries": [
+   {
+    "alpha2": "SD",
+    "name": "Sudan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "250",
+  "countries": [
+   {
+    "alpha2": "RW",
+    "name": "Rwanda",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "251",
+  "countries": [
+   {
+    "alpha2": "ET",
+    "name": "Ethiopia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "252",
+  "countries": [
+   {
+    "alpha2": "SO",
+    "name": "Somalia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "253",
+  "countries": [
+   {
+    "alpha2": "DJ",
+    "name": "Djibouti",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "254",
+  "countries": [
+   {
+    "alpha2": "KE",
+    "name": "Kenya",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "000"
+   }
+  ]
+ },
+ {
+  "calling_code": "255",
+  "countries": [
+   {
+    "alpha2": "TZ",
+    "name": "Tanzania",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "256",
+  "countries": [
+   {
+    "alpha2": "UG",
+    "name": "Uganda",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "257",
+  "countries": [
+   {
+    "alpha2": "BI",
+    "name": "Burundi",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "258",
+  "countries": [
+   {
+    "alpha2": "MZ",
+    "name": "Mozambique",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "260",
+  "countries": [
+   {
+    "alpha2": "ZM",
+    "name": "Zambia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "261",
+  "countries": [
+   {
+    "alpha2": "MG",
+    "name": "Madagascar",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "262",
+  "countries": [
+   {
+    "alpha2": "RE",
+    "name": "Réunion",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "YT",
+    "name": "Mayotte",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "263",
+  "countries": [
+   {
+    "alpha2": "ZW",
+    "name": "Zimbabwe",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "264",
+  "countries": [
+   {
+    "alpha2": "NA",
+    "name": "Namibia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "265",
+  "countries": [
+   {
+    "alpha2": "MW",
+    "name": "Malawi",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "266",
+  "countries": [
+   {
+    "alpha2": "LS",
+    "name": "Lesotho",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "267",
+  "countries": [
+   {
+    "alpha2": "BW",
+    "name": "Botswana",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "268",
+  "countries": [
+   {
+    "alpha2": "SZ",
+    "name": "Eswatini",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "269",
+  "countries": [
+   {
+    "alpha2": "KM",
+    "name": "Comoros",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "27",
+  "countries": [
+   {
+    "alpha2": "ZA",
+    "name": "South Africa",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "290",
+  "countries": [
+   {
+    "alpha2": "SH",
+    "name": "St. Helena, Ascension & Tristan da Cunha",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "291",
+  "countries": [
+   {
+    "alpha2": "ER",
+    "name": "Eritrea",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "297",
+  "countries": [
+   {
+    "alpha2": "AW",
+    "name": "Aruba",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "298",
+  "countries": [
+   {
+    "alpha2": "FO",
+    "name": "Faroe Islands",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "299",
+  "countries": [
+   {
+    "alpha2": "GL",
+    "name": "Greenland",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "30",
+  "countries": [
+   {
+    "alpha2": "GR",
+    "name": "Greece",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "31",
+  "countries": [
+   {
+    "alpha2": "NL",
+    "name": "Netherlands",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "32",
+  "countries": [
+   {
+    "alpha2": "BE",
+    "name": "Belgium",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "33",
+  "countries": [
+   {
+    "alpha2": "FR",
+    "name": "France",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "34",
+  "countries": [
+   {
+    "alpha2": "ES",
+    "name": "Spain",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "350",
+  "countries": [
+   {
+    "alpha2": "GI",
+    "name": "Gibraltar",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "351",
+  "countries": [
+   {
+    "alpha2": "PT",
+    "name": "Portugal",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "352",
+  "countries": [
+   {
+    "alpha2": "LU",
+    "name": "Luxembourg",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "353",
+  "countries": [
+   {
+    "alpha2": "IE",
+    "name": "Ireland",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "354",
+  "countries": [
+   {
+    "alpha2": "IS",
+    "name": "Iceland",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "355",
+  "countries": [
+   {
+    "alpha2": "AL",
+    "name": "Albania",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "356",
+  "countries": [
+   {
+    "alpha2": "MT",
+    "name": "Malta",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "357",
+  "countries": [
+   {
+    "alpha2": "CY",
+    "name": "Cyprus",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "358",
+  "countries": [
+   {
+    "alpha2": "FI",
+    "name": "Finland",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "AX",
+    "name": "Åland Islands",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00",
+    "leading_digits": [
+     "18"
+    ]
+   }
+  ]
+ },
+ {
+  "calling_code": "359",
+  "countries": [
+   {
+    "alpha2": "BG",
+    "name": "Bulgaria",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "36",
+  "countries": [
+   {
+    "alpha2": "HU",
+    "name": "Hungary",
+    "main": true,
+    "national_prefix": "06",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "370",
+  "countries": [
+   {
+    "alpha2": "LT",
+    "name": "Lithuania",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "371",
+  "countries": [
+   {
+    "alpha2": "LV",
+    "name": "Latvia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "372",
+  "countries": [
+   {
+    "alpha2": "EE",
+    "name": "Estonia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "373",
+  "countries": [
+   {
+    "alpha2": "MD",
+    "name": "Moldova",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "374",
+  "countries": [
+   {
+    "alpha2": "AM",
+    "name": "Armenia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "375",
+  "countries": [
+   {
+    "alpha2": "BY",
+    "name": "Belarus",
+    "main": true,
+    "national_prefix": "8",
+    "international_access_code": "8 10"
+   }
+  ]
+ },
+ {
+  "calling_code": "376",
+  "countries": [
+   {
+    "alpha2": "AD",
+    "name": "Andorra",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "377",
+  "countries": [
+   {
+    "alpha2": "MC",
+    "name": "Monaco",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "378",
+  "countries": [
+   {
+    "alpha2": "SM",
+    "name": "San Marino",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "380",
+  "countries": [
+   {
+    "alpha2": "UA",
+    "name": "Ukraine",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "0 0"
+   }
+  ]
+ },
+ {
+  "calling_code": "381",
+  "countries": [
+   {
+    "alpha2": "RS",
+    "name": "Serbia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "382",
+  "countries": [
+   {
+    "alpha2": "ME",
+    "name": "Montenegro",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "385",
+  "countries": [
+   {
+    "alpha2": "HR",
+    "name": "Croatia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "386",
+  "countries": [
+   {
+    "alpha2": "SI",
+    "name": "Slovenia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "387",
+  "countries": [
+   {
+    "alpha2": "BA",
+    "name": "Bosnia & Herzegovina",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "389",
+  "countries": [
+   {
+    "alpha2": "MK",
+    "name": "North Macedonia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "39",
+  "countries": [
+   {
+    "alpha2": "IT",
+    "name": "Italy",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "VA",
+    "name": "Vatican City",
+    "main": false,
+    "national_prefix": "",
+    "international_access_code": "00",
+    "leading_digits": [
+     "06698"
+    ]
+   }
+  ]
+ },
+ {
+  "calling_code": "40",
+  "countries": [
+   {
+    "alpha2": "RO",
+    "name": "Romania",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "41",
+  "countries": [
+   {
+    "alpha2": "CH",
+    "name": "Switzerland",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "420",
+  "countries": [
+   {
+    "alpha2": "CZ",
+    "name": "Czechia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "421",
+  "countries": [
+   {
+    "alpha2": "SK",
+    "name": "Slovakia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "423",
+  "countries": [
+   {
+    "alpha2": "LI",
+    "name": "Liechtenstein",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "43",
+  "countries": [
+   {
+    "alpha2": "AT",
+    "name": "Austria",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "44",
+  "countries": [
+   {
+    "alpha2": "GB",
+    "name": "United Kingdom",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "GG",
+    "name": "Guernsey",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "IM",
+    "name": "Isle of Man",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "JE",
+    "name": "Jersey",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "45",
+  "countries": [
+   {
+    "alpha2": "DK",
+    "name": "Denmark",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "46",
+  "countries": [
+   {
+    "alpha2": "SE",
+    "name": "Sweden",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "47",
+  "countries": [
+   {
+    "alpha2": "NO",
+    "name": "Norway",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "SJ",
+    "name": "Svalbard & Jan Mayen",
+    "main": false,
+    "national_prefix": "",
+    "international_access_code": "00",
+    "leading_digits": [
+     "79"
+    ]
+   }
+  ]
+ },
+ {
+  "calling_code": "48",
+  "countries": [
+   {
+    "alpha2": "PL",
+    "name": "Poland",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "49",
+  "countries": [
+   {
+    "alpha2": "DE",
+    "name": "Germany",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "500",
+  "countries": [
+   {
+    "alpha2": "FK",
+    "name": "Falkland Islands",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "501",
+  "countries": [
+   {
+    "alpha2": "BZ",
+    "name": "Belize",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "502",
+  "countries": [
+   {
+    "alpha2": "GT",
+    "name": "Guatemala",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "503",
+  "countries": [
+   {
+    "alpha2": "SV",
+    "name": "El Salvador",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "504",
+  "countries": [
+   {
+    "alpha2": "HN",
+    "name": "Honduras",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "505",
+  "countries": [
+   {
+    "alpha2": "NI",
+    "name": "Nicaragua",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "506",
+  "countries": [
+   {
+    "alpha2": "CR",
+    "name": "Costa Rica",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "507",
+  "countries": [
+   {
+    "alpha2": "PA",
+    "name": "Panama",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "508",
+  "countries": [
+   {
+    "alpha2": "PM",
+    "name": "St. Pierre & Miquelon",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "509",
+  "countries": [
+   {
+    "alpha2": "HT",
+    "name": "Haiti",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "51",
+  "countries": [
+   {
+    "alpha2": "PE",
+    "name": "Peru",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "52",
+  "countries": [
+   {
+    "alpha2": "MX",
+    "name": "Mexico",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "53",
+  "countries": [
+   {
+    "alpha2": "CU",
+    "name": "Cuba",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "119"
+   }
+  ]
+ },
+ {
+  "calling_code": "54",
+  "countries": [
+   {
+    "alpha2": "AR",
+    "name": "Argentina",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "55",
+  "countries": [
+   {
+    "alpha2": "BR",
+    "name": "Brazil",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "56",
+  "countries": [
+   {
+    "alpha2": "CL",
+    "name": "Chile",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "57",
+  "countries": [
+   {
+    "alpha2": "CO",
+    "name": "Colombia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "58",
+  "countries": [
+   {
+    "alpha2": "VE",
+    "name": "Venezuela",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "590",
+  "countries": [
+   {
+    "alpha2": "GP",
+    "name": "Guadeloupe",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "BL",
+    "name": "St. Barthélemy",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "MF",
+    "name": "St. Martin",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "591",
+  "countries": [
+   {
+    "alpha2": "BO",
+    "name": "Bolivia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "592",
+  "countries": [
+   {
+    "alpha2": "GY",
+    "name": "Guyana",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "001"
+   }
+  ]
+ },
+ {
+  "calling_code": "593",
+  "countries": [
+   {
+    "alpha2": "EC",
+    "name": "Ecuador",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "594",
+  "countries": [
+   {
+    "alpha2": "GF",
+    "name": "French Guiana",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "595",
+  "countries": [
+   {
+    "alpha2": "PY",
+    "name": "Paraguay",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "596",
+  "countries": [
+   {
+    "alpha2": "MQ",
+    "name": "Martinique",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "597",
+  "countries": [
+   {
+    "alpha2": "SR",
+    "name": "Suriname",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "598",
+  "countries": [
+   {
+    "alpha2": "UY",
+    "name": "Uruguay",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "599",
+  "countries": [
+   {
+    "alpha2": "CW",
+    "name": "Curaçao",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   },
+   {
+    "alpha2": "BQ",
+    "name": "Caribbean Netherlands",
+    "main": false,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "60",
+  "countries": [
+   {
+    "alpha2": "MY",
+    "name": "Malaysia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "61",
+  "countries": [
+   {
+    "alpha2": "AU",
+    "name": "Australia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "0011"
+   },
+   {
+    "alpha2": "CX",
+    "name": "Christmas Island",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "0011"
+   },
+   {
+    "alpha2": "CC",
+    "name": "Cocos (Keeling) Islands",
+    "main": false,
+    "national_prefix": "0",
+    "international_access_code": "0011"
+   }
+  ]
+ },
+ {
+  "calling_code": "62",
+  "countries": [
+   {
+    "alpha2": "ID",
+    "name": "Indonesia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "63",
+  "countries": [
+   {
+    "alpha2": "PH",
+    "name": "Philippines",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "64",
+  "countries": [
+   {
+    "alpha2": "NZ",
+    "name": "New Zealand",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "65",
+  "countries": [
+   {
+    "alpha2": "SG",
+    "name": "Singapore",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "66",
+  "countries": [
+   {
+    "alpha2": "TH",
+    "name": "Thailand",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "670",
+  "countries": [
+   {
+    "alpha2": "TL",
+    "name": "Timor-Leste",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "672",
+  "countries": [
+   {
+    "alpha2": "NF",
+    "name": "Norfolk Island",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "673",
+  "countries": [
+   {
+    "alpha2": "BN",
+    "name": "Brunei",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "674",
+  "countries": [
+   {
+    "alpha2": "NR",
+    "name": "Nauru",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "675",
+  "countries": [
+   {
+    "alpha2": "PG",
+    "name": "Papua New Guinea",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "676",
+  "countries": [
+   {
+    "alpha2": "TO",
+    "name": "Tonga",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "677",
+  "countries": [
+   {
+    "alpha2": "SB",
+    "name": "Solomon Islands",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "678",
+  "countries": [
+   {
+    "alpha2": "VU",
+    "name": "Vanuatu",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "679",
+  "countries": [
+   {
+    "alpha2": "FJ",
+    "name": "Fiji",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "680",
+  "countries": [
+   {
+    "alpha2": "PW",
+    "name": "Palau",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "681",
+  "countries": [
+   {
+    "alpha2": "WF",
+    "name": "Wallis & Futuna",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "682",
+  "countries": [
+   {
+    "alpha2": "CK",
+    "name": "Cook Islands",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "683",
+  "countries": [
+   {
+    "alpha2": "NU",
+    "name": "Niue",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "685",
+  "countries": [
+   {
+    "alpha2": "WS",
+    "name": "Samoa",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "0"
+   }
+  ]
+ },
+ {
+  "calling_code": "686",
+  "countries": [
+   {
+    "alpha2": "KI",
+    "name": "Kiribati",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "687",
+  "countries": [
+   {
+    "alpha2": "NC",
+    "name": "New Caledonia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "688",
+  "countries": [
+   {
+    "alpha2": "TV",
+    "name": "Tuvalu",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "689",
+  "countries": [
+   {
+    "alpha2": "PF",
+    "name": "French Polynesia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "690",
+  "countries": [
+   {
+    "alpha2": "TK",
+    "name": "Tokelau",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "691",
+  "countries": [
+   {
+    "alpha2": "FM",
+    "name": "Micronesia",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "692",
+  "countries": [
+   {
+    "alpha2": "MH",
+    "name": "Marshall Islands",
+    "main": true,
+    "national_prefix": "1",
+    "international_access_code": "011"
+   }
+  ]
+ },
+ {
+  "calling_code": "7",
+  "countries": [
+   {
+    "alpha2": "RU",
+    "name": "Russia",
+    "main": true,
+    "national_prefix": "8",
+    "international_access_code": "8 10"
+   },
+   {
+    "alpha2": "KZ",
+    "name": "Kazakhstan",
+    "main": false,
+    "national_prefix": "8",
+    "international_access_code": "8 10",
+    "leading_digits": [
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "calling_code": "81",
+  "countries": [
+   {
+    "alpha2": "JP",
+    "name": "Japan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "010"
+   }
+  ]
+ },
+ {
+  "calling_code": "82",
+  "countries": [
+   {
+    "alpha2": "KR",
+    "name": "South Korea",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "84",
+  "countries": [
+   {
+    "alpha2": "VN",
+    "name": "Vietnam",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "850",
+  "countries": [
+   {
+    "alpha2": "KP",
+    "name": "North Korea",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "852",
+  "countries": [
+   {
+    "alpha2": "HK",
+    "name": "Hong Kong",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "853",
+  "countries": [
+   {
+    "alpha2": "MO",
+    "name": "Macao",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "855",
+  "countries": [
+   {
+    "alpha2": "KH",
+    "name": "Cambodia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "856",
+  "countries": [
+   {
+    "alpha2": "LA",
+    "name": "Laos",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "86",
+  "countries": [
+   {
+    "alpha2": "CN",
+    "name": "China",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "880",
+  "countries": [
+   {
+    "alpha2": "BD",
+    "name": "Bangladesh",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "886",
+  "countries": [
+   {
+    "alpha2": "TW",
+    "name": "Taiwan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "90",
+  "countries": [
+   {
+    "alpha2": "TR",
+    "name": "Türkiye",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "91",
+  "countries": [
+   {
+    "alpha2": "IN",
+    "name": "India",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "92",
+  "countries": [
+   {
+    "alpha2": "PK",
+    "name": "Pakistan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "93",
+  "countries": [
+   {
+    "alpha2": "AF",
+    "name": "Afghanistan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "94",
+  "countries": [
+   {
+    "alpha2": "LK",
+    "name": "Sri Lanka",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "95",
+  "countries": [
+   {
+    "alpha2": "MM",
+    "name": "Myanmar (Burma)",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "960",
+  "countries": [
+   {
+    "alpha2": "MV",
+    "name": "Maldives",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "961",
+  "countries": [
+   {
+    "alpha2": "LB",
+    "name": "Lebanon",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "962",
+  "countries": [
+   {
+    "alpha2": "JO",
+    "name": "Jordan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "963",
+  "countries": [
+   {
+    "alpha2": "SY",
+    "name": "Syria",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "964",
+  "countries": [
+   {
+    "alpha2": "IQ",
+    "name": "Iraq",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "965",
+  "countries": [
+   {
+    "alpha2": "KW",
+    "name": "Kuwait",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "966",
+  "countries": [
+   {
+    "alpha2": "SA",
+    "name": "Saudi Arabia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "967",
+  "countries": [
+   {
+    "alpha2": "YE",
+    "name": "Yemen",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "968",
+  "countries": [
+   {
+    "alpha2": "OM",
+    "name": "Oman",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "970",
+  "countries": [
+   {
+    "alpha2": "PS",
+    "name": "Palestinian Territories",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "971",
+  "countries": [
+   {
+    "alpha2": "AE",
+    "name": "United Arab Emirates",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "972",
+  "countries": [
+   {
+    "alpha2": "IL",
+    "name": "Israel",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": ""
+   }
+  ]
+ },
+ {
+  "calling_code": "973",
+  "countries": [
+   {
+    "alpha2": "BH",
+    "name": "Bahrain",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "974",
+  "countries": [
+   {
+    "alpha2": "QA",
+    "name": "Qatar",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "975",
+  "countries": [
+   {
+    "alpha2": "BT",
+    "name": "Bhutan",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "976",
+  "countries": [
+   {
+    "alpha2": "MN",
+    "name": "Mongolia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "001"
+   }
+  ]
+ },
+ {
+  "calling_code": "977",
+  "countries": [
+   {
+    "alpha2": "NP",
+    "name": "Nepal",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "98",
+  "countries": [
+   {
+    "alpha2": "IR",
+    "name": "Iran",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "992",
+  "countries": [
+   {
+    "alpha2": "TJ",
+    "name": "Tajikistan",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "8 10"
+   }
+  ]
+ },
+ {
+  "calling_code": "993",
+  "countries": [
+   {
+    "alpha2": "TM",
+    "name": "Turkmenistan",
+    "main": true,
+    "national_prefix": "8",
+    "international_access_code": "8 10"
+   }
+  ]
+ },
+ {
+  "calling_code": "994",
+  "countries": [
+   {
+    "alpha2": "AZ",
+    "name": "Azerbaijan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "995",
+  "countries": [
+   {
+    "alpha2": "GE",
+    "name": "Georgia",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "996",
+  "countries": [
+   {
+    "alpha2": "KG",
+    "name": "Kyrgyzstan",
+    "main": true,
+    "national_prefix": "0",
+    "international_access_code": "00"
+   }
+  ]
+ },
+ {
+  "calling_code": "998",
+  "countries": [
+   {
+    "alpha2": "UZ",
+    "name": "Uzbekistan",
+    "main": true,
+    "national_prefix": "",
+    "international_access_code": "00"
+   }
+  ]
+ }
+]
