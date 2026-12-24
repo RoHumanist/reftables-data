@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25
+
+- New note in `docs`: which countries and territories use the +1 country calling code, with the area codes outside the United States and Canada. It is calculated from `calling-codes`.
+- The README and the notes index link to PrefixTables, a second site by the same author.
+
 ## 2026-12-24
 
 - New folder `docs`: four notes that answer common questions about the two-letter codes, calculated from the same files.

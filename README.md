@@ -12,6 +12,7 @@ Short answers calculated from these files. Each note has the full table. The not
 - [How many FIPS 10-4 country codes differ from ISO 3166-1?](docs/fips-10-4-country-codes-that-differ-from-iso-3166-1.md) 144 of 249. 68 of those FIPS codes are the ISO code of a different country.
 - [Two-letter codes that look like a country code but are not](docs/two-letter-codes-that-look-like-country-codes.md) `SP` is not Spain, `UK` is not the United Kingdom and `GE` is not Germany in ISO 3166-1.
 - [ISO 639-1 language codes that are not country codes](docs/language-codes-that-are-not-country-codes.md) 74 language codes such as `ko` and `ja` are not country codes.
+- [Which countries and territories use the +1 country calling code?](docs/countries-that-use-the-plus-1-country-calling-code.md) 25 places share +1. The area code after +1 shows which one a number belongs to.
 
 ## Tables
 
