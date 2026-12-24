@@ -285,6 +285,10 @@ FIPS 10-4 is a United States federal standard with two-letter country codes of i
 
 </details>
 
+## Related
+
+[PrefixTables](https://prefixtables.vercel.app/) lists the phone number prefixes under 187 country calling codes, with the carrier or the area each prefix was first assigned to. It is made by the same author from the libphonenumber data (Apache-2.0).
+
 ## Sources and versions
 
 | Source | Used for | Version in these files |

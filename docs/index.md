@@ -28,3 +28,7 @@ Short answers about standard codes, calculated from the open [RefTables data fil
 | FIPS 10-4 codes that differ from ISO 3166-1 | 144 | [reftables.vercel.app/code-lookup/fips-10-4/](https://reftables.vercel.app/code-lookup/fips-10-4/) | [JSON](https://reftables.vercel.app/data/fips-10-4.json), [CSV](https://reftables.vercel.app/data/fips-10-4.csv) |
 
 The files and the license texts of their sources are in the repository [RoHumanist/reftables-data](https://github.com/RoHumanist/reftables-data). How each table is made is described on the [sources page](https://reftables.vercel.app/about/) of the site.
+
+## Related
+
+[PrefixTables](https://prefixtables.vercel.app/) lists the phone number prefixes under 187 country calling codes, with the carrier or the area each prefix was first assigned to. It is made by the same author from the libphonenumber data (Apache-2.0).
