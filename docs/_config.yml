@@ -1,0 +1,9 @@
+title: RefTables data notes
+description: Short answers about two-letter country codes, language codes and FIPS 10-4 codes, calculated from the open RefTables data files.
+lang: en
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
