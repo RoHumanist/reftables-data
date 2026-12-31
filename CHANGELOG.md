@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- New notes in `docs/chess-openings`: 20 chess opening codes (ECO) with their named lines and moves. The names and moves come from lichess-org/chess-openings (CC0 1.0). The data files of the tables did not change.
+
 ## 2026-12-25
 
 - New note in `docs`: which countries and territories use the +1 country calling code, with the area codes outside the United States and Canada. It is calculated from `calling-codes`.

@@ -14,6 +14,31 @@ Short answers calculated from these files. Each note has the full table. The not
 - [ISO 639-1 language codes that are not country codes](docs/language-codes-that-are-not-country-codes.md) 74 language codes such as `ko` and `ja` are not country codes.
 - [Which countries and territories use the +1 country calling code?](docs/countries-that-use-the-plus-1-country-calling-code.md) 25 places share +1. The area code after +1 shows which one a number belongs to.
 
+## Chess opening codes (ECO)
+
+What an ECO code stands for, with every named line and its moves. 20 codes were drawn at random for a first release on 2026-12-31. The names and moves come from [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0 1.0). Index: [docs/chess-openings/index.md](docs/chess-openings/index.md).
+
+- [ECO A01: Nimzo-Larsen Attack](docs/chess-openings/a01.md)
+- [ECO A37: English Opening, Symmetrical Variation](docs/chess-openings/a37.md)
+- [ECO A66: Benoni Defense](docs/chess-openings/a66.md)
+- [ECO A97: Dutch Defense, Classical Variation, Ilyin-Zhenevsky Variation](docs/chess-openings/a97.md)
+- [ECO B01: Scandinavian Defense](docs/chess-openings/b01.md)
+- [ECO B34: Sicilian Defense, Accelerated Dragon](docs/chess-openings/b34.md)
+- [ECO B52: Sicilian Defense, Moscow Variation](docs/chess-openings/b52.md)
+- [ECO B79: Sicilian Defense, Dragon Variation, Yugoslav Attack](docs/chess-openings/b79.md)
+- [ECO C08: French Defense, Tarrasch Variation, Open System](docs/chess-openings/c08.md)
+- [ECO C17: French Defense, Winawer Variation](docs/chess-openings/c17.md)
+- [ECO C19: French Defense, Winawer Variation](docs/chess-openings/c19.md)
+- [ECO C64: Ruy Lopez, Classical Variation](docs/chess-openings/c64.md)
+- [ECO D02: Queen's Pawn Game](docs/chess-openings/d02.md)
+- [ECO D41: Queen's Gambit Declined, Semi-Tarrasch Defense](docs/chess-openings/d41.md)
+- [ECO D48: Semi-Slav Defense, Meran Variation](docs/chess-openings/d48.md)
+- [ECO D49: Semi-Slav Defense, Meran Variation](docs/chess-openings/d49.md)
+- [ECO E30: Nimzo-Indian Defense, Leningrad Variation](docs/chess-openings/e30.md)
+- [ECO E43: Nimzo-Indian Defense, St. Petersburg Variation](docs/chess-openings/e43.md)
+- [ECO E44: Nimzo-Indian Defense, St. Petersburg Variation](docs/chess-openings/e44.md)
+- [ECO E62: King's Indian Defense, Fianchetto Variation](docs/chess-openings/e62.md)
+
 ## Tables
 
 | Table | Entries | JSON | CSV | Browse |

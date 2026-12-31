@@ -31,3 +31,9 @@ Used in: `languages`, `code-lookup`, `countries` (internet domains).
 The color keywords and their sRGB values are quoted from the W3C specification at https://www.w3.org/TR/css-color-4/#named-colors. Copyright © World Wide Web Consortium. The specification carries its own copyright statement.
 
 Used in: `colors`.
+
+## lichess-org/chess-openings
+
+The opening names and moves in `docs/chess-openings` come from the table at https://github.com/lichess-org/chess-openings, retrieved on 2026-12-31. Its README says that the data set is in the public domain as a collection of facts and that the curation is released under the CC0 Public Domain Dedication.
+
+Used in: the notes in `docs/chess-openings`.

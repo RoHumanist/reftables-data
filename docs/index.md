@@ -15,6 +15,10 @@ Short answers about standard codes, calculated from the open [RefTables data fil
 - [ISO 639-1 language codes that are not country codes](language-codes-that-are-not-country-codes.md) 74 language codes such as `ko` and `ja` are not country codes.
 - [Which countries and territories use the +1 country calling code?](countries-that-use-the-plus-1-country-calling-code.md) 25 places share +1, and the area code after +1 shows which one a number belongs to.
 
+## Chess opening codes
+
+- [Chess opening codes (ECO)](chess-openings/index.md) What 20 ECO codes stand for, with every named line and its moves.
+
 ## The tables
 
 | Table | Entries | Browse on RefTables | Download |
