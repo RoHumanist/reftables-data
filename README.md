@@ -39,6 +39,31 @@ What an ECO code stands for, with every named line and its moves. 20 codes were 
 - [ECO E44: Nimzo-Indian Defense, St. Petersburg Variation](docs/chess-openings/e44.md)
 - [ECO E62: King's Indian Defense, Fianchetto Variation](docs/chess-openings/e62.md)
 
+## USB vendor IDs
+
+Who owns a USB vendor ID, with the product IDs and device names that the usb.ids list has for the vendor. 20 vendors were drawn at random for a first release on 2026-12-31, in two lists of ten. The names come from the [USB ID Repository](http://www.linux-usb.org/usb-ids.html) (3-clause BSD License). Lists: [docs/usb-vendor-ids/list-1.md](docs/usb-vendor-ids/list-1.md), [docs/usb-vendor-ids/list-2.md](docs/usb-vendor-ids/list-2.md).
+
+- [USB vendor ID 046e (1134): Behavior Tech. Computer Corp.](docs/usb-vendor-ids/046e.md)
+- [USB vendor ID 04bf (1215): TDK Corp.](docs/usb-vendor-ids/04bf.md)
+- [USB vendor ID 07d0 (2000): Dazzle](docs/usb-vendor-ids/07d0.md)
+- [USB vendor ID 0a46 (2630): Davicom Semiconductor, Inc.](docs/usb-vendor-ids/0a46.md)
+- [USB vendor ID 0a48 (2632): I/O Interconnect](docs/usb-vendor-ids/0a48.md)
+- [USB vendor ID 13fd (5117): Initio Corporation](docs/usb-vendor-ids/13fd.md)
+- [USB vendor ID 1435 (5173): Wistron NeWeb](docs/usb-vendor-ids/1435.md)
+- [USB vendor ID 17a0 (6048): Samson Technologies Corp.](docs/usb-vendor-ids/17a0.md)
+- [USB vendor ID 1915 (6421): Nordic Semiconductor ASA](docs/usb-vendor-ids/1915.md)
+- [USB vendor ID 2133 (8499): signotec GmbH](docs/usb-vendor-ids/2133.md)
+- [USB vendor ID 04c5 (1221): Fujitsu, Ltd](docs/usb-vendor-ids/04c5.md)
+- [USB vendor ID 05a6 (1446): Cisco Systems, Inc.](docs/usb-vendor-ids/05a6.md)
+- [USB vendor ID 069a (1690): Askey Computer Corp.](docs/usb-vendor-ids/069a.md)
+- [USB vendor ID 0789 (1929): Logitec Corp.](docs/usb-vendor-ids/0789.md)
+- [USB vendor ID 0846 (2118): NetGear, Inc.](docs/usb-vendor-ids/0846.md)
+- [USB vendor ID 0b0c (2828): Todos AB](docs/usb-vendor-ids/0b0c.md)
+- [USB vendor ID 0c12 (3090): Zeroplus](docs/usb-vendor-ids/0c12.md)
+- [USB vendor ID 0d16 (3350): Hi-Touch Imaging Technologies Co., Ltd](docs/usb-vendor-ids/0d16.md)
+- [USB vendor ID 0dbf (3519): Jess-Link International](docs/usb-vendor-ids/0dbf.md)
+- [USB vendor ID 0f30 (3888): Jess Technology Co., Ltd](docs/usb-vendor-ids/0f30.md)
+
 ## Tables
 
 | Table | Entries | JSON | CSV | Browse |

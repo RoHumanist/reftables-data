@@ -3,6 +3,7 @@
 ## 2026-12-31
 
 - New notes in `docs/chess-openings`: 20 chess opening codes (ECO) with their named lines and moves. The names and moves come from lichess-org/chess-openings (CC0 1.0). The data files of the tables did not change.
+- New notes in `docs/usb-vendor-ids`: 20 USB vendor IDs with the product IDs and device names that the usb.ids list has for each vendor, in two lists of ten. The names come from the USB ID Repository (3-clause BSD License).
 
 ## 2026-12-25
 

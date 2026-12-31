@@ -19,6 +19,11 @@ Short answers about standard codes, calculated from the open [RefTables data fil
 
 - [Chess opening codes (ECO)](chess-openings/index.md) What 20 ECO codes stand for, with every named line and its moves.
 
+## USB vendor IDs
+
+- [USB vendor IDs, list 1](usb-vendor-ids/list-1.md) Who owns 10 USB vendor IDs, with the product IDs and device names of each vendor.
+- [USB vendor IDs, list 2](usb-vendor-ids/list-2.md) Who owns 10 USB vendor IDs, with the product IDs and device names of each vendor.
+
 ## The tables
 
 | Table | Entries | Browse on RefTables | Download |
